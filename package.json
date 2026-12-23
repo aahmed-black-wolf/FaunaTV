@@ -7,7 +7,7 @@
     "prebuild": "node scripts/patch-next-flight-escape.mjs",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
+    "lint": "eslint",     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "postinstall": "node scripts/patch-next-flight-escape.mjs",
     "blog:seed": "node scripts/blog-engine/run.mjs --seed-only",
     "blog:generate": "node scripts/blog-engine/run.mjs",
@@ -24,7 +24,7 @@
     "seo:adsense-audit": "node scripts/seo/adsense-audit.mjs"
   },
   "dependencies": {
-    "@google/genai": "^2.15.0",
+    "@opennextjs/cloudflare": "latest", "@google/genai": "^2.15.0",
     "@supabase/ssr": "^0.12.4",
     "@supabase/supabase-js": "^2.110.8",
     "framer-motion": "^12.42.2",
@@ -38,7 +38,7 @@
     "web-vitals": "^6.0.1"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
+    "wrangler": "latest", "@tailwindcss/postcss": "^4",
     "@tailwindcss/typography": "^0.5.20",
     "@types/node": "^20",
     "@types/react": "^19",
