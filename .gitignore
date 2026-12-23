@@ -20,6 +20,7 @@
 # production
 /build
 
+
 # misc
 .DS_Store
 *.pem
@@ -50,3 +51,7 @@ next-env.d.ts
 # local working files: DB backups and scratch scripts (never commit)
 /backups/
 /.scratch/
+/.open-next/
+/.wrangler/
+.dev.vars*
+!.dev.vars.example
