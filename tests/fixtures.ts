@@ -32,12 +32,11 @@ export const legendRow = (overrides: Partial<LegendRow> = {}): LegendRow =>
   legendCard(overrides) as LegendRow;
 
 export const EMPTY_FEED: HomeFeed = {
+  heroLegends: [],
   legendaryIcons: [],
-  featuredDocumentary: null,
   mixedDiscover: [],
   categoryBanners: [],
   worldGroups: [],
-  recentlyAdded: [],
   documentaryShelf: [],
   categorySections: [],
 };

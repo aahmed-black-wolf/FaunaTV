@@ -39,9 +39,3 @@ export function shuffleTail<T>(
   const rest = items.filter((item) => !isPinned(item));
   return [...pinned, ...seededShuffle(rest, seed, salt)];
 }
-
-export function seededPick<T>(items: T[], seed: number, salt = 0): T | null {
-  if (items.length === 0) return null;
-  const rng = mulberry32(seed + salt);
-  return items[Math.floor(rng() * items.length)];
-}

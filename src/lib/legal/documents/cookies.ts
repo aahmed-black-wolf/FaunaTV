@@ -3,7 +3,7 @@ import type { LegalDoc } from "@/lib/legal/types";
 export const cookies: LegalDoc = {
   slug: "cookies",
   group: "privacy",
-  updated: "2026-08-30",
+  updated: "2026-12-26",
   related: ["privacy", "advertising-policy", "data-retention", "trust-center"],
   content: {
     ar: {
@@ -32,7 +32,7 @@ export const cookies: LegalDoc = {
               kind: "note",
               tone: "info",
               title: "الحقيقة قد تفاجئك",
-              text: "فاونا تيفي لا تضع أي كوكي تتبّع خاص بها. تحليلاتنا تعتمد على معرّف جلسة في sessionStorage يُمحى بإغلاق التبويب. الكوكيز الفعلية الوحيدة الآتية من طرف ثالث هي كوكيز الإعلانات. وننبّهك هنا إلى نقطة نفصّلها في القسم 4: شبكة الإعلانات الوحيدة التي نستخدمها هي Google AdSense، ولا تُحمَّل إلا بموافقتك.",
+              text: "فاونا تيفي لا تضع أي كوكي تتبّع خاص بها. تحليلاتنا تعتمد على معرّف جلسة في sessionStorage يُمحى بإغلاق التبويب. الكوكيز الفعلية الوحيدة الآتية من طرف ثالث هي كوكيز الإعلانات. وننبّهك هنا إلى نقطة نفصّلها في القسم 4: شبكة الإعلانات الوحيدة التي نستخدمها هي Google AdSense، ولا تضع كوكيز إعلانية إلا بموافقتك.",
             },
           ],
         },
@@ -57,7 +57,7 @@ export const cookies: LegalDoc = {
                 },
                 {
                   term: "wl:consent",
-                  text: "**النوع:** localStorage · **المدة:** 12 شهرًا · **الغرض:** تذكّر قرارك بشأن الكوكيز الإعلانية. حذفه يعني أننا سنسألك من جديد.",
+                  text: "**النوع:** localStorage · **المدة:** 12 شهرًا · **الغرض:** تذكّر قرارك بشأن الكوكيز الإعلانية. حذفه يعني أننا سنسألك من جديد. وإذا تجاهلت الإشعار نحفظ وقت ظهوره فقط كي لا نكرره قبل أسبوع، وتبقى الكوكيز الإعلانية موقوفة.",
                 },
               ],
             },
@@ -92,15 +92,15 @@ export const cookies: LegalDoc = {
           blocks: [
             {
               kind: "p",
-              text: "نعرض إعلانات عبر شبكة واحدة هي Google AdSense، وتخضع لك بالكامل: لا تعمل إلا بموافقتك.",
+              text: "نعرض إعلانات عبر شبكة واحدة هي Google AdSense، والقرار في الكوكيز لك: قبل موافقتك تظهر الإعلانات غير مخصّصة وبلا كوكيز إعلانية.",
             },
             {
               kind: "p",
-              text: "**Google AdSense — لا تعمل إلا بموافقتك.**",
+              text: "**Google AdSense — الكوكيز والتخصيص بموافقتك فقط.**",
             },
             {
               kind: "p",
-              text: "حين تقبل، نُحمّل نصوص Google AdSense البرمجية. عندها يضع Google ومزوّدوه كوكيز على نطاقاتهم لقياس الأداء ومنع الاحتيال وعرض إعلانات أوثق صلة بك.",
+              text: "تُحمَّل نصوص Google AdSense البرمجية مع الصفحات التي تعرض إعلانات، لكنها تعمل مقيّدة إلى أن تقبل. حين تقبل، يضع Google ومزوّدوه كوكيز على نطاقاتهم لقياس الأداء ومنع الاحتيال وعرض إعلانات أوثق صلة بك.",
             },
             {
               kind: "definitions",
@@ -122,7 +122,7 @@ export const cookies: LegalDoc = {
             {
               kind: "note",
               tone: "info",
-              title: "لا شيء من AdSense يُحمَّل قبل قرارك",
+              title: "لا كوكيز إعلانية قبل قرارك",
               text: "نُشغّل «وضع الموافقة» من Google بحالة رفض افتراضية: إلى أن تقبل، لا تُوضع كوكيز إعلانية ولا تُرسل معرّفات إعلانية. إن رفضت، تبقى الإعلانات ممكنة لكن غير مخصّصة وبلا كوكيز تتبّع.",
             },
           ],
@@ -204,7 +204,7 @@ export const cookies: LegalDoc = {
               kind: "note",
               tone: "info",
               title: "This may surprise you",
-              text: "FaunaTV sets no tracking cookie of its own. Our analytics rely on a session identifier in sessionStorage that is erased when you close the tab. The only genuine third-party cookies are advertising cookies. One point to carry into section 4, though: the only advertising network we use is Google AdSense, and it does not load until you consent.",
+              text: "FaunaTV sets no tracking cookie of its own. Our analytics rely on a session identifier in sessionStorage that is erased when you close the tab. The only genuine third-party cookies are advertising cookies. One point to carry into section 4, though: the only advertising network we use is Google AdSense, and it sets no advertising cookies until you consent.",
             },
           ],
         },
@@ -229,7 +229,7 @@ export const cookies: LegalDoc = {
                 },
                 {
                   term: "wl:consent",
-                  text: "**Type:** localStorage · **Lifetime:** 12 months · **Purpose:** remembering your decision about advertising cookies. Deleting it means we will ask you again.",
+                  text: "**Type:** localStorage · **Lifetime:** 12 months · **Purpose:** remembering your decision about advertising cookies. Deleting it means we will ask you again. If you ignore the notice, we store only the time it appeared so it is not repeated within a week, and advertising cookies stay off.",
                 },
               ],
             },
@@ -264,15 +264,15 @@ export const cookies: LegalDoc = {
           blocks: [
             {
               kind: "p",
-              text: "We advertise through a single network, Google AdSense, and it is entirely yours to control: it runs only with your consent.",
+              text: "We advertise through a single network, Google AdSense, and the cookies are your decision: until you consent, ads are non-personalised and set no advertising cookies.",
             },
             {
               kind: "p",
-              text: "**Google AdSense — runs only with your consent.**",
+              text: "**Google AdSense — cookies and personalisation only with your consent.**",
             },
             {
               kind: "p",
-              text: "When you accept, we load the Google AdSense scripts. Google and its vendors then set cookies on their own domains to measure performance, prevent fraud, and serve advertising more relevant to you.",
+              text: "The Google AdSense scripts load with the pages that show ads, but they run restricted until you accept. When you accept, Google and its vendors set cookies on their own domains to measure performance, prevent fraud, and serve advertising more relevant to you.",
             },
             {
               kind: "definitions",
@@ -294,7 +294,7 @@ export const cookies: LegalDoc = {
             {
               kind: "note",
               tone: "info",
-              title: "None of AdSense loads before you decide",
+              title: "No advertising cookies before you decide",
               text: "We run Google Consent Mode denied by default: until you accept, no advertising cookie is set and no advertising identifier is sent. If you refuse, advertising remains possible but is non-personalised and carries no tracking cookies.",
             },
           ],

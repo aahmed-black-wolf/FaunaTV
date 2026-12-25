@@ -78,6 +78,27 @@ export function clearConsent(): void {
   }
 }
 
+const NOTICE_STORAGE_KEY = "wl:consent-notice";
+const NOTICE_REPEAT_MS = 7 * 24 * 60 * 60 * 1000;
+
+/** Ignoring the notice is not an answer: consent stays denied and we only wait before asking again. */
+export function isNoticeDue(): boolean {
+  if (readConsent()) return false;
+  try {
+    const shownAt = Number(window.localStorage.getItem(NOTICE_STORAGE_KEY));
+    return !shownAt || Date.now() - shownAt > NOTICE_REPEAT_MS;
+  } catch {
+    return true;
+  }
+}
+
+export function markNoticeShown(): void {
+  try {
+    window.localStorage.setItem(NOTICE_STORAGE_KEY, String(Date.now()));
+  } catch {
+  }
+}
+
 export function applyConsent(advertising: ConsentDecision): void {
   if (typeof window === "undefined") return;
   window.dataLayer = window.dataLayer ?? [];

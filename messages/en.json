@@ -1,5 +1,6 @@
 {
   "brand": "FaunaTV",
+  "slogan": "Archive of Legends",
   "common": {
     "home": "Home",
     "backHome": "Back to Home",
@@ -22,40 +23,21 @@
     "mobileNavAria": "Main menu",
     "mobileNavLabelAria": "Mobile navigation",
     "closeMenuAria": "Close menu",
-    "languageAria": "Change site language",
+    "languageAria": "Switch to Arabic (العربية)",
     "loginAria": "Log in",
     "profileAria": "Profile"
   },
   "footer": {
     "tagline": "A cinematic, interactive archive documenting the lives and histories of nature's greatest predators and survivors.",
-    "newsletterAria": "Newsletter",
-    "newsletterTitle": "Join the explorers' community",
-    "emailPlaceholder": "Your email...",
-    "emailAria": "Email address",
-    "subscribe": "Subscribe Now",
-    "comingSoon": "Coming soon",
-    "quickLinks": "Quick Links",
-    "homeLink": "Home",
-    "adminLink": "Admin Panel",
-    "languageHeading": "Language",
-    "languageNote": "This site is published in full in both English and Arabic.",
+    "libraryHeading": "Library",
     "worldsHeading": "Worlds of the Wild",
     "topLegendsHeading": "Featured Legends",
-    "communityTitle": "Explorers' Community",
-    "communityDescription": "A coming space to share stories and discuss nature's legends with other explorers.",
-    "communityCta": "Be the first to join",
-    "copyright": "All rights reserved. Made with passion to document the greatness of the wild.",
+    "siteNavAria": "Site and policy links",
+    "copyright": "All rights reserved.",
     "backToTop": "Back to top",
-    "legalHeading": "Transparency",
-    "companyHeading": "About FaunaTV",
-    "companyNavAria": "Primary site links",
-    "companyLinks": {
+    "links": {
       "about": "About Us",
       "contact": "Contact Us",
-      "privacy": "Privacy Policy"
-    },
-    "legalNavAria": "Legal links",
-    "legalLinks": {
       "trustCenter": "Trust Center",
       "terms": "Terms & Conditions",
       "privacy": "Privacy Policy",
@@ -86,94 +68,51 @@
       "navigate": "to navigate",
       "open": "to open",
       "close": "to close"
-    }
-  },
-  "breadcrumbs": {
-    "nav": "Breadcrumb"
-  },
-  "hero": {
-    "title": "Where Nature's Legends Live Forever",
-    "subtitle": "True epics of the greatest the wild has ever known — documented by name and date.",
-    "searchPlaceholder": "Search for a legend... lion, tiger, shark, documentary, world...",
-    "exploreCta": "Start Exploring",
-    "documentariesCta": "Watch Documentaries",
-    "eyebrow": "A cinematic archive of the wild's legends",
-    "scrollHint": "Scroll to discover",
-    "marquee": [
+    },
+    "popularTerms": [
       "Lions",
       "Tigers",
       "Sharks",
       "Wolves",
       "Elephants",
-      "Eagles",
-      "Bears",
-      "Whales"
+      "Eagles"
     ]
+  },
+  "breadcrumbs": {
+    "nav": "Breadcrumb",
+    "back": "Back"
+  },
+  "hero": {
+    "title": "Where Nature's Legends Live Forever",
+    "watchCta": "Watch the documentary",
+    "readCta": "Read the story",
+    "pickLegend": "Choose a legend",
+    "pause": "Pause rotation",
+    "resume": "Resume rotation"
   },
   "home": {
     "emptyTitle": "The archive is being documented",
     "emptyMessage": "No legends have been added yet — check back soon to explore the collection.",
-    "legendsShowcase": {
-      "eyebrow": "Heart of the Archive",
+    "documentaries": {
+      "title": "Watch now",
+      "subtitle": "A documentary for every legend, one tap to play"
+    },
+    "legends": {
       "title": "Legendary Characters",
       "subtitle": "The greatest nature has ever documented — by name, by battle, by ending"
     },
-    "discover": {
-      "eyebrow": "Chapter One",
-      "title": "Discover the Worlds of the Wild",
-      "description": "A mix from every corner of the archive — big cats, birds of prey, reptiles and giants of the wild side by side. Every card is a door to a different story."
-    },
-    "newest": {
-      "eyebrow": "Latest Additions",
-      "title": "Recently Added to the Archive"
-    },
-    "documentaryReel": {
-      "eyebrow": "Film Archive",
-      "title": "Documentary Collection",
-      "subtitle": "Documented films for every legend, in full cinematic quality"
-    },
-    "categoryBanners": {
-      "eyebrow": "Worlds of the Wild",
+    "worlds": {
       "title": "Choose Your World",
-      "subtitle": "Every world is a gateway to a different lineage of nature's legends"
+      "oceanCta": "The ocean world"
     },
-    "featured": {
-      "badge": "Featured",
-      "cta": "Explore the Legend"
+    "discover": {
+      "title": "Discover the Worlds of the Wild",
+      "subtitle": "Big cats, birds, reptiles and giants. Every card is a different story"
     },
-    "cta": {
-      "eyebrow": "The Archive Keeps Growing",
-      "titleLine1": "Every legend here is a chapter",
-      "titleLine2": "of the wild's true history",
-      "description": "{count} documented legends await whoever discovers their full story.",
-      "exploreCta": "Explore the Legends",
-      "documentariesCta": "Watch Documentaries"
-    },
-    "knowledge": {
-      "eyebrow": "Knowledge Hub",
-      "title": "Wildlife Knowledge Library",
-      "subtitle": "A documented encyclopedia, species comparisons, and major events in wildlife history — built from verified science, never from sensational headlines.",
-      "animals": {
-        "label": "Animal Guide",
-        "lede": "Documented profiles for every species: taxonomy, habitat, behaviour and real measurements — sourced from scientific records.",
-        "cta": "Browse the Encyclopedia"
-      },
-      "compare": {
-        "label": "Animal Comparisons",
-        "lede": "Head-to-head wildlife comparisons organised around documented measurements, revealing the real differences without manufactured drama.",
-        "cta": "See the Comparisons"
-      },
-      "events": {
-        "label": "Famous Wildlife Events",
-        "lede": "Documented moments that shaped how science and the public understand wildlife — by date, place and impact.",
-        "cta": "Explore the Events"
-      },
-      "ocean": {
-        "label": "The Ocean World",
-        "lede": "Everything documented below the waterline — legends, species, events and long reads — as one descent from the surface to the floor.",
-        "cta": "Begin the Descent"
-      }
-    }
+    "shelfError": "This section could not be loaded.",
+    "shelfRetry": "Try again",
+    "dealMore": "Show other animals",
+    "meetLegend": "Meet this legend"
   },
   "shelfRow": {
     "prev": "Previous",
@@ -190,14 +129,13 @@
     "watchDocumentary": "Watch the Documentary",
     "readFullStory": "Read the Full Story",
     "story": {
-      "eyebrow": "The Full Story",
-      "chapterOf": "Chapter {index} of {total}"
-    },
-    "gallery": {
-      "eyebrow": "Photo Gallery"
+      "title": "The full story",
+      "chapter": "Chapter {number}",
+      "contents": "In this story",
+      "readingTime": "{minutes, plural, one {# minute read} other {# minute read}}"
     },
     "theatre": {
-      "eyebrow": "Documentary Archive",
+      "title": "Documentary Archive",
       "enterFullscreen": "Fullscreen",
       "exitFullscreen": "Exit Fullscreen",
       "unavailable": "This film is not available to play right now.",
@@ -207,35 +145,25 @@
       "qualityAuto": "Auto",
       "qualityAutoAt": "Auto ({label})",
       "audioEnglishOnly": "English audio only",
-      "audioEnglishOnlyAria": "This film has English audio only"
+      "audioEnglishOnlyAria": "This film has English audio only",
+      "play": "Play: {title}"
     },
     "timeline": {
-      "eyebrow": "Timeline",
       "heading": "Unforgettable Milestones"
     },
     "related": {
-      "eyebrow": "Keep Exploring",
       "title": "Related Legends",
       "subtitle": "From this legend's own world first, then the rest of the archive"
     }
   },
   "worldPage": {
-    "notFoundTitle": "This world doesn't exist",
-    "notFoundMessage": "The link may have changed, or this world hasn't been documented in the archive yet.",
-    "eyebrow": "A World of the Wild",
     "description": "A complete cinematic documentation of the greatest legends this wild has ever known — in image and true story.",
-    "introEyebrow": "The Full Collection",
-    "introTitle": "Every Legend in This World",
-    "introSubtitle": "A visual journey through every documented story in this world — one legend at a time.",
-    "stats": {
-      "legends": "documented story",
-      "documentaries": "documentary film",
-      "events": "historical event"
-    },
-    "storiesEyebrow": "Guide to this world",
-    "storiesTitle": "The documented stories in this world",
-    "storiesSubtitle": "A summary of every story in this world — what sets each one apart, before you open its full file.",
-    "readStory": "Read the full story"
+    "storiesTitle": "{count, plural, one {# story in this world} other {# stories in this world}}",
+    "otherWorldsTitle": "Other worlds"
+  },
+  "collection": {
+    "readStory": "Read the full story",
+    "moreTitle": "More stories"
   },
   "notFound": {
     "eyebrow": "404 error",
@@ -328,11 +256,10 @@
   },
   "consent": {
     "bannerAria": "Cookie notice",
-    "bannerTitle": "Advertising and cookies",
-    "bannerBody": "Free content on FaunaTV is funded by advertising. We set no tracking cookie of our own, and advertising cookies are not set unless you accept.",
-    "acceptAll": "Accept",
-    "rejectAll": "No advertising cookies",
-    "managePreferences": "Detailed options",
+    "bannerBody": "Allow cookies for more relevant ads? Everything works without them.",
+    "acceptAll": "Allow",
+    "rejectAll": "No thanks",
+    "managePreferences": "Options",
     "dialogTitle": "Cookie preferences",
     "dialogIntro": "Choose what you allow. You can change your decision at any time from the footer of any page, and it takes effect immediately.",
     "dialogClose": "Close",
@@ -355,14 +282,12 @@
     "worlds": "worlds"
   },
   "categoryPage": {
-    "eyebrow": "Section",
-    "premiumEyebrow": "Premium section",
-    "itemCount": "{n, plural, =1 {1 item} other {{count} items}}",
     "emptyTitle": "Nothing in this section yet",
     "emptyBody": "We're adding content. Check back soon.",
     "backToHome": "Back to home",
     "seeAll": "See all",
-    "lockedNote": "This section's content is available to Premium members."
+    "storiesTitle": "{count, plural, one {# story in this section} other {# stories in this section}}",
+    "otherSectionsTitle": "Other sections"
   },
   "legalConsent": {
     "registerLead": "By creating an account, I agree to the",
@@ -541,7 +466,6 @@
     "scrollCue": "Descend",
     "depthMeterAria": "Depth indicator",
     "depthUnit": "m",
-    "surfaceDepth": "Surface",
     "stats": {
       "legends": "marine legends",
       "species": "species files",

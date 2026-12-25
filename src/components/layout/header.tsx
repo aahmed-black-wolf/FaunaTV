@@ -11,6 +11,7 @@ import { Logo } from "@/components/brand/logo";
 import { LuxeCloseIcon, LuxeMenuIcon, LuxeSearchIcon, LuxeUserIcon } from "@/components/ui/luxe-icons";
 import type { ChromeNav } from "@/lib/layout/chrome";
 import { useAuth } from "@/hooks/auth/use-auth";
+import { useHeaderState } from "@/hooks/layout/use-header-state";
 
 const SearchOverlay = dynamic(() => import("@/components/search/search-overlay").then((module) => module.SearchOverlay), {
   ssr: false,
@@ -20,7 +21,7 @@ const SearchOverlay = dynamic(() => import("@/components/search/search-overlay")
 type NavItem = { id: string; title: string };
 
 export function Header({ chrome }: { chrome: ChromeNav }) {
-  const [isScrolled, setIsScrolled] = useState(false);
+  const headerState = useHeaderState();
   const [searchOpen, setSearchOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
@@ -36,20 +37,14 @@ export function Header({ chrome }: { chrome: ChromeNav }) {
   }
 
   useEffect(() => {
-    let ticking = false;
-    const handleScroll = () => {
-      if (ticking) return;
-      ticking = true;
-      requestAnimationFrame(() => {
-        ticking = false;
-        setIsScrolled(window.scrollY > 40);
-      });
+    const onKey = (event: KeyboardEvent) => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        setSearchOpen(true);
+      }
     };
-    handleScroll();
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
   }, []);
 
   useEffect(() => {
@@ -63,83 +58,68 @@ export function Header({ chrome }: { chrome: ChromeNav }) {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
-        <div
-          className={`mx-auto flex h-[68px] max-w-[1400px] items-center justify-between gap-8 rounded-full px-4 transition-[background-color,border-color,box-shadow,padding] duration-700 ease-[var(--ease-cine)] sm:px-6 ${
-            isScrolled
-              ? "glass-luxe glass-luxe-dark"
-              : "border border-transparent bg-transparent"
-          }`}
-        >
+      <header
+        data-state={headerState === "hidden" && (menuOpen || searchOpen) ? "floating" : headerState}
+        className="site-header fixed inset-x-0 top-0 z-50 px-3 pt-3 md:px-6 md:pt-4"
+      >
+        <div className="header-glass mx-auto flex h-16 max-w-[1452px] items-center gap-2 rounded-[1.375rem] ps-3 pe-2.5 sm:gap-3 sm:ps-4 lg:gap-7">
           <Link
             href="/"
-            className="group flex shrink-0 items-center gap-3.5 outline-none"
+            className="flex shrink-0 items-center gap-2.5 rounded-full"
             aria-label={t("header.homeAria")}
           >
-            <Logo
-              size={isScrolled ? 40 : 46}
-              eager
-              className="transition-[width,height,transform] duration-700 ease-[var(--ease-cine)] group-hover:scale-105"
-            />
-            <span className="flex flex-col items-start gap-1">
-              <Wordmark label={t("brand")} className="text-[1.15rem] sm:text-[1.3rem]" />
-              <span
-                aria-hidden="true"
-                dir="ltr"
-                className="hidden items-center gap-1.5 font-luxe text-[0.5rem] font-medium tracking-[0.42em] text-accent-gold/75 sm:flex"
-              >
-                <span className="h-px w-3 bg-accent-gold/50" />
-                ARCHIVE OF LEGENDS
-              </span>
-            </span>
+            <Logo size={40} halo={false} eager />
+            <Wordmark label={t("brand")} slogan={t("slogan")} className="text-[0.92rem] min-[400px]:text-[1.1rem] lg:text-[1.35rem]" />
           </Link>
 
-          <nav className="hidden min-w-0 items-center gap-0.5 md:flex" aria-label={t("header.mainNavAria")}>
+          <nav className="hidden items-center gap-1 lg:flex" aria-label={t("header.mainNavAria")}>
             {sections.map((section) => (
               <Link
                 key={section.id}
                 href={`/#${section.id}`}
-                className="group/link relative truncate rounded-full px-4 py-2.5 text-caption font-semibold tracking-[0.02em] text-neutral-300/80 transition-colors duration-300 hover:text-accent-gold-bright"
+                className="rounded-xl px-3.5 py-2.5 text-[0.95rem] font-semibold whitespace-nowrap text-neutral-200 transition-colors duration-200 hover:bg-white/[0.08] hover:text-white"
               >
-                <span
-                  aria-hidden="true"
-                  className="absolute inset-0 scale-90 rounded-full border border-accent-gold/20 bg-accent-gold/[0.06] opacity-0 transition-[opacity,transform] duration-300 ease-[var(--ease-cine)] group-hover/link:scale-100 group-hover/link:opacity-100"
-                />
-                <span className="relative">{section.title}</span>
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute inset-x-4.5 bottom-1.5 h-px origin-center scale-x-0 bg-gradient-to-r from-transparent via-accent-gold to-transparent transition-transform duration-500 ease-[var(--ease-cine)] group-hover/link:scale-x-100"
-                />
+                {section.title}
               </Link>
             ))}
           </nav>
 
-          <div className="flex shrink-0 items-center gap-2.5">
-            <LanguageSwitcher className="hidden sm:inline-flex" />
-
-            <Link
-              href={user ? "/profile" : "/login"}
-              aria-label={user ? t("header.profileAria") : t("header.loginAria")}
-              className="icon-orb hidden! sm:inline-flex!"
+          <div className="ms-auto flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setSearchOpen(true)}
+              aria-keyshortcuts="Control+K Meta+K"
+              className="header-button hidden w-60 gap-2.5 px-4 text-start text-sm xl:flex"
             >
-              <LuxeUserIcon className="h-5 w-5" />
-            </Link>
-
+              <LuxeSearchIcon className="h-5 w-5 shrink-0" />
+              {t("header.searchAria")}
+            </button>
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
               aria-label={t("header.searchAria")}
-              className="icon-orb"
+              aria-keyshortcuts="Control+K Meta+K"
+              className="header-button flex w-11 justify-center xl:hidden!"
             >
               <LuxeSearchIcon className="h-5 w-5" />
             </button>
+
+            <LanguageSwitcher />
+
+            <Link
+              href={user ? "/profile" : "/login"}
+              aria-label={user ? t("header.profileAria") : t("header.loginAria")}
+              className="header-button hidden w-11 justify-center sm:flex"
+            >
+              <LuxeUserIcon className="h-6 w-6" />
+            </Link>
 
             <button
               type="button"
               onClick={() => setMenuOpen(true)}
               aria-label={t("header.openMenuAria")}
               aria-expanded={menuOpen}
-              className="icon-orb md:hidden!"
+              className="header-button flex w-11 justify-center lg:hidden!"
             >
               <LuxeMenuIcon className="h-5 w-5" />
             </button>
@@ -192,7 +172,7 @@ function MobileNav({
       role="dialog"
       aria-modal="true"
       aria-label={t("header.mobileNavAria")}
-      className="fixed inset-0 z-[55] md:hidden"
+      className="fixed inset-0 z-[55] lg:hidden"
       onKeyDown={handleKeyDown}
     >
       <div
@@ -207,7 +187,7 @@ function MobileNav({
         <div className="flex items-center justify-between">
           <span className="flex items-center gap-2.5">
             <Logo size={38} />
-            <Wordmark label={t("brand")} className="text-lg" />
+            <Wordmark label={t("brand")} slogan={t("slogan")} className="text-lg" />
           </span>
           <button
             type="button"
@@ -226,19 +206,17 @@ function MobileNav({
               href={`/#${section.id}`}
               onClick={onClose}
               style={{ animationDelay: `${80 + i * 55}ms` }}
-              className="animate-suggestion-in border-b border-white/[0.06] py-4 font-heading text-xl font-bold text-white/90 transition-colors duration-300 hover:text-accent-gold"
+              className="animate-suggestion-in border-b border-white/[0.06] py-4 text-lg font-semibold text-white/90 transition-colors duration-300 hover:text-accent-gold"
             >
               {section.title}
             </Link>
           ))}
         </nav>
 
-        <LanguageSwitcher variant="list" className="mt-8" />
-
         <Link
           href={user ? "/profile" : "/login"}
           onClick={onClose}
-          className="btn-ghost-luxe mt-4 flex items-center gap-3 rounded-full px-5 py-3.5 text-sm font-semibold transition-colors duration-300"
+          className="btn-ghost-luxe mt-8 flex items-center gap-3 rounded-full px-5 py-3.5 text-sm font-semibold transition-colors duration-300"
         >
           <LuxeUserIcon className="h-5 w-5 shrink-0" />
           {user ? t("header.profileAria") : t("header.loginAria")}

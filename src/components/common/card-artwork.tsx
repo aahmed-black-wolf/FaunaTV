@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import Image, { type ImageProps } from "next/image";
+import type { ImageProps } from "next/image";
+import { SkeletonImage } from "./skeleton-image";
 import { needsUnoptimized } from "@/lib/images/image-source";
 
 export function CardArtwork({
@@ -21,7 +22,7 @@ export function CardArtwork({
   }
 
   return (
-    <Image
+    <SkeletonImage
       {...props}
       src={src}
       alt={alt}

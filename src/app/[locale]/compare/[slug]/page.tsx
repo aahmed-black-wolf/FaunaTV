@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
 import type { Metadata } from "next";
-import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { getChromeNav } from "@/lib/layout/get-chrome-nav";
 import { PageShell } from "@/components/layout/page-shell";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -100,7 +100,7 @@ function AnimalSide({ animal, locale }: { animal: AnimalSummary | null; locale: 
     <Link href={animalPath(locale, animal.translated_slug)} className="group flex-1">
       <div className="relative aspect-square w-full overflow-hidden rounded-2xl border border-edge-hairline bg-white/[0.03]">
         {animal.media?.public_url ? (
-          <Image
+          <SkeletonImage
             src={animal.media.public_url}
             alt={animal.image_alt ?? ""}
             fill

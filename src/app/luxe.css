@@ -25,15 +25,6 @@ html body {
   background: linear-gradient(var(--accent-gold-bright), var(--accent-gold));
 }
 
-.luxe-grid {
-  background-image:
-    linear-gradient(rgb(255 255 255 / 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(255 255 255 / 0.028) 1px, transparent 1px);
-  background-size: 88px 88px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 0%, transparent 75%);
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 0%, transparent 75%);
-}
-
 .site-aurora {
   background:
     radial-gradient(60vmax 45vmax at 18% 8%, rgb(var(--accent-gold-rgb) / 0.12), transparent 70%),
@@ -74,27 +65,7 @@ html body {
   background: radial-gradient(ellipse 120% 90% at 50% 45%, transparent 45%, rgb(5 5 7 / 0.75) 100%);
 }
 
-.text-luxe {
-  color: var(--accent-gold-bright);
-}
-
 @supports (background-clip: text) or (-webkit-background-clip: text) {
-  .text-luxe {
-    background-image: linear-gradient(
-      100deg,
-      #b8935a 0%,
-      #ecd29c 18%,
-      #fff7e6 30%,
-      #d9b778 44%,
-      #9c7a45 58%,
-      #ecd29c 76%,
-      #fff7e6 88%,
-      #b8935a 100%
-    );
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
 
   .text-silk {
     background-image: linear-gradient(180deg, #ffffff 0%, #f4efe6 55%, #b3ada3 100%);
@@ -114,6 +85,36 @@ html body {
   line-height: 1;
   margin-inline-end: -0.16em;
   filter: drop-shadow(0 1px 0 rgb(0 0 0 / 0.75)) drop-shadow(0 0 14px rgb(var(--accent-gold-rgb) / 0.18));
+}
+
+/* Takes the width of the name above it and never widens it; the rules fill what the words leave. */
+.wordmark-slogan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  width: 0;
+  min-width: 100%;
+  margin-top: 0.3em;
+  font-size: max(0.58em, 0.66rem);
+  font-weight: 600;
+  line-height: 1.15;
+  white-space: nowrap;
+  color: var(--accent-gold);
+}
+
+.wordmark-slogan:lang(en) {
+  margin-top: 0.45em;
+  font-size: max(0.49em, 0.6rem);
+}
+
+.wordmark-slogan::before,
+.wordmark-slogan::after {
+  content: "";
+  flex: 1 1 0;
+  height: 1px;
+  background: currentcolor;
+  opacity: 0.6;
 }
 
 .wm-chrome,
@@ -226,16 +227,6 @@ html body {
   pointer-events: none;
 }
 
-.emblem-rays {
-  background: repeating-conic-gradient(
-    from 0deg,
-    rgb(var(--accent-gold-rgb) / 0.09) 0deg 2deg,
-    transparent 2deg 15deg
-  );
-  mask-image: radial-gradient(circle, #000 0%, transparent 68%);
-  -webkit-mask-image: radial-gradient(circle, #000 0%, transparent 68%);
-}
-
 .icon-orb {
   position: relative;
   isolation: isolate;
@@ -336,28 +327,97 @@ html body {
   transform: scale(1.08);
 }
 
-@keyframes lang-menu-in {
-  from {
-    opacity: 0;
-    transform: translate3d(0, -8px, 0) scale(0.96);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+.site-header {
+  pointer-events: none;
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.35s ease-out;
 }
 
-.lang-menu {
-  transform-origin: top right;
-  animation: lang-menu-in 0.35s var(--ease-cine) both;
+.site-header > * {
+  pointer-events: auto;
+}
+
+/* Keeps the links readable over a bright photo while the header has no glass of its own. */
+.site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -2rem;
+  z-index: -1;
+  background: linear-gradient(180deg, rgb(0 0 0 / 0.7), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+
+.site-header[data-state="docked"] {
+  transform: translate3d(0, -0.5rem, 0);
+}
+
+.site-header[data-state="docked"]::before {
+  opacity: 1;
+}
+
+.site-header[data-state="docked"] .header-glass::before {
+  opacity: 0;
+}
+
+.site-header[data-state="hidden"]:not(:focus-within) {
+  transform: translate3d(0, -110%, 0);
+  opacity: 0;
+  transition-duration: 0.35s, 0.25s;
+}
+
+.header-glass {
+  position: relative;
+}
+
+.header-glass::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  transition: opacity 0.4s ease-out;
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.1), rgb(255 255 255 / 0.04)), rgb(14 14 18 / 0.5);
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  backdrop-filter: blur(22px) saturate(170%);
   box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.08),
-    0 24px 50px -20px rgb(0 0 0 / 0.9),
-    0 0 40px -20px rgb(var(--accent-gold-rgb) / 0.35);
+    inset 0 1px 0 rgb(255 255 255 / 0.16),
+    inset 0 0 0 1px rgb(255 255 255 / 0.06),
+    0 16px 40px -18px rgb(0 0 0 / 0.7);
 }
 
-[dir="rtl"] .lang-menu {
-  transform-origin: top left;
+.header-button {
+  height: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  border-radius: 0.875rem;
+  color: rgb(255 255 255 / 0.88);
+  background: rgb(255 255 255 / 0.08);
+  transition:
+    background-color 0.2s ease-out,
+    color 0.2s ease-out;
+}
+
+.header-button:hover {
+  color: #fff;
+  background: rgb(255 255 255 / 0.16);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .header-glass::before {
+    background: #121216;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .site-header::before,
+  .header-glass::before {
+    transition: none;
+  }
 }
 
 @keyframes search-panel-in {
@@ -476,7 +536,7 @@ html body {
 }
 
 .glass-luxe-dark {
-  background: linear-gradient(145deg, rgb(20 20 24 / 0.95), rgb(10 10 12 / 0.92));
+  background: linear-gradient(145deg, rgb(20 20 24 / 0.985), rgb(10 10 12 / 0.985));
 }
 
 .border-luxe {
@@ -509,10 +569,6 @@ html body {
     linear-gradient(#000 0 0) content-box exclude,
     linear-gradient(#000 0 0);
   pointer-events: none;
-}
-
-.border-luxe-over::before {
-  z-index: 20;
 }
 
 .btn-luxe {
@@ -560,24 +616,6 @@ html body {
   color: var(--accent-gold-bright);
 }
 
-.luxe-frame {
-  border-radius: inherit;
-  padding: 1px;
-  background: radial-gradient(
-    320px circle at 50% 100%,
-    rgb(var(--accent-gold-rgb) / 0.95),
-    rgb(var(--accent-gold-rgb) / 0.18) 45%,
-    transparent 70%
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#000 0 0) content-box exclude,
-    linear-gradient(#000 0 0);
-}
-
 .luxe-edge {
   border-radius: inherit;
   padding: 1px;
@@ -595,52 +633,6 @@ html body {
   mask:
     linear-gradient(#000 0 0) content-box exclude,
     linear-gradient(#000 0 0);
-}
-
-.luxe-card {
-  background: linear-gradient(160deg, rgb(24 24 28 / 0.92), rgb(14 14 17 / 0.92) 60%);
-  border: 1px solid rgb(255 255 255 / 0.07);
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.06),
-    0 24px 50px -30px rgb(0 0 0 / 0.9);
-}
-
-.luxe-card::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  z-index: 2;
-  padding: 1px;
-  border-radius: inherit;
-  background: linear-gradient(
-    140deg,
-    rgb(255 244 222 / 0.9),
-    rgb(var(--accent-gold-rgb) / 0.5) 25%,
-    transparent 50%,
-    rgb(var(--accent-gold-rgb) / 0.6) 100%
-  );
-  -webkit-mask:
-    linear-gradient(#000 0 0) content-box,
-    linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask:
-    linear-gradient(#000 0 0) content-box exclude,
-    linear-gradient(#000 0 0);
-  opacity: 0;
-  transition: opacity 0.6s var(--ease-cine);
-  pointer-events: none;
-}
-
-.luxe-card:hover::before,
-.luxe-card:focus-within::before {
-  opacity: 1;
-}
-
-.luxe-card:hover {
-  box-shadow:
-    inset 0 1px 0 rgb(255 255 255 / 0.1),
-    0 40px 80px -30px rgb(0 0 0 / 0.95),
-    0 0 60px -20px rgb(var(--accent-gold-rgb) / 0.35);
 }
 
 .chip-luxe,
@@ -694,4 +686,186 @@ html body {
 .luxe-divider {
   height: 1px;
   background: linear-gradient(90deg, transparent, rgb(var(--accent-gold-rgb) / 0.35), transparent);
+}
+
+@property --rail-fade-left {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --rail-fade-right {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
+/* Room above and below the cards for their hover lift and shadow. It is equal on both sides, so half
+   the row's height is always the middle of the cards, whatever their height. */
+.rail {
+  --rail-room: 2rem;
+  margin-block: calc(var(--rail-room) * -1);
+}
+
+.rail-scroller {
+  --rail-fade: 4rem;
+  padding-block: var(--rail-room);
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--page-gutter);
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    rgb(0 0 0 / 0.4) calc(var(--rail-fade-left) * 0.45),
+    #000 var(--rail-fade-left),
+    #000 calc(100% - var(--rail-fade-right)),
+    rgb(0 0 0 / 0.4) calc(100% - var(--rail-fade-right) * 0.45),
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    rgb(0 0 0 / 0.4) calc(var(--rail-fade-left) * 0.45),
+    #000 var(--rail-fade-left),
+    #000 calc(100% - var(--rail-fade-right)),
+    rgb(0 0 0 / 0.4) calc(100% - var(--rail-fade-right) * 0.45),
+    transparent
+  );
+  transition:
+    --rail-fade-left 0.3s ease-out,
+    --rail-fade-right 0.3s ease-out;
+}
+
+[dir="ltr"] .rail-scroller[data-more-back="true"],
+[dir="rtl"] .rail-scroller[data-more-forward="true"] {
+  --rail-fade-left: var(--rail-fade);
+}
+
+[dir="ltr"] .rail-scroller[data-more-forward="true"],
+[dir="rtl"] .rail-scroller[data-more-back="true"] {
+  --rail-fade-right: var(--rail-fade);
+}
+
+.rail-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.rail-scroller > * {
+  flex-shrink: 0;
+  scroll-snap-align: start;
+}
+
+.rail-arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 10;
+  display: none;
+  width: 3rem;
+  height: 3rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: #fff;
+  background: rgb(28 28 33 / 0.96);
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.24),
+    0 10px 24px -8px rgb(0 0 0 / 0.9);
+  transform: translateY(-50%);
+  transition:
+    background-color 0.2s ease-out,
+    color 0.2s ease-out,
+    opacity 0.3s ease-out;
+}
+
+.rail-arrow[aria-disabled="true"] {
+  cursor: default;
+  opacity: 0.3;
+}
+
+.rail-arrow:not([aria-disabled="true"]):active {
+  transform: translateY(-50%) scale(0.94);
+}
+
+@media (hover: hover) {
+  .rail-arrow:not([aria-disabled="true"]):hover {
+    color: #0b0b0e;
+    background: var(--accent-gold-bright);
+  }
+}
+
+@media (width >= 48rem) {
+  .rail-scroller {
+    --rail-fade: 8rem;
+    /* Snapped cards stop clear of the fade, with the one before them showing through it. */
+    scroll-padding-inline: 5rem;
+  }
+
+  .rail-arrow {
+    display: flex;
+  }
+}
+
+/* One frame for every card. The border sits above the picture so it stays visible on any photo. */
+.card-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 0.05);
+  transition:
+    transform 0.35s var(--ease-cine),
+    box-shadow 0.35s var(--ease-cine),
+    background-color 0.35s ease-out;
+}
+
+.card-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  box-shadow:
+    inset 0 0 0 1px rgb(255 255 255 / 0.12),
+    inset 0 1px 0 rgb(255 255 255 / 0.12);
+  transition: box-shadow 0.35s ease-out;
+}
+
+.group:focus-visible > .card-frame::after,
+.card-frame[data-active="true"]::after {
+  box-shadow: inset 0 0 0 2px var(--accent-gold);
+}
+
+@media (hover: hover) {
+  .group:hover > .card-frame {
+    transform: translateY(-6px);
+    background: rgb(255 255 255 / 0.08);
+    box-shadow:
+      0 24px 36px -20px rgb(0 0 0 / 0.95),
+      0 10px 34px -14px rgb(var(--accent-gold-rgb) / 0.5);
+  }
+
+  .group:hover > .card-frame::after {
+    box-shadow: inset 0 0 0 1.5px var(--accent-gold);
+  }
+}
+
+@keyframes deal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+
+.deal-in {
+  animation: deal-in 0.4s var(--ease-cine) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .deal-in {
+    animation: none;
+  }
+
+  .group:hover > .card-frame {
+    transform: none;
+  }
 }

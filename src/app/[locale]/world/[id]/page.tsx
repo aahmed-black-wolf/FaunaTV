@@ -1,9 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { WorldScreen } from "@/components/worlds/world-screen";
+import { CollectionScreen } from "@/components/collections/collection-screen";
 import { WorldJsonLd } from "@/components/worlds/world-json-ld";
-import { resolveWorld, getHomeFeed } from "@/lib/catalog/catalog-queries";
+import { resolveWorld } from "@/lib/catalog/catalog-queries";
+import { getChromeNav } from "@/lib/layout/get-chrome-nav";
+import { getWorldPage } from "@/lib/collections/world-page";
 import { safe } from "@/lib/cache/safe";
 import { ContentUnavailable } from "@/components/layout/content-unavailable";
 import { unavailableMetadata } from "@/lib/seo/unavailable-metadata";
@@ -83,20 +85,24 @@ export default async function WorldPage({
 }) {
   const { locale: localeParam, id } = await params;
   const locale = resolveLocale(localeParam);
-  const [result, feedResult] = await Promise.all([
-    safe(`world ${id}`, () => resolveWorld(id)),
-    safe("world feed", getHomeFeed),
-  ]);
-  if (result.error || feedResult.error) return <ContentUnavailable locale={locale} />;
-  const resolved = result.data;
-  const feedData = feedResult.data;
+  const result = await safe(`world ${id}`, async () => {
+    const resolved = await resolveWorld(id);
+    const page = resolved && (await getWorldPage(locale, resolved.id));
+    return page && { row: resolved.row, page };
+  });
+  if (result.error) return <ContentUnavailable locale={locale} />;
+  if (!result.data) notFound();
 
-  if (!resolved) notFound();
-
+  const { row, page } = result.data;
   return (
     <>
-      <WorldJsonLd world={resolved.row} locale={locale} />
-      <WorldScreen id={id} feed={feedData} />
+      <WorldJsonLd world={row} locale={locale} />
+      <CollectionScreen
+        kind="world"
+        collection={page}
+        chrome={await getChromeNav(locale)}
+        locale={locale}
+      />
     </>
   );
 }

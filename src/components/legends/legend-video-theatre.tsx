@@ -12,10 +12,10 @@ import {
   wikimediaTranscodePrefix,
   type VideoRendition,
 } from "@/lib/catalog/video-source";
-import { useReveal } from "@/hooks/common/use-reveal";
+import { ShelfRow } from "@/components/common/shelf-row";
 import { VideoCard } from "@/components/common/video-card";
 import { Badge } from "@/components/ui/badge";
-import { Eyebrow } from "@/components/common/eyebrow";
+import { CardArtwork } from "@/components/common/card-artwork";
 import { ExpandIcon, CollapseIcon, PlayIcon, GlobeIcon } from "@/components/ui/icon";
 import { useTrackVideoWatch } from "@/hooks/legends/use-track-activity";
 
@@ -157,19 +157,22 @@ function FullscreenButton({ targetRef }: { targetRef: React.RefObject<HTMLDivEle
 export function LegendVideoTheatre({
   videos,
   fallbackImage,
+  facts,
 }: {
   videos: LegendVideoRow[];
   fallbackImage?: string | null;
+  /** What there is to know about the animal, shown beside the film. */
+  facts?: React.ReactNode;
 }) {
-  const revealRef = useReveal<HTMLElement>();
   const [activeId, setActiveId] = useState(videos[0]?.id ?? null);
+  const [started, setStarted] = useState(false);
   const [startSeconds, setStartSeconds] = useState<number | null>(null);
   const [fileFailed, setFileFailed] = useState(false);
   const frameRef = useRef<HTMLDivElement>(null);
   const fileRef = useRef<HTMLVideoElement>(null);
   const locale = useLocale();
   const t = useTranslations();
-  useTrackVideoWatch(activeId);
+  useTrackVideoWatch(started ? activeId : null);
 
   const host = useSyncExternalStore(
     NO_SUBSCRIBE,
@@ -231,7 +234,7 @@ export function LegendVideoTheatre({
   const chaptersData = normalizeChapters(active.chapters);
   const source = resolveVideoSource(playbackUrl, {
     startSeconds,
-    autoplay: startSeconds !== null,
+    autoplay: started,
     host,
   });
 
@@ -250,9 +253,9 @@ export function LegendVideoTheatre({
     const element = fileRef.current;
     const resumeAt = resumeAtRef.current;
     resumeAtRef.current = null;
-    if (!element || resumeAt === null) return;
-    element.currentTime = resumeAt;
-    if (wasPlayingRef.current) {
+    if (!element) return;
+    if (resumeAt !== null) element.currentTime = resumeAt;
+    if (resumeAt === null ? started : wasPlayingRef.current) {
       void element.play().catch(() => {
       });
     }
@@ -262,29 +265,26 @@ export function LegendVideoTheatre({
   const selectVideo = (id: string) => {
     if (id === activeId) return;
     setActiveId(id);
+    setStarted(true);
     setStartSeconds(null);
     setFileFailed(false);
   };
 
   return (
-    <section
-      ref={revealRef}
-      id="theatre"
-      className="reveal relative scroll-mt-24 py-16 md:py-24"
-    >
-      <div className="wide-container">
-        <Eyebrow label={t("legendPage.theatre.eyebrow")} className="mb-10 md:mb-14" />
+    <section id="theatre" className="py-6 md:py-10">
+      <div className={facts ? "page-container" : "wide-container"}>
+        <h2 className="sr-only">{t("legendPage.theatre.title")}</h2>
 
         <div className="relative">
           <div
-            className="ambient-glow pointer-events-none absolute -inset-6 -z-10 opacity-70 md:-inset-10"
-            aria-hidden="true"
-          />
-
-          <div key={active.id} className="animate-panel-in">
+            key={active.id}
+            className={`animate-panel-in ${
+              facts ? "grid gap-5 lg:grid-cols-[minmax(0,1fr)_24rem] lg:items-start lg:gap-6" : ""
+            }`}
+          >
             <div
               ref={frameRef}
-              className="relative aspect-video w-full overflow-hidden rounded-[1.75rem] border border-edge bg-black shadow-[0_40px_90px_-20px_rgba(0,0,0,0.9)]"
+              className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black max-sm:-mx-(--page-gutter) max-sm:w-auto max-sm:rounded-none"
             >
               {source?.kind === "file" ? (
                 <>
@@ -298,6 +298,7 @@ export function LegendVideoTheatre({
                     preload="metadata"
                     onError={() => setFileFailed(true)}
                     onLoadedMetadata={handleLoadedMetadata}
+                    onPlay={() => setStarted(true)}
                     className="h-full w-full bg-black"
                   />
                   {renditions.length > 1 && (
@@ -329,6 +330,28 @@ export function LegendVideoTheatre({
                     </div>
                   )}
                 </>
+              ) : source && !started ? (
+                <button
+                  type="button"
+                  onClick={() => setStarted(true)}
+                  aria-label={t("legendPage.theatre.play", { title: active.title })}
+                  className="group absolute inset-0 outline-none focus-visible:ring-4 focus-visible:ring-accent-gold focus-visible:ring-inset"
+                >
+                  <CardArtwork
+                    src={poster}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1280px) 1200px, 100vw"
+                    className="object-cover"
+                  />
+                  <span aria-hidden="true" className="absolute inset-0 bg-black/25" />
+                  <span
+                    aria-hidden="true"
+                    className="absolute top-1/2 left-1/2 flex h-18 w-18 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-accent-gold text-black transition-transform duration-300 group-hover:scale-110 md:h-24 md:w-24"
+                  >
+                    <PlayIcon className="h-7 w-7 translate-x-0.5 md:h-9 md:w-9" />
+                  </span>
+                </button>
               ) : source ? (
                 <iframe
                   key={source.url}
@@ -336,7 +359,7 @@ export function LegendVideoTheatre({
                   title={active.title}
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
-                  loading="lazy"
+                  onLoad={(event) => event.currentTarget.focus({ preventScroll: true })}
                   className="h-full w-full"
                 />
               ) : (
@@ -344,37 +367,40 @@ export function LegendVideoTheatre({
                   {t("legendPage.theatre.unavailable")}
                 </div>
               )}
-              <FullscreenButton targetRef={frameRef} />
+              {source?.kind === "file" && <FullscreenButton targetRef={frameRef} />}
             </div>
 
-            <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
-              <h3 className="font-heading text-xl font-black text-white md:text-2xl">
-                {active.title}
-              </h3>
-              <div className="flex shrink-0 items-center gap-2">
-                {active.audio_lang === "en" && (
-                  <span
-                    title={t("legendPage.theatre.audioEnglishOnlyAria")}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-edge-strong bg-white/[0.06] px-2.5 py-1 text-micro font-semibold text-neutral-200"
-                  >
-                    <GlobeIcon className="h-3 w-3 text-neutral-400" />
-                    {t("legendPage.theatre.audioEnglishOnly")}
-                  </span>
-                )}
-                {chaptersData.duration && (
-                  <span
-                    dir="ltr"
-                    className="rounded-full bg-white/5 px-3 py-1 font-mono text-xs text-neutral-300"
-                  >
-                    {chaptersData.duration}
-                  </span>
-                )}
-                <Badge>{videoTypeLabel(locale, active.video_type)}</Badge>
+            <div className={facts ? "rounded-2xl bg-white/[0.05] p-5 md:p-6" : ""}>
+              <div className={facts ? "" : "mt-4 flex flex-wrap items-center justify-between gap-3"}>
+                <h3 className="font-sans text-lg leading-snug font-bold text-white md:text-xl">
+                  {active.title}
+                </h3>
+                <div className={`flex shrink-0 flex-wrap items-center gap-2 ${facts ? "mt-3" : ""}`}>
+                  {active.audio_lang === "en" && (
+                    <span
+                      title={t("legendPage.theatre.audioEnglishOnlyAria")}
+                      className="inline-flex items-center gap-1.5 rounded-full border border-edge-strong bg-white/[0.06] px-2.5 py-1 text-micro font-semibold text-neutral-200"
+                    >
+                      <GlobeIcon className="h-3 w-3 text-neutral-400" />
+                      {t("legendPage.theatre.audioEnglishOnly")}
+                    </span>
+                  )}
+                  {chaptersData.duration && (
+                    <span
+                      dir="ltr"
+                      className="rounded-full bg-white/5 px-3 py-1 font-mono text-xs text-neutral-300"
+                    >
+                      {chaptersData.duration}
+                    </span>
+                  )}
+                  <Badge>{videoTypeLabel(locale, active.video_type)}</Badge>
+                </div>
               </div>
+              {facts && <div className="mt-5 border-t border-white/10 pt-4">{facts}</div>}
             </div>
 
             {chaptersData.items.length > 0 && source?.supportsSeek && (
-              <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+              <ul className={`grid gap-2 sm:grid-cols-2 ${facts ? "lg:col-span-2 lg:grid-cols-3" : "mt-5"}`}>
                 {chaptersData.items.map((chapter, i) => {
                   const seconds = timestampToSeconds(chapter.time);
                   const isCurrent = startSeconds === seconds;
@@ -382,7 +408,10 @@ export function LegendVideoTheatre({
                     <li key={i}>
                       <button
                         type="button"
-                        onClick={() => setStartSeconds(seconds)}
+                        onClick={() => {
+                          setStarted(true);
+                          setStartSeconds(seconds);
+                        }}
                         className={`group flex w-full items-center gap-3 rounded-xl border px-3 py-2 text-start transition-colors duration-300 ${
                           isCurrent
                             ? "border-accent-gold/40 bg-white/[0.06]"
@@ -405,27 +434,20 @@ export function LegendVideoTheatre({
           </div>
 
           {videos.length > 1 && (
-            <div className="scrollbar-none mt-10 -mx-4 overflow-x-auto px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
-              <div className="flex gap-4 pb-2">
-                {videos.map((video) => {
-                  const meta = normalizeChapters(video.chapters);
-                  const image =
-                    videoThumbnail(videoSourceUrl(video), video.poster_url) ??
-                    fallbackImage;
-                  return (
-                    <VideoCard
-                      key={video.id}
-                      size="md"
-                      title={video.title}
-                      badge={videoTypeLabel(locale, video.video_type)}
-                      image={image}
-                      duration={meta.duration}
-                      isActive={video.id === active.id}
-                      onSelect={() => selectVideo(video.id)}
-                    />
-                  );
-                })}
-              </div>
+            <div className="mt-8">
+              <ShelfRow>
+                {videos.map((video) => (
+                  <VideoCard
+                    key={video.id}
+                    title={video.title}
+                    subtitle={videoTypeLabel(locale, video.video_type)}
+                    image={videoThumbnail(videoSourceUrl(video), video.poster_url) ?? fallbackImage}
+                    duration={normalizeChapters(video.chapters).duration}
+                    isActive={video.id === active.id}
+                    onSelect={() => selectVideo(video.id)}
+                  />
+                ))}
+              </ShelfRow>
             </div>
           )}
         </div>

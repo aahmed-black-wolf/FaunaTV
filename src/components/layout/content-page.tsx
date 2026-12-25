@@ -1,5 +1,4 @@
 import { Eyebrow } from "@/components/common/eyebrow";
-import { LuxeTitle } from "@/components/common/luxe-title";
 import { AdSlot } from "@/components/ads/ad-slot";
 
 export function ContentPage({
@@ -38,7 +37,7 @@ export function ContentPage({
           <div className="max-w-3xl">
             <Eyebrow label={eyebrow} size="lg" />
             <h1 className="mt-6 font-heading text-[clamp(2.4rem,1.6rem+3vw,4rem)] font-black leading-[1.12] tracking-[-0.015em]">
-              <LuxeTitle title={title} />
+              {title}
             </h1>
             {lede && <p className="mt-6 max-w-2xl text-lede leading-body text-neutral-300/80">{lede}</p>}
             {headerExtra}

@@ -5,7 +5,14 @@ import { useEffect, useRef, useState } from "react";
 import { Link } from "@/components/ui/link";
 import { Button } from "@/components/ui/button";
 import { CloseIcon } from "@/components/ui/icon";
+import { markNoticeShown } from "@/lib/consent/consent";
 import { useConsent } from "@/state/consent/consent-state";
+
+const NOTICE_DELAY_MS = 4000;
+const NOTICE_VISIBLE_MS = 12000;
+
+const NOTICE_CHOICE =
+  "min-h-10 rounded-full bg-white/10 px-4 text-caption font-bold text-white transition-colors duration-300 hover:bg-white/20";
 
 function PreferencesDialog({ onClose }: { onClose: () => void }) {
   const t = useTranslations();
@@ -153,61 +160,83 @@ function PreferencesDialog({ onClose }: { onClose: () => void }) {
   );
 }
 
+/** Shows up once the visitor has settled in, then leaves on its own if they carry on browsing. */
+function ConsentNotice() {
+  const t = useTranslations("consent");
+  const { decide, openPreferences } = useConsent();
+  const [visible, setVisible] = useState(false);
+  const [held, setHeld] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      markNoticeShown();
+      setVisible(true);
+    }, NOTICE_DELAY_MS);
+    return () => clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    if (!visible || held) return;
+    const timer = setTimeout(() => setVisible(false), NOTICE_VISIBLE_MS);
+    return () => clearTimeout(timer);
+  }, [visible, held]);
+
+  return (
+    <div
+      role="region"
+      aria-label={t("bannerAria")}
+      inert={!visible}
+      onPointerEnter={() => setHeld(true)}
+      onPointerLeave={() => setHeld(false)}
+      onFocus={() => setHeld(true)}
+      onBlur={() => setHeld(false)}
+      className={`fixed inset-x-3 bottom-[max(0.75rem,env(safe-area-inset-bottom))] z-40 rounded-2xl border border-edge bg-[#141416] py-3 ps-4 pe-3 shadow-xl transition-[opacity,translate] duration-500 sm:inset-x-auto sm:start-5 sm:bottom-5 sm:w-[340px] ${
+        visible ? "" : "pointer-events-none translate-y-4 opacity-0"
+      }`}
+    >
+      <div className="flex items-start gap-2">
+        <p className="min-w-0 flex-1 pt-1 text-caption leading-relaxed text-neutral-200">
+          {t("bannerBody")}
+        </p>
+        <button
+          type="button"
+          onClick={() => setVisible(false)}
+          aria-label={t("dialogClose")}
+          className="-me-1 -mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-neutral-400 transition-colors duration-300 hover:text-white"
+        >
+          <CloseIcon className="h-4 w-4" />
+        </button>
+      </div>
+      <div className="mt-1 flex items-center gap-2">
+        <button type="button" onClick={() => decide("granted")} className={NOTICE_CHOICE}>
+          {t("acceptAll")}
+        </button>
+        <button type="button" onClick={() => decide("denied")} className={NOTICE_CHOICE}>
+          {t("rejectAll")}
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            setVisible(false);
+            openPreferences();
+          }}
+          className="ms-auto min-h-10 px-2 text-caption text-neutral-400 underline-offset-4 transition-colors duration-300 hover:text-white hover:underline"
+        >
+          {t("managePreferences")}
+        </button>
+      </div>
+    </div>
+  );
+}
+
 export function ConsentBanner() {
-  const t = useTranslations();
-  const {
-    ready,
-    consent: record,
-    preferencesOpen,
-    hydrate,
-    decide,
-    openPreferences,
-    closePreferences,
-  } = useConsent();
+  const { noticeDue, preferencesOpen, hydrate, closePreferences } = useConsent();
 
   useEffect(hydrate, [hydrate]);
 
-  const showBanner = ready && record === null;
-
   return (
     <>
-      {showBanner && (
-        <div
-          role="region"
-          aria-label={t("consent.bannerAria")}
-          className="fixed inset-x-0 bottom-0 z-[90] p-4 md:p-6"
-        >
-          <div className="mx-auto flex w-full max-w-4xl flex-col gap-5 rounded-3xl border border-edge bg-[#0f0f0f]/95 p-6 shadow-2xl md:flex-row md:items-center md:gap-8 md:p-7">
-            <div className="min-w-0 flex-1">
-              <p className="font-heading text-base font-black text-white">
-                {t("consent.bannerTitle")}
-              </p>
-              <p className="mt-2 text-caption leading-relaxed text-neutral-400">
-                {t("consent.bannerBody")}{" "}
-                <Link
-                  href="/legal/cookies"
-                  className="rounded-md font-medium text-accent-gold underline decoration-accent-gold/35 underline-offset-4 transition-colors duration-300 hover:decoration-accent-gold"
-                >
-                  {t("consent.readPolicy")}
-                </Link>
-              </p>
-            </div>
-
-            <div className="flex shrink-0 flex-col gap-2.5 sm:flex-row md:flex-col lg:flex-row">
-              <Button variant="accent" size="sm" onClick={() => decide("granted")}>
-                {t("consent.acceptAll")}
-              </Button>
-              <Button variant="secondary" size="sm" onClick={() => decide("denied")}>
-                {t("consent.rejectAll")}
-              </Button>
-              <Button variant="ghost" size="sm" onClick={openPreferences}>
-                {t("consent.managePreferences")}
-              </Button>
-            </div>
-          </div>
-        </div>
-      )}
-
+      {noticeDue && <ConsentNotice />}
       {preferencesOpen && <PreferencesDialog onClose={closePreferences} />}
     </>
   );

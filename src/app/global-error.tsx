@@ -20,9 +20,7 @@ export default function GlobalError({
   return (
     <html lang="ar" dir="rtl" className={`${FONT_VARIABLES} h-full antialiased`}>
       <body className="min-h-full font-sans">
-        <div aria-hidden="true" className="nf-backdrop">
-          <div className="luxe-grid absolute inset-0" />
-        </div>
+        <div aria-hidden="true" className="nf-backdrop" />
         <div className="flex min-h-screen flex-col items-center justify-center px-6 py-24 text-center">
           <NotFoundScene code="!" />
 

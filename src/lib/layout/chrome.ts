@@ -4,7 +4,7 @@ import type { Translator } from "@/i18n/types";
 
 export type ChromeNav = {
   sections: { id: string; title: string }[];
-  worlds: { id: string; title: string; href: string; count: number }[];
+  worlds: { id: string; title: string; href: string }[];
   topLegends: { id: string; name: string; href: string }[];
 };
 
@@ -23,7 +23,6 @@ export function chromeFromFeed(
       id: banner.id,
       title: banner.title,
       href: banner.href,
-      count: banner.count,
     })),
     topLegends: legends
       .filter((legend) => legend.is_featured)

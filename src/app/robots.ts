@@ -30,13 +30,16 @@ const AI_AND_SEARCH_AGENTS = [
   "MistralAI-User",
 ];
 
+/** Search engines that render the home page need the cards it requests. */
+const ALLOWED = ["/", "/api/home/"];
+
 const DISALLOWED = ["/studio", "/api"];
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: DISALLOWED },
-      { userAgent: AI_AND_SEARCH_AGENTS, allow: "/", disallow: DISALLOWED },
+      { userAgent: "*", allow: ALLOWED, disallow: DISALLOWED },
+      { userAgent: AI_AND_SEARCH_AGENTS, allow: ALLOWED, disallow: DISALLOWED },
     ],
     sitemap: [
       `${SITE_URL}/sitemap.xml`,

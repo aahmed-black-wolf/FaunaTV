@@ -137,44 +137,36 @@ export function DepthMeter({
   return (
     <nav
       aria-label={label}
-      className="pointer-events-none fixed start-0 top-1/2 z-30 hidden -translate-y-1/2 ps-5 lg:flex xl:ps-8"
+      className="fixed start-0 top-1/2 z-30 hidden w-(--page-gutter-lg) -translate-y-1/2 lg:block"
     >
-      <ol className="pointer-events-auto flex flex-col gap-0">
+      <ol>
         {marks.map((mark, index) => {
           const isActive = active === mark.id;
           return (
-            <li key={mark.id} className="flex">
+            <li key={mark.id}>
               <a
                 href={`#${mark.id}`}
                 data-active={isActive}
                 aria-current={isActive ? "true" : undefined}
-                className={`ocean-meter-tick group/tick flex items-center gap-3 rounded-full py-2.5 pe-3 outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--ocean-glow)/0.7)] ${
-                  isActive
-                    ? "text-[rgb(var(--ocean-glow))] opacity-100"
-                    : "text-neutral-500 opacity-55 hover:opacity-90"
-                }`}
+                className="ocean-meter-tick group/tick relative flex h-9 items-center justify-center outline-none"
               >
-                <span className="relative flex h-4 w-2 items-center justify-center">
-                  {index > 0 && (
-                    <span
-                      aria-hidden="true"
-                      className="absolute -top-2.5 bottom-1/2 w-px bg-[rgb(var(--ocean-tint)/0.35)]"
-                    />
-                  )}
+                {index > 0 && (
                   <span
                     aria-hidden="true"
-                    className="ocean-meter-dot h-1.5 w-1.5 rounded-full bg-[rgb(var(--ocean-tint)/0.7)]"
+                    className="absolute -top-1/2 h-full w-px bg-[rgb(var(--ocean-tint)/0.35)]"
                   />
-                </span>
-
-                <span className="flex flex-col leading-none">
-                  <span className="text-nano font-bold tracking-[0.14em] uppercase">
-                    {mark.label}
-                  </span>
+                )}
+                <span
+                  aria-hidden="true"
+                  className="ocean-meter-dot relative h-1.5 w-1.5 rounded-full bg-[rgb(var(--ocean-tint))]"
+                />
+                {/* The gutter only has room for the dot, so the name opens over the page when asked for. */}
+                <span className="pointer-events-none absolute start-full flex items-center gap-2 rounded-full border border-white/15 bg-[rgb(var(--ocean-abyss))] px-3 py-1.5 text-caption font-bold whitespace-nowrap text-white opacity-0 transition-opacity duration-200 group-hover/tick:opacity-100 group-focus-visible/tick:opacity-100">
+                  {mark.label}
                   {mark.depth && (
-                    <span dir="ltr" className="mt-1 text-nano tabular-nums opacity-70 rtl:text-right">
+                    <bdi className="font-medium text-[rgb(var(--ocean-glow))] tabular-nums">
                       {mark.depth}
-                    </span>
+                    </bdi>
                   )}
                 </span>
               </a>

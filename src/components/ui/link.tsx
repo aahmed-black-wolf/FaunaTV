@@ -12,7 +12,8 @@ export type AppLinkProps = Omit<LinkProps, "href"> &
     ref?: Ref<HTMLAnchorElement>;
   };
 
+/** `data-google-vignette` keeps AdSense from covering the screen with an ad between two pages. */
 export function Link({ href, prefetch = false, ...props }: AppLinkProps) {
   const locale = useLocale();
-  return <NextLink href={localizeHref(href, locale)} prefetch={prefetch} {...props} />;
+  return <NextLink href={localizeHref(href, locale)} prefetch={prefetch} data-google-vignette="false" {...props} />;
 }
