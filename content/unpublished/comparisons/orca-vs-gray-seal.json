@@ -1,0 +1,47 @@
+{
+  "slug": "orca-vs-gray-seal",
+  "animalASlug": "orca",
+  "animalBSlug": "gray-seal",
+  "imageQueries": [
+    "orca and gray seal comparison",
+    "Orcinus orca Halichoerus grypus",
+    "marine mammal predator comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Orcinus orca and Halichoerus grypus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Orca vs Gray Seal",
+    "slug": "orca-vs-gray-seal",
+    "summary": "The ocean's apex predator and one of the North Atlantic's most successful diving seals — a matchup where one species actively hunts the other in the wild.",
+    "keyDifferences": "The orca is the largest dolphin, weighing up to 8,500 kg and hunting cooperatively in pods using echolocation and coordinated strategies, while the gray seal is a much smaller pinniped weighing up to 310 kg that dives to over 100 metres to hunt fish. The orca is found in every ocean on Earth, while the gray seal is restricted to the North Atlantic. The orca is a warm-blooded mammal with a complex social structure and cultural knowledge passed between generations, while the gray seal is a deep-diving specialist that hauls out on land to breed and moult.",
+    "similarities": "Both are marine mammals that depend on healthy ocean ecosystems, both are intelligent, social species with complex behaviours, and both face conservation concerns, though from very different threats — the orca from pollution and prey depletion, the gray seal from bycatch and historical culling programmes.",
+    "body": "Unlike many Fauna TV matchups, orcas and gray seals genuinely interact in the wild — orcas prey on seals in North Atlantic waters, and gray seals have adapted their hauling-out behaviour partly in response to orca predation pressure. The orca's intelligence and cooperative hunting make it one of the most formidable predators in any ocean, capable of coordinated strategies that no seal can match individually. The gray seal's diving ability — exceeding 100 metres and lasting over 15 minutes — is impressive by any standard, and its seasonal haul-outs on rocky coasts provide partial refuge, though orcas occasionally hunt at shorelines too. Both species demonstrate remarkable cognitive abilities: orcas in their cultural knowledge-sharing pods, and gray seals in their individual problem-solving during fishing dives.",
+    "seoTitle": "Orca vs Gray Seal: Predator and Prey in the North Atlantic",
+    "seoDescription": "A factual orca vs gray seal comparison: a matchup that occurs in the wild, with documented predation dynamics.",
+    "keywords": [
+      "orca vs gray seal",
+      "marine mammal comparison",
+      "predator prey north atlantic"
+    ],
+    "imageAlt": "An orca and a gray seal shown side by side"
+  },
+  "ar": {
+    "title": "الأوركا مقابل الفقمة الرمادية",
+    "slug": "orca-vs-gray-seal",
+    "summary": "مفترس المحيط القمّي وأحد ناجحي فقمة الشمال الأطلسي الغوصًا — مواجهة يصطاد فيها نوع فعليًا الآخر في البرية.",
+    "keyDifferences": "الأوركا أكبر دلفين، تزن حتى 8,500 كجم وتصطاد تعاونيًا في مجموعات باستخدام تحديد الصدى واستراتيجيات منسّقة، بينما الفقمة الرمادية زعنفيات أصغر بكثير تزن حتى 310 كجم تغوص إلى أكثر من 100 متر لصيد الأسماك. الأوركا توجد في كل محيط على الأرض، بينما الفقمة الرمادية منحصرة في شمال الأطلسي. الأوركا ثديي ذو دم دافئ ببنية اجتماعية معقدة ومعرفة ثقافية تنتقل بين الأجيال، بينما الفقمة الرمادية متخصصة في الغوص العميق تستريح على اليابسة للتكاثر والتساقط.",
+    "similarities": "كلاهما ثديي بحري يعتمد على محيطات صحية، وكلاهما نوع ذكي اجتماعي بسلوك معقد، وكلاهما يواجه مخاوف حفظية، وإن كانت من تهديدات مختلفة — الأوركا من التلوث ونضوب الفرائس، والفقمة من الصيد العضوي وبرامج الإعدام التاريخية.",
+    "body": "خلافًا لعدة مواجهات أخرى في فاونا تيفي، تتداخل الأوركا والفقمة الرمادية فعليًا في البرية — تصطاد الأوركا الفقمة في مياه شمال الأطلسي، وتكيفت الفقمة الرمادية بسلوك استراحاتها جزئيًا استجابةً لضغط افتراس الأوركا. ذكاء الأوركا وصيدها التعاوني يجعلانها من أخطر المفترسات في أي محيط، بقدرات على استراتيجيات منسّقة لا تضاهيها أي فقمة فرديًا. قدرة الفقمة الرمادية على الغوص — تتجاوز 100 متر وتستمر أكثر من 15 دقيقة — مبهرة بأي معيار، واستراحاتها الموسمية على السواحل الصخرية توفر ملاذًا جزئيًا، وإن كانت الأوركا تصطاد على الشواطئ أحيانًا أيضًا. يظهر كلا النوعين قدرات إدراكية لافتة: الأوركا في مجموعاتها التي تشارك المعرفة الثقافية، والفقمة في حل مشاكلها الفردي أثناء غوصاتها الصيدية.",
+    "seoTitle": "الأوركا مقابل الفقمة الرمادية: المفترس والفريسة في شمال الأطلسي",
+    "seoDescription": "مقارنة واقعية بين الأوركا والفقمة الرمادية: مواجهة تحدث في البرية بديناميكيات افتراس موثقة.",
+    "keywords": [
+      "الأوركا مقابل الفقمة الرمادية",
+      "مقارنة الثدييات البحرية"
+    ],
+    "imageAlt": "أوركا وفقمة رمادية معروضان جنبًا إلى جنب"
+  }
+}

@@ -2,52 +2,52 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import nextTs from "eslint-config-next/typescript";
 
-const eslintConfig = defineConfig([
+const forbid = (...patterns) => ({
+  "no-restricted-imports": ["error", { patterns }],
+});
+
+const NO_APP = { group: ["@/app/*"], message: "Nothing imports from the routes." };
+const NO_DATABASE_CLIENT = {
+  group: ["@/lib/supabase/*", "@supabase/*"],
+  message: "Queries live in src/lib/db, so the database can move without touching this layer.",
+};
+const NO_UI_LAYERS = {
+  group: ["@/components/*", "@/hooks/*", "@/state/*"],
+  message: "src/lib must stay usable without React components.",
+};
+
+export default defineConfig([
   ...nextVitals,
   ...nextTs,
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+  globalIgnores([".next/**", ".open-next/**", "out/**", "build/**", "next-env.d.ts", ".remember/**"]),
   {
     rules: {
       "no-console": ["error", { allow: ["warn", "error"] }],
     },
   },
   {
-    /**
-     * The blog content engine is a set of Node CLI scripts, not application
-     * code. Three of the app's rules are actively wrong for it:
-     *
-     * - `no-console`: a generator that reports nothing while writing 100
-     *   articles is unusable. stdout IS the interface here.
-     * - `no-assign-module-variable`: this is a Next bundler rule about the
-     *   `module` global in bundled code. These files are plain ESM run by
-     *   `node`, never bundled, and `const module = await import(...)` is the
-     *   ordinary way to load one.
-     * - `import/no-anonymous-default-export`: content files are data
-     *   documents whose whole purpose is one default-exported object.
-     */
-    // Same reasoning for scripts/seo/: the coverage report's entire output is
-    // a table on stdout, so `no-console` would forbid it from doing its job.
-    // And for scripts/assets/: the asset builder's output is the list of files
-    // it wrote and how large each one came out, which is the only way to see
-    // that a re-export has not quietly reintroduced a megabyte.
+    files: ["src/components/**", "src/hooks/**"],
+    ignores: ["src/components/ui/**"],
+    rules: forbid(NO_APP, NO_DATABASE_CLIENT),
+  },
+  {
+    files: ["src/components/ui/**"],
+    rules: forbid(NO_APP, NO_DATABASE_CLIENT, {
+      regex: "^@/(components/(?!ui/)|hooks/|lib/db/)",
+      message: "src/components/ui knows nothing about features.",
+    }),
+  },
+  {
+    files: ["src/lib/**", "src/i18n/**", "src/types/**"],
+    rules: forbid(NO_APP, NO_UI_LAYERS, NO_DATABASE_CLIENT),
+  },
+  {
+    // The data layer itself, sign-in, and the callers that choose which client a query runs with.
     files: [
-      "scripts/blog-engine/**/*.mjs",
-      "scripts/seo/**/*.mjs",
-      "scripts/assets/**/*.mjs",
+      "src/lib/{db,supabase,auth,premium}/**",
+      "src/lib/catalog/catalog-queries.ts",
+      "src/lib/studio/media.ts",
     ],
-    rules: {
-      "no-console": "off",
-      "@next/next/no-assign-module-variable": "off",
-      "import/no-anonymous-default-export": "off",
-    },
+    rules: forbid(NO_APP, NO_UI_LAYERS),
   },
 ]);
-
-export default eslintConfig;

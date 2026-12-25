@@ -1,0 +1,120 @@
+{
+  "key": "electric-eel-hunting",
+  "category": "predators",
+  "tags": [
+    "predation",
+    "field-research"
+  ],
+  "imageQueries": [
+    "electric eel underwater",
+    "Electrophorus electric eel",
+    "electric eel amazon river"
+  ],
+  "sources": [
+    {
+      "title": "Unexpected species diversity in electric eels with a description of the strongest living bioelectricity generator",
+      "publisher": "Nature Communications (de Santana et al., 2019)",
+      "note": "Recognised three Electrophorus species; Electrophorus voltai was recorded producing discharges of about 860 volts."
+    },
+    {
+      "title": "Electric eels use high-voltage to track fast-moving prey; Electric eels concentrate their electric field to induce involuntary fatigue in struggling prey",
+      "publisher": "Nature Communications and Current Biology (Catania, 2014–2015)",
+      "note": "High-voltage volleys make prey twitch and reveal position, and can fatigue prey muscles so escape fails."
+    },
+    {
+      "title": "Social predation in electric eels",
+      "publisher": "Ecology and Evolution (Bastos et al., 2021)",
+      "note": "On Marajó Island, Brazil, groups of electric eels were observed herding and jointly attacking schools of fish."
+    }
+  ],
+  "en": {
+    "title": "The Electric Eel Hunts by Remote Control — and Sometimes in Packs",
+    "slug": "electric-eel-hunting",
+    "imageAlt": "An electric eel curving through dark Amazonian water",
+    "excerpt": "It is not an eel, it can generate close to 860 volts, and it hunts by forcing its prey's muscles to betray it. The electric eel is less a fish with a battery than a predator with a weapon system.",
+    "seoTitle": "Electric Eel Hunting: Remote Control and 860 Volts",
+    "seoDescription": "Electric eels force prey to twitch, fatigue their muscles, leap from the water, and sometimes hunt in groups. Inside the hunting system of Electrophorus.",
+    "ogTitle": "The Electric Eel Hunts by Remote Control",
+    "ogDescription": "High-voltage volleys that make hidden prey reveal itself, curling attacks that exhaust struggling fish, and group hunts in Brazil. How electric eels hunt.",
+    "keywords": [
+      "electric eel hunting",
+      "electric eel voltage",
+      "Electrophorus voltai",
+      "electric eel remote control prey",
+      "leaping electric eel",
+      "social hunting electric eels"
+    ],
+    "keyTakeaways": [
+      "The electric eel is a knifefish, not a true eel, and since 2019 scientists recognise three Electrophorus species.",
+      "The strongest, Electrophorus voltai, has been recorded at about 860 volts — the strongest bioelectric discharge known.",
+      "Low-voltage pulses serve as electrolocation; high-voltage volleys are the weapon.",
+      "A high-voltage volley can make hidden prey twitch involuntarily, revealing its position — a form of remote control.",
+      "By curling around prey, an eel concentrates its field and can fatigue the prey's muscles so it cannot escape.",
+      "In one Brazilian lake, electric eels were observed herding fish and attacking in coordinated groups."
+    ],
+    "faq": [
+      {
+        "question": "How many volts can an electric eel produce?",
+        "answer": "It depends on the species. Since a 2019 revision recognising three Electrophorus species, the strongest recorded discharge is about 860 volts from Electrophorus voltai. Other species produce lower, though still formidable, voltages."
+      },
+      {
+        "question": "Is an electric eel actually an eel?",
+        "answer": "No. Despite the name and the long body, it is a knifefish, more closely related to catfish than to true eels. Most of its body is taken up by electric organs, with the vital organs compressed into the front portion."
+      },
+      {
+        "question": "Can an electric eel kill a person?",
+        "answer": "Deaths directly from the shock are considered rare, but the discharge can stun, cause intense pain and muscle contractions, and incapacitate a person in water, where drowning becomes the real danger. It is an animal to observe from a respectful distance."
+      },
+      {
+        "question": "Do electric eels really hunt in groups?",
+        "answer": "In at least one place, yes. Researchers documented groups of electric eels on Marajó Island in Brazil herding schools of small fish and then attacking together with coordinated discharges. Whether this happens widely elsewhere is not yet known."
+      }
+    ],
+    "markdown": "The electric eel is misnamed twice over. It is not an eel — it is a knifefish, kin to catfish — and electricity is not an accessory it carries. Electricity is most of what it is. The organs that generate its discharge occupy the great majority of its two-metre body, while its heart, gut, and other vital parts are compressed into the front fifth, like a crew cabin on a vessel that is mostly engine.\n\nThat engine can produce, in the strongest species, a discharge of about 860 volts. But the voltage is the least interesting part of the story. What the eel does with it, as a hunter, is stranger and more precise than a simple shock.\n\n## Three species, one record holder {#species}\n\nFor more than two centuries, science recognised a single electric eel species across northern South America. In 2019, a team led by C. David de Santana showed that the animal was actually three species, distinguishable by genetics, body shape, and the waters they inhabit.\n\nOne of them, Electrophorus voltai, produced discharges measured at about 860 volts, comfortably above the roughly 650 volts long quoted in textbooks and the strongest bioelectric discharge known from any animal. The name was not subtle, and did not need to be.\n\nVoltage alone can mislead. A discharge also has current, duration, and pattern, and it is the pattern — the timing of pulses in a volley — that turns raw power into a hunting tool. The eel, in effect, has settings.\n\n## Seeing with electricity {#electrolocation}\n\nAt low voltage, the eel emits weak pulses and reads the distortions they suffer in the surrounding water. Objects with different electrical conductivity bend the field in characteristic ways, and the eel's skin is studded with receptors that register those changes. In the murky, flooded forests and slow rivers of the Amazon basin, where vision is of limited use, this is how the eel builds a picture of its surroundings.\n\nLow-voltage pulses also serve communication, carrying information between eels about identity and state. The same system, turned up, becomes the weapon: high-voltage volleys delivered in rapid bursts when prey is detected or a threat approaches.\n\nThe division is elegant. One electrical sense for finding the world, one electrical weapon for acting on it, both run from the same organs at different intensities.\n\n## Remote control of prey {#remote-control}\n\nThe most remarkable hunting behaviour was worked out by Kenneth Catania, who studied how eels deal with prey they cannot see. A fish hidden in vegetation or mud is a problem for a predator that hunts by electrolocation at close range. The eel's solution is to make the prey reveal itself.\n\nIt fires a high-voltage volley — in some cases a distinctive double pulse — that activates the prey's motor neurons directly. The hidden fish twitches, involuntarily, and that movement gives away its position. Catania described the effect as remote control: the eel is not merely shocking its prey, it is operating the prey's muscles from a distance, forcing a signal out of an animal trying to stay still.\n\nOnce located, prey can be stunned by a longer volley that locks its muscles in contraction. The eel then swallows it, often headfirst, before it recovers. The whole sequence, from hidden fish to swallowed meal, can take a fraction of a second of discharge.\n\n## Curling to exhaust {#fatigue}\n\nLarge or struggling prey presents a different problem: a fish that keeps fighting might escape, or injure the eel. Here the eel uses geometry. It curls its body around the prey, bringing the positive pole near its head close to the negative pole at its tail, so the electric field is concentrated across the prey between them.\n\nCatania showed that repeated volleys in this configuration drive the prey's muscles into involuntary fatigue. The fish is not simply paralysed in a moment; its muscles are made to work until they cannot. Escape becomes physically impossible, and the eel can proceed at leisure.\n\nIt is a grimly efficient arrangement, and a reminder that the discharge is not a blunt instrument. Between the searching pulses, the revealing doublets, the stunning volleys, and the fatiguing curl, the eel deploys electricity with a repertoire more like a set of tools than a single weapon.\n\n## The leaping eel {#leaping}\n\nElectric eels also have a defensive behaviour that entered the literature from an unlikely source: a nineteenth-century account by the naturalist Alexander von Humboldt, describing eels leaping from the water to press against horses being driven into a pool. For two centuries the story was widely doubted.\n\nCatania tested it with a model of a predator's head fitted with electrodes, and the eels obliged. Threatened by a large, partly submerged object, an eel may rise from the water and discharge while pressed against it, delivering the shock with far greater effect than it could through water alone, which dissipates the field. Humboldt, it turned out, had reported accurately.\n\nThe behaviour is defence, not hunting, but it completes the picture of an animal that modulates its weapon to the situation: in water, at range, in a curl, or out of the water entirely against a threat too big to stun.\n\n## Hunting in company {#social}\n\nThe final surprise arrived in 2021, from a lake on Marajó Island at the mouth of the Amazon. Researchers led by Douglas Bastos observed groups of electric eels — sometimes more than a hundred animals gathered — herding schools of small fish into tight balls, then attacking in smaller parties with coordinated high-voltage discharges, stunning many fish at once.\n\nSocial hunting had not been documented in electric eels before, and it remains, for now, a local observation. Whether other populations do the same, and how the coordination is organised, are open questions. The eels may be communicating electrically during the hunt; their low-voltage system is well suited to it. That, too, is not yet established.\n\nEven with those caveats, the finding rearranges the animal's image. The electric eel of the textbooks was a solitary battery in a swamp. The animal in the recent literature is a predator with a sensory system, a multi-mode weapon, a defensive leap doubted for two centuries, and, at least in one Brazilian lake, hunting partners.\n\nFew fish reward a second look as thoroughly. The eel was never just shocking things. It was running a system — and we are still learning its settings.\n"
+  },
+  "ar": {
+    "title": "الأنقليس الكهربائي يصطاد بالتحكم عن بُعد — وأحيانًا في جماعات",
+    "slug": "electric-eel-hunting",
+    "imageAlt": "أنقليس كهربائي ينحني في مياه أمازونية داكنة",
+    "excerpt": "ليس أنقليسًا، ويستطيع توليد ما يقارب 860 فولتًا، ويصطاد بإجبار عضلات فريسته على خيانتها. الأنقليس الكهربائي ليس سمكة ببطارية بقدر ما هو مفترس بمنظومة سلاح.",
+    "seoTitle": "صيد الأنقليس الكهربائي: تحكم عن بُعد و860 فولتًا",
+    "seoDescription": "يجبر الأنقليس الكهربائي فريسته على الارتعاش، ويُنهك عضلاتها، ويقفز من الماء، ويصطاد أحيانًا في جماعات. داخل منظومة صيد الإلكتروفوروس.",
+    "ogTitle": "الأنقليس الكهربائي يصطاد بالتحكم عن بُعد",
+    "ogDescription": "دفعات عالية الجهد تجعل فريسة مختبئة تكشف نفسها، وهجمات ملتفة تُنهك أسماكًا تقاوم، وصيد جماعي في البرازيل. كيف يصطاد الأنقليس الكهربائي.",
+    "keywords": [
+      "صيد الأنقليس الكهربائي",
+      "جهد الأنقليس الكهربائي",
+      "إلكتروفوروس فولتاي",
+      "التحكم عن بعد بالفريسة",
+      "قفز الأنقليس الكهربائي",
+      "الصيد الاجتماعي للأنقليس الكهربائي"
+    ],
+    "keyTakeaways": [
+      "الأنقليس الكهربائي سمكة سكينية لا أنقليس حقيقي، ومنذ عام 2019 يعترف العلماء بثلاثة أنواع من الإلكتروفوروس.",
+      "سُجّل لأقواها، إلكتروفوروس فولتاي، نحو 860 فولتًا — أقوى تفريغ كهربائي حيوي معروف.",
+      "تخدم النبضات منخفضة الجهد تحديدَ الموقع كهربائيًا، أما الدفعات عالية الجهد فهي السلاح.",
+      "تستطيع دفعة عالية الجهد جعل فريسة مختبئة ترتعش لا إراديًا فتكشف موقعها — صورة من التحكم عن بُعد.",
+      "بالالتفاف حول الفريسة يركّز الأنقليس مجاله ويستطيع إجهاد عضلاتها حتى تعجز عن الهرب.",
+      "في بحيرة برازيلية واحدة لوحظت أنقليسات كهربائية تحشد الأسماك وتهاجم في جماعات منسّقة."
+    ],
+    "faq": [
+      {
+        "question": "كم فولتًا يستطيع الأنقليس الكهربائي توليده؟",
+        "answer": "يعتمد ذلك على النوع. فمنذ مراجعة عام 2019 التي اعترفت بثلاثة أنواع من الإلكتروفوروس، أقوى تفريغ مسجل نحو 860 فولتًا من إلكتروفوروس فولتاي. وتنتج الأنواع الأخرى جهودًا أدنى وإن ظلت هائلة."
+      },
+      {
+        "question": "هل الأنقليس الكهربائي أنقليس فعلًا؟",
+        "answer": "لا. فرغم الاسم والجسم الطويل، هو سمكة سكينية أقرب إلى السلوريات منها إلى الأنقليسات الحقيقية. ويشغل العضو الكهربائي معظم جسمه، بينما تنضغط الأعضاء الحيوية في الجزء الأمامي."
+      },
+      {
+        "question": "هل يستطيع الأنقليس الكهربائي قتل إنسان؟",
+        "answer": "تُعد الوفيات المباشرة من الصدمة نادرة، لكن التفريغ يستطيع الصعق وإحداث ألم شديد وتقلصات عضلية وشلّ شخص في الماء، حيث يصبح الغرق هو الخطر الحقيقي. إنه حيوان يُراقب من مسافة محترمة."
+      },
+      {
+        "question": "هل يصطاد الأنقليس الكهربائي حقًا في جماعات؟",
+        "answer": "في مكان واحد على الأقل، نعم. فقد وثّق باحثون جماعات من الأنقليس الكهربائي في جزيرة ماراجو بالبرازيل تحشد أسراب أسماك صغيرة ثم تهاجم معًا بتفريغات منسّقة. وما إذا كان هذا يحدث على نطاق واسع في أماكن أخرى غير معروف بعد."
+      }
+    ],
+    "markdown": "الأنقليس الكهربائي مسمّى خطأ مرتين. فهو ليس أنقليسًا — إنه سمكة سكينية، قريبة للسلوريات — والكهرباء ليست ملحقًا يحمله. الكهرباء هي معظم ما هو عليه. فالأعضاء التي تولّد تفريغه تشغل الغالبية العظمى من جسمه البالغ مترين، بينما ينضغط قلبه وأمعاؤه وبقية أجزائه الحيوية في الخمس الأمامي، كمقصورة طاقم في سفينة معظمها محرك.\n\nوذلك المحرك يستطيع، لدى أقوى الأنواع، إنتاج تفريغ بنحو 860 فولتًا. لكن الجهد أقل أجزاء القصة إثارة. فما يفعله الأنقليس به، بوصفه صيادًا، أغرب وأدق من صدمة بسيطة.\n\n## ثلاثة أنواع وصاحب رقم قياسي {#species}\n\nلأكثر من قرنين اعترف العلم بنوع واحد من الأنقليس الكهربائي عبر شمال أمريكا الجنوبية. وفي عام 2019 أظهر فريق بقيادة سي. ديفيد دي سانتانا أن الحيوان ثلاثة أنواع في الواقع، تتمايز بالوراثة وشكل الجسم والمياه التي تسكنها.\n\nأنتج أحدها، إلكتروفوروس فولتاي، تفريغات قِيست بنحو 860 فولتًا، متجاوزة بسهولة نحو 650 فولتًا التي اقتبستها الكتب المدرسية طويلًا، وهي أقوى تفريغ كهربائي حيوي معروف لدى أي حيوان. ولم يكن الاسم خفيًا، ولم يكن بحاجة إلى أن يكون.\n\nوالجهد وحده قد يضلّل. فللتفريغ أيضًا تيار ومدة ونمط، والنمط — توقيت النبضات في الدفعة — هو ما يحوّل القوة الخام إلى أداة صيد. فلدى الأنقليس، فعليًا، إعدادات.\n\n## الرؤية بالكهرباء {#electrolocation}\n\nعند جهد منخفض يطلق الأنقليس نبضات ضعيفة ويقرأ التشوهات التي تصيبها في الماء المحيط. فالأجسام ذات الموصلية الكهربائية المختلفة تثني المجال بطرق مميزة، وجلد الأنقليس مرصّع بمستقبلات تسجّل تلك التغيرات. وفي الغابات المغمورة العكرة والأنهار البطيئة في حوض الأمازون، حيث للبصر فائدة محدودة، هكذا يبني الأنقليس صورة محيطه.\n\nوتخدم النبضات منخفضة الجهد التواصل أيضًا، حاملة معلومات بين الأنقليسات عن الهوية والحالة. والمنظومة نفسها، عند رفعها، تصبح السلاح: دفعات عالية الجهد تُطلق في رشقات سريعة عند اكتشاف فريسة أو اقتراب تهديد.\n\nوالتقسيم أنيق. حس كهربائي واحد للعثور على العالم، وسلاح كهربائي واحد للفعل فيه، وكلاهما يعمل من الأعضاء نفسها بشدتين مختلفتين.\n\n## التحكم عن بُعد بالفريسة {#remote-control}\n\nأكثر سلوكيات الصيد إثارة للدهشة فكّها كينيث كاتانيا، الذي درس كيف تتعامل الأنقليسات مع فرائس لا تستطيع رؤيتها. فالسمكة المختبئة في نبات أو طين مشكلة لمفترس يصطاد بتحديد الموقع كهربائيًا عن قرب. وحل الأنقليس أن يجعل الفريسة تكشف نفسها.\n\nيطلق دفعة عالية الجهد — في بعض الحالات نبضة مزدوجة مميزة — تنشّط الخلايا العصبية الحركية للفريسة مباشرة. فترتعش السمكة المختبئة لا إراديًا، وتفضح تلك الحركة موقعها. وصف كاتانيا الأثر بأنه تحكم عن بُعد: فالأنقليس لا يصعق فريسته فحسب، بل يشغّل عضلاتها من مسافة، منتزعًا إشارة من حيوان يحاول البقاء ساكنًا.\n\nومتى حُدّد موقع الفريسة أمكن صعقها بدفعة أطول تقفل عضلاتها في تقلص. ثم يبتلعها الأنقليس، غالبًا من الرأس أولًا، قبل أن تستعيد وعيها. والتسلسل كله، من سمكة مختبئة إلى وجبة مبتلعة، قد يستغرق كسرًا من الثانية من التفريغ.\n\n## الالتفاف للإنهاك {#fatigue}\n\nتطرح الفريسة الكبيرة أو المقاومة مشكلة مختلفة: فالسمكة التي تواصل القتال قد تهرب أو تجرح الأنقليس. وهنا يستخدم الأنقليس الهندسة. فيلف جسمه حول الفريسة، مقربًا القطب الموجب قرب رأسه من القطب السالب عند ذيله، فيتركز المجال الكهربائي عبر الفريسة بينهما.\n\nأظهر كاتانيا أن دفعات متكررة في هذا التشكيل تدفع عضلات الفريسة إلى إجهاد لا إرادي. فالسمكة لا تُشل في لحظة فحسب؛ بل تُجبر عضلاتها على العمل حتى تعجز. ويصبح الهرب مستحيلًا جسديًا، ويستطيع الأنقليس المتابعة على مهل.\n\nإنه ترتيب كفء بفظاظة، وتذكير بأن التفريغ ليس أداة غليظة. فبين نبضات البحث والنبضات المزدوجة الكاشفة ودفعات الصعق والالتفاف المُنهك، يوظّف الأنقليس الكهرباء بمخزون أشبه بمجموعة أدوات منه بسلاح واحد.\n\n## الأنقليس القافز {#leaping}\n\nوللأنقليسات الكهربائية أيضًا سلوك دفاعي دخل الأدبيات من مصدر غير متوقع: رواية من القرن التاسع عشر لعالم الطبيعة ألكسندر فون هومبولت تصف أنقليسات تقفز من الماء لتلتصق بخيول تُدفع إلى بركة. ولقرنين شُكّك في القصة على نطاق واسع.\n\nاختبرها كاتانيا بنموذج لرأس مفترس مجهّز بأقطاب، فاستجابت الأنقليسات. فعند تهديد جسم كبير مغمور جزئيًا، قد يرتفع الأنقليس من الماء ويفرّغ وهو ملتصق به، موصلًا الصدمة بأثر أكبر بكثير مما يستطيع عبر الماء وحده الذي يبدد المجال. وتبيّن أن هومبولت روى بدقة.\n\nالسلوك دفاع لا صيد، لكنه يكمل صورة حيوان يكيّف سلاحه مع الموقف: في الماء، عن مسافة، في التفاف، أو خارج الماء كليًا ضد تهديد أكبر من أن يُصعق.\n\n## الصيد في صحبة {#social}\n\nوصلت المفاجأة الأخيرة عام 2021، من بحيرة في جزيرة ماراجو عند مصب الأمازون. فقد راقب باحثون بقيادة دوغلاس باستوس جماعات من الأنقليسات الكهربائية — أحيانًا أكثر من مئة حيوان مجتمع — تحشد أسراب أسماك صغيرة في كرات محكمة، ثم تهاجم في فرق أصغر بتفريغات عالية الجهد منسّقة، صاعقة أسماكًا كثيرة دفعة واحدة.\n\nلم يكن الصيد الاجتماعي موثّقًا لدى الأنقليس الكهربائي من قبل، وما زال، حتى الآن، ملاحظة محلية. وما إذا كانت تجمعات أخرى تفعل الشيء نفسه، وكيف يُنظَّم التنسيق، سؤالان مفتوحان. وقد تتواصل الأنقليسات كهربائيًا أثناء الصيد؛ فمنظومتها منخفضة الجهد مناسبة لذلك جيدًا. وهذا أيضًا لم يُثبت بعد.\n\nوحتى مع تلك التحفظات، يعيد الاكتشاف ترتيب صورة الحيوان. فقد كان أنقليس الكتب المدرسية بطارية انفرادية في مستنقع. أما الحيوان في الأدبيات الحديثة فمفترس بمنظومة حسية وسلاح متعدد الأوضاع وقفزة دفاعية شُكّك فيها قرنين، وفي بحيرة برازيلية واحدة على الأقل، شركاء صيد.\n\nقليل من الأسماك يكافئ نظرة ثانية بهذا الشمول. فالأنقليس لم يكن يصعق الأشياء فحسب قط. كان يدير منظومة دقيقة متكاملة — وما زلنا نتعلم إعداداتها كلها حتى اليوم.\n"
+  }
+}

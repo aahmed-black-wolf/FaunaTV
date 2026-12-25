@@ -1,0 +1,47 @@
+{
+  "slug": "wolf-vs-dhole",
+  "animalASlug": "gray-wolf",
+  "animalBSlug": "dhole",
+  "imageQueries": [
+    "gray wolf and dhole comparison",
+    "Canis lupus Cuon alpinus",
+    "pack hunting dog comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Canis lupus and Cuon alpinus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Wolf vs Dhole",
+    "slug": "wolf-vs-dhole",
+    "summary": "Two highly social, cooperative pack-hunting canids that evolved on different continents — one a Holarctic generalist with family-based packs, the other an Asian specialist with single-female-led clans.",
+    "keyDifferences": "The gray wolf has one of the widest ranges of any land mammal, spanning the entire Northern Hemisphere from Arctic tundra to temperate forest, while the dhole is restricted to fragmented populations across South and Southeast Asia. Wolf packs are family units led by a breeding pair with offspring, while dhole packs are larger and typically led by a single dominant female, with males transferring between groups. The wolf is significantly heavier by documented weight range, and its bite force is proportionally more powerful, suited to bringing down large ungulates like moose and elk.",
+    "similarities": "Both are highly social canids that hunt cooperatively in coordinated groups, both are classified as threatened by the IUCN, and both rely on endurance pursuit — running prey down over distance rather than ambushing it — to take prey much larger than any single individual.",
+    "body": "Wolves and dholes independently evolved remarkably similar pack-hunting strategies on different continents, making this a comparison of convergent evolution rather than shared ancestry. Wolf packs are family groups — parents and their offspring — where hunting roles are flexible and the breeding pair leads through coordination rather than dominance. Dhole packs are larger, sometimes exceeding 20 individuals, and operate with a single breeding female whose pups are fed by the entire group, a structure more like some African wild dogs than like wolves. Both species are frequently misunderstood: wolves are wrongly depicted as rigidly hierarchical alpha-led groups when wild packs are simply families, while dholes remain poorly known despite being among Asia's most effective predators.",
+    "seoTitle": "Wolf vs Dhole: Pack Structure & Cooperative Hunting",
+    "seoDescription": "A factual wolf vs dhole comparison: two pack-hunting canids on different continents with different social structures — no fabricated winner.",
+    "keywords": [
+      "wolf vs dhole",
+      "pack hunting comparison",
+      "canis lupus cuon alpinus"
+    ],
+    "imageAlt": "A gray wolf and a dhole shown side by side"
+  },
+  "ar": {
+    "title": "الذئب مقابل الضول",
+    "slug": "wolf-vs-dhole",
+    "summary": "كلبيان اجتماعيان يصطادان تعاونيًا في قطعان، طوّرا على قارتين مختلفتين — أحدهما عامة قطبية شمالية بقطععان عائلية، والآخر متخصص آسيوي بعشيرة تقودها أنثى واحدة.",
+    "keyDifferences": "للذئب الرمادي أوسع مدى لأي ثديي بري، يمتد عبر نصف الكرة الشمالي بالكامل من تندرا القطب إلى غابات معتدلة، بينما الضول منحصر في مجتمعات مجزأة عبر جنوب وجنوب شرق آسيا. قطعان الذئاب عائلات تقودها زوج تناسل ونسله، بينما قطعان الضول أكبر وتتسع لأنثى هيمنة واحدة غالبًا، مع انتقال الذكور بين المجموعات. الذئب أثقل بكثير وفق نطاقات الوزن الموثقة، وعضته أقوى نسبيًا، مناسبة لإسقاط ثدييات جبلية كبيرة كالموظ والأيل.",
+    "similarities": "كلاهما كلب اجتماعي بشدة يصطاد تعاونيًا في مجموعات منسّقة، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، وكلاهما يعتمد على المطاردة التحمّلية — مطاردة الفريسة على المسافة لا كمينها — لأخذ فرائس أكبر بكثير من أي فرد منفرد.",
+    "body": "طوّر الذئاب والضول استراتيجيات صيد قطيع تعاونية متشابهة بشكل لافت بشكل مستقل على قارتين مختلفتين، ما يجعل هذه المقارنة عن تطور تقاربي لا عن نسب مشترك. قطعان الذئاب مجموعات عائلية — الوالدان ونسلهما — حيث مرونة أدوار الصيد والزوج التناسل يقود عبر التنسيق لا السيادة. قطعان الضول أكبر، تتجاوز 20 فردًا أحيانًا، وتعمل بأنثى تناسلية واحدة يُغذّى جروها من المجموعة بأكملها، بنية أشبه ببعض الكلاب الأفريقية البرية من الذئاب. كلا النوعين يُساء فهمهما كثيرًا: يُصوَّر الذئاب بشكل خاطئ بوصفها قطيعًا صارمًا يقوده ذكر «ألفا» بينما القطعان البرية عائلات ببساطة، والضول لا يزال معروفًا بشكل ضعيف رغم كونه من أكثر المفترسات فعالية في آسيا.",
+    "seoTitle": "الذئب مقابل الضول: بنية القطيع والصيد التعاوني",
+    "seoDescription": "مقارنة واقعية بين الذئب والضول: كلبيان يصطادان بالقطيع على قارتين ببنية اجتماعية مختلفة — دون فائز مختلق.",
+    "keywords": [
+      "الذئب مقابل الضول",
+      "مقارنة صيد القطيع"
+    ],
+    "imageAlt": "ذئب رمادي وضول معروضان جنبًا إلى جنب"
+  }
+}

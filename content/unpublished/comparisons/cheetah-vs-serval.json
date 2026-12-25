@@ -1,0 +1,47 @@
+{
+  "slug": "cheetah-vs-serval",
+  "animalASlug": "cheetah",
+  "animalBSlug": "serval",
+  "imageQueries": [
+    "cheetah and serval comparison",
+    "Acinonyx jubatus Leptailurus serval",
+    "African cat comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Acinonyx jubatus and Leptailurus serval",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Cheetah vs Serval",
+    "slug": "cheetah-vs-serval",
+    "summary": "Two slender African cats built for speed and agility in very different habitats — one the fastest land animal on Earth, the other a wetland specialist that catches birds mid-leap.",
+    "keyDifferences": "The cheetah is the fastest land animal, capable of reaching 100 km/h in short bursts, with a lightweight frame, semi-retractable claws and a deep chest for maximum oxygen intake during sprints. The serval is much smaller by documented weight range, with extraordinarily long legs relative to body size and large ears used for acoustic hunting in tall grass near water. The cheetah is adapted to open grassland and savannah, while the serval is closely associated with wetlands, reed beds and moist grasslands across sub-Saharan Africa.",
+    "similarities": "Both are slender, long-legged African cats adapted for catching prey through speed and agility rather than brute strength, both are classified as threatened by the IUCN, and both have a coat pattern — spots on the cheetah, spots and stripes on the serval — that provides camouflage in their respective habitats.",
+    "body": "Cheetahs and servals occupy similar ecological roles as medium-sized African cats that hunt through speed and agility, but their body plans reflect very different hunting environments. The cheetah's speed — up to 100 km/h — is unmatched by any land animal, powered by a lightweight frame, semi-retractable claws for traction and a flexible spine that extends its stride. The serval compensates for smaller size with extraordinarily long legs that let it leap over two metres vertically to catch birds and insects in flight, and oversized ears that detect prey movement in dense reed beds. Their ranges overlap across much of sub-Saharan Africa, but they rarely compete directly because the cheetah favours open grassland while the serval stays close to water and wetland vegetation.",
+    "seoTitle": "Cheetah vs Serval: Speed, Size & Hunting Differences",
+    "seoDescription": "A factual cheetah vs serval comparison: the fastest land cat versus the long-legged wetland specialist — no fabricated winner.",
+    "keywords": [
+      "cheetah vs serval",
+      "african cat comparison",
+      "cheetah serval differences"
+    ],
+    "imageAlt": "A cheetah and a serval shown side by side"
+  },
+  "ar": {
+    "title": "الفهد مقابل النمر السرفي",
+    "slug": "cheetah-vs-serval",
+    "summary": "قطّان أفريقيان نحيلان بنيا للسرعة والرشاقة في بيئتين مختلفتين — أحدهما أسرع حيوان بري على وجه الأرض، والآخر متخصص في الأراضي الرطبة يصطاد الطيور قفزًا.",
+    "keyDifferences": "الفهد أسرع حيوان بري، قادر على الوصول إلى 100 كم/ساعة في اندفاعات قصيرة، بإطار خفيف ومخالب قابلة للسحب جزئيًا وصدر عميق لأقصى استيعاب للأكسجين أثناء الاندفاعات. النمر السِرفي أصغر بكثير وفق نطاقات الوزن الموثقة، بأرجل طويلة للغاية نسبة لحجمه وأذنين كبيرتين تستخدمان للصيد الصوتي في الأعشاب العالية قرب الماء. الفهد متكيف مع السهول العشبية والسافانا المفتوحة، بينما النمر السِرفي مرتبط ارتباطًا وثيقًا بالأراضي الرطبة والأعشاب الرتيبة والسهول الرطبة عبر أفريقيا جنوب الصحراء.",
+    "similarities": "كلاهما قط أفريقي نحيل طويل الأرجل متكيف للصيد عبر السرعة والرشاقة لا القوة الغاشمة، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، ولكل منهما نمط معطف — بقع عند الفهد، وبقع وخطوط عند النمر السرفي — يوفر التمويه في بيئتيهما.",
+    "body": "يشغل الفهد والنمر السِرفي أدوارًا بيئية متشابهة كقطط أفريقية متوسطة الحجم تصطاد بالسرعة والرشاقة، لكن مخططاتهما الجسدية تعكس بيئتي صيد مختلفتين جدًا. سرعة الفهد — حتى 100 كم/ساعة — لا مثيل لها لأي حيوان بري، مدعومة بإطار خفيف ومخالب قابلة للسحب جزئيًا للتشبث وعمود فقري مرن يمدّ خطوته. يعوّض النمر السِرفي صغر حجمه بأرجل طويلة للغاية تتيح له القفز أكثر من مترين عموديًا لالتقاط الطيور والحشرات في الهواء، وأذنين كبيرتين تكتشفان حركة الفريسة في الأعشاب الكثيفة. يتداخل مداهما عبر معظم أفريقيا جنوب الصحراء، لكنهما نادرًا ما يتنافسان مباشرة لأن الفهد يفضل الأراضي العشبية المفتوحة بينما يبقى النمر السِرفي قرب الماء والغطاء النباتي الرطب.",
+    "seoTitle": "الفهد مقابل النمر السِرفي: السرعة والحجم وأساليب الصيد",
+    "seoDescription": "مقارنة واقعية بين الفهد والنمر السِرفي: القط الأسرع مقابل متخصص الأراضي الرطبة ذي الأرجل الطويلة — دون فائز مختلق.",
+    "keywords": [
+      "الفهد مقابل النمر السِرفي",
+      "مقارنة القطط الأفريقية"
+    ],
+    "imageAlt": "فهد ونمر سِرفي معروضان جنبًا إلى جنب"
+  }
+}

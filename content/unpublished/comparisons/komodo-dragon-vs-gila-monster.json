@@ -1,0 +1,47 @@
+{
+  "slug": "komodo-dragon-vs-gila-monster",
+  "animalASlug": "komodo-dragon",
+  "animalBSlug": "gila-monster",
+  "imageQueries": [
+    "komodo dragon and gila monster comparison",
+    "Varanus komodoensis Heloderma suspectum",
+    "venomous lizard comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Varanus komodoensis and Heloderma suspectum",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Komodo Dragon vs Gila Monster",
+    "slug": "komodo-dragon-vs-gila-monster",
+    "summary": "Two of the world's few venomous lizards — one the largest living lizard and a formidable apex predator, the other a small, slow-moving desert dweller with a surprisingly painful bite.",
+    "keyDifferences": "The Komodo dragon is the largest living lizard, reaching up to 3 metres and 70 kg, and is an active predator that chases and ambushes prey including deer, pigs and even water buffalo. The Gila monster is much smaller, reaching only 50–60 cm and weighing up to 1 kg, and is a slow-moving, primarily burrowing lizard that feeds on eggs, nestling birds and small mammals. The Komodo dragon's venom causes rapid blood loss and shock through anticoagulant toxins, while the Gila monster's venom causes intense pain and swelling through neurotoxic and proteolytic components. Their ranges are on opposite sides of the world — Komodo dragons are restricted to a few Indonesian islands, while Gila monsters are found in the deserts of the southwestern United States and northwestern Mexico.",
+    "similarities": "Both are among the very few venomous lizards known to science, both rely on a combination of venom and physical attack rather than purely mechanical killing methods, and both are classified as near-threatened or threatened by habitat loss and human persecution.",
+    "body": "Komodo dragons and Gila monsters are two of only a handful of confirmed venomous lizards in the world, though they evolved their venom independently and deploy it in very different ways. The Komodo dragon was long thought to kill primarily through septic bacteria in its bite, but recent research confirmed venom glands producing anticoagulant toxins that cause rapid blood loss and prey collapse. The Gila monster's venom, delivered through grooved teeth in its lower jaw, causes excruciating pain and is one of the very few lizard venoms studied for potential medical applications — a compound derived from its saliva is now used in a diabetes drug. Neither species poses a significant threat to humans in normal circumstances, though Komodo dragon attacks on people, while rare, can be fatal.",
+    "seoTitle": "Komodo Dragon vs Gila Monster: Venomous Lizard Facts",
+    "seoDescription": "A factual Komodo dragon vs Gila monster comparison: two venomous lizards on opposite sides of the world.",
+    "keywords": [
+      "komodo dragon vs gila monster",
+      "venomous lizard comparison",
+      "varanus heloderma"
+    ],
+    "imageAlt": "A Komodo dragon and a Gila monster shown side by side"
+  },
+  "ar": {
+    "title": "تنين كومودو مقابل وحش جيلا",
+    "slug": "komodo-dragon-vs-gila-monster",
+    "summary": "من قلة قليلة جدًا من السحالي السامة في العالم — أحدهما أكبر سحلية حية ومفترس قمّي مرعب، والآخر صغير بطيء يعيش في الصحراء بعضة مثيرة للآلام.",
+    "keyDifferences": "تنين كومودو أكبر سحلية حية، يصل إلى 3 أمتار و70 كجم، ومفترس نشط يطارد ويكمن لفرائس تشمل الغزلان والخنازير وحتى جاموس الماء. وحش جيلا أصغر بكثير، يصل فقط إلى 50–60 سم ويزن حتى 1 كجم، وسحلية بطيئة الحركة تعيش في الجحور أساسًا وتتغذى على البيض والطيور العديدة والثدييات الصغيرة. سم تنين كومودو يسبب فقدانًا سريعًا للدم والصدمة عبر سموم مضادة للتخثر، بينما سم وحش جيلا يسبب ألمًا شديدًا وتورمًا عبر مكونات عصبية وإنزيمية. مداهما على طرفي نقيض من العالم — تنين كومودو منحصر في بضع جزر إندونيسية، بينما وحش جيلا يوجد في صحاري جنوب غرب الولايات المتحدة وشمال غرب المكسيك.",
+    "similarities": "كلاهما من قلة قليلة جدًا من السحالي السامة المعروفة للعلم، وكلاهما يعتمد على مزيج من السم والهجوم الجسدي لا أساليب القتل الميكانيكية المحضة، وكلاهما مصنف قريبًا من الخطر أو مهددًا بفقدان الموئل واضطهاد بشري.",
+    "body": "يمثل تنين كومودو وحش جيلا اثنين من القلة القليلة من السحالي السامة المؤكدة في العالم، وإن طوّرا سميهما بشكل مستقل وينفذانه بطرق مختلفة جدًا. ظنّ لوقت طويل أن تنين كومودو يقتل أساسًا عبر بكتيريا التعفن في عضته، لكن الأبحاث الحديثة أكدت غددًا سمية تُنتج سمومًا مضادة للتخثر تسبب فقدانًا سريعًا للدم وانهيار الفريسة. سم وحش جيلا، المُسلَّم عبر أسنان محززة في فكه السفلي، يسبب ألمًا معذبًا وهو واحدة من قلة سموم السحالي التي دُرست لتطبيقات طبية محتملة — مركب مشتق من لعابه يُستخدم الآن في دواء داء السكري. لا يشكل أي من النوعين تهديدًا كبيرًا للبشر في الظروف العادية، رغم أن هجمات تنين كومودو على البشر، وإن نادرة، قد تكون قاتلة.",
+    "seoTitle": "تنين كومودو مقابل وحش جيلا: حقائق السحالي السامة",
+    "seoDescription": "مقارنة واقعية بين تنين كومودو ووحش جيلا: سحاليان سامان على طرفي نقيض من العالم.",
+    "keywords": [
+      "تنين كومودو مقابل وحش جيلا",
+      "مقارنة السحالي السامة"
+    ],
+    "imageAlt": "تنين كومودو ووحش جيلا معروضان جنبًا إلى جنب"
+  }
+}

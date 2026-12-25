@@ -1,0 +1,47 @@
+{
+  "slug": "polar-bear-vs-sun-bear",
+  "animalASlug": "polar-bear",
+  "animalBSlug": "sun-bear",
+  "imageQueries": [
+    "polar bear and sun bear comparison",
+    "Ursus maritimus Helarctos malayanus",
+    "bear species comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Ursus maritimus and Helarctos malayanus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Polar Bear vs Sun Bear",
+    "slug": "polar-bear-vs-sun-bear",
+    "summary": "The largest and the smallest living bears — two members of the same family shaped by opposite extremes of climate, one on Arctic sea ice, the other in Southeast Asian tropical rainforest.",
+    "keyDifferences": "The polar bear is the largest living land carnivore, weighing up to 700 kg and almost entirely carnivorous, hunting seals from sea ice. The sun bear is the smallest bear, weighing only 25–65 kg, and is largely frugivorous and insectivorous, using its extremely long tongue — up to 25 cm — to extract honey and insects from tree bark. The polar bear has a thick white or yellowish coat and a heavy layer of blubber for insulation against Arctic cold, while the sun bear has a short, sleek black coat suited to tropical heat and a distinctive golden or orange chest patch.",
+    "similarities": "Both are members of the family Ursidae, both are classified as threatened by the IUCN, and both have an extraordinarily keen sense of smell used to locate food across long distances — in the polar bear's case, seal breathing holes in ice, and in the sun bear's case, beehives and ripe fruit in the forest canopy.",
+    "body": "Polar bears and sun bears represent opposite ends of the bear family's adaptive range, separated by thousands of kilometres and entirely different climates. The polar bear's life revolves around sea ice: it hunts ringed seals by stillness at breathing holes, swims long distances between ice floes, and depends on a thick blubber layer that can make it the heaviest land carnivore alive. The sun bear is the smallest and most arboreal bear, spending much of its time in the forest canopy of Southeast Asian rainforests, where its long tongue and powerful claws extract insects, honey and fruit. Despite their extreme differences, both species share the bear family's characteristic intelligence and adaptability, though those qualities are tested by very different threats — sea ice loss for the polar bear, deforestation for the sun bear.",
+    "seoTitle": "Polar Bear vs Sun Bear: Size, Diet & Habitat Differences",
+    "seoDescription": "A factual polar bear vs sun bear comparison: the Arctic giant versus the tropical miniature — no fabricated winner.",
+    "keywords": [
+      "polar bear vs sun bear",
+      "bear comparison",
+      "ursus maritimus helarctos malayanus"
+    ],
+    "imageAlt": "A polar bear and a sun bear shown side by side"
+  },
+  "ar": {
+    "title": "الدب القطبي مقابل الدب الشمس",
+    "slug": "polar-bear-vs-sun-bear",
+    "summary": "أكبر وأصغر دببة حية — عضوان من العائلة نفسها شكّلهما تطرف مناخ متضادان، أحدهما على جليد القطب الشمالي والآخر في غابات جنوب شرق آسيا المطيرة.",
+    "keyDifferences": "الدب القطبي أكبر لاحم بري حي، يزن حتى 700 كجم ولاحم في معظمه، يصطاد الفقمات من الجليد البحري. الدب الشمس أصغر دببة، يزن فقط 25–65 كجم، وعشب في معظمه وآكل حشرات، يستخدم لسانه الطويل للغاية — حتى 25 سم — لاستخراج العسل والحشرات من لحاء الأشجار. للدب القطبي فراء أبيض أو مصفر سميك وطبقة شحم ثقيلة للعزل ضد برد القطب الشمالي، بينما للدب الشمس فراء قصير أنيق أسود يناسب الحرارة الاستوائية وبقعة صدرية ذهبية أو برتقالية مميزة.",
+    "similarities": "كلاهما عضو من عائلة الدببة، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، ولكل منهما حاسة شم بالغة الحدة تُستخدم لتحديد مصادر الغذاء عبر مسافات طويلة — عند الدب القطبي ثقوب الفقمات في الجليد، وعند الدب الشمس خلايا النحل والثمار الناضجة في ظلة الغابة.",
+    "body": "يمثل الدب القطبي والدب الشمس طرفي النقيض لنطاق تكيف عائلة الدببة، يفصل بينهما آلاف الكيلومترات ومناخ متضاد كليًا. تدور حياة الدب القطبي حول الجليد البحري: يصطاد فقمات الحلقات بالسكون عند ثقوب التنفس، ويعبر مسافات طويلة بين صفائح الجليد، ويعتمد على طبقة شحم سميكة تجعله أثقل لاحم بري حي. الدب الشمس أصغر دببة وأكثرها شجريًا، يقضي معظم وقته في ظلة غابات جنوب شرق آسيا المطيرة، حيث يستخرج لسانه الطويل ومخالبه القوية الحشرات والعسل والثمار. رغم فروقاتهما المتطرفة، يشترك كلا النوعين في الذكاء والمرونة المميزة لعائلة الدببة، وإن كانت تلك الصفات مُختبرة بتهديدات مختلفة — فقدان الجليد البحري للدب القطبي وإزالة الغابات للدب الشمس.",
+    "seoTitle": "الدب القطبي مقابل الدب الشمس: الحجم والغذاء والموئل",
+    "seoDescription": "مقارنة واقعية بين الدب القطبي والدب الشمس: عملاق القطب الشمالي مقابل قزم الاستواء — دون فائز مختلق.",
+    "keywords": [
+      "الدب القطبي مقابل الدب الشمس",
+      "مقارنة الدببة"
+    ],
+    "imageAlt": "دب قطبي ودب شمس معروضان جنبًا إلى جنب"
+  }
+}

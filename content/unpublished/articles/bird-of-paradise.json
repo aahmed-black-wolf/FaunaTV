@@ -1,0 +1,121 @@
+{
+  "key": "bird-of-paradise",
+  "category": "behaviour",
+  "tags": [
+    "birds",
+    "communication",
+    "field-research"
+  ],
+  "imageQueries": [
+    "greater bird of paradise",
+    "Wilson bird of paradise",
+    "bird of paradise plumage"
+  ],
+  "sources": [
+    {
+      "title": "The Birds of Paradise: Paradisaeidae (Oxford University Press, 1998)",
+      "publisher": "Oxford University Press — Clifford B. Frith and Bruce M. Beehler",
+      "note": "The standard monograph on the family: species accounts, display behaviour, lekking, and distribution across New Guinea and neighbouring islands."
+    },
+    {
+      "title": "Birds-of-Paradise Project",
+      "publisher": "Cornell Lab of Ornithology — Edwin Scholes and Tim Laman",
+      "note": "Years of filming all known species in the wild, documenting courtship displays and the role of female choice."
+    },
+    {
+      "title": "Extreme brilliance and super-black plumage in birds-of-paradise (Nature Communications, 2018)",
+      "publisher": "Nature Publishing Group — Dakota McCoy and colleagues",
+      "note": "Measurements showing that some species' black feathers absorb almost all light, making adjacent colours appear to glow."
+    }
+  ],
+  "en": {
+    "title": "Birds-of-Paradise: The Males That Turned Courtship Into Theatre",
+    "slug": "bird-of-paradise",
+    "imageAlt": "A greater bird-of-paradise with flowing golden flank plumes perched on a branch",
+    "excerpt": "In the forests of New Guinea, male birds-of-paradise dance, shape-shift, and wear feathers that absorb nearly all light — all to impress females who are famously hard to please.",
+    "seoTitle": "Birds-of-Paradise: Dances, Super-Black Feathers, Choice",
+    "seoDescription": "Male birds-of-paradise perform shape-shifting dances with super-black plumage for choosy females. How sexual selection built nature's strangest theatre.",
+    "ogTitle": "The Birds That Dance to Be Chosen",
+    "ogDescription": "Shape-shifting dances, feathers blacker than black, and females who decide everything: inside the birds-of-paradise.",
+    "keywords": [
+      "birds of paradise",
+      "bird of paradise dance",
+      "super black feathers",
+      "sexual selection birds",
+      "New Guinea birds",
+      "Wilson bird of paradise"
+    ],
+    "keyTakeaways": [
+      "There are roughly forty-plus species of birds-of-paradise, centred on New Guinea and nearby islands, with a few in Australia.",
+      "In most species males play no part in raising young; females choose mates purely on display, which drives extreme ornamentation.",
+      "Displays include dances, calls, cleaned display courts, and poses that transform the male's apparent shape.",
+      "Some species have super-black feathers that absorb almost all light, making neighbouring colours look luminous.",
+      "Females are choosy and may inspect many males; a small share of males win most matings in lekking species.",
+      "The plume trade of the nineteenth and early twentieth centuries killed birds in large numbers; habitat loss is the main modern threat."
+    ],
+    "faq": [
+      {
+        "question": "Why are male birds-of-paradise so extravagant?",
+        "answer": "Because females choose, and males contribute nothing but genes. In most species the female builds the nest and raises the young alone, so her only decision is which male to mate with. Over generations, that choosiness has favoured ever more elaborate plumage, dances, and calls — sexual selection in its most theatrical form."
+      },
+      {
+        "question": "How many species of birds-of-paradise are there?",
+        "answer": "Roughly forty-plus, with the exact count depending on how taxonomists split or lump some forms. The family's centre of diversity is New Guinea and its neighbouring islands, with a smaller number of species in eastern Australia and the Moluccas."
+      },
+      {
+        "question": "What are super-black feathers?",
+        "answer": "In species such as the Vogelkop superb bird-of-paradise, the black feathers have microscopic structures that trap light, absorbing almost all of it — among the blackest materials known in nature. Against that darkness, the iridescent breast shield appears to float and glow, an effect measured by researchers in 2018."
+      },
+      {
+        "question": "Are birds-of-paradise endangered?",
+        "answer": "It varies by species. Many remain reasonably common where forest survives, while some with small ranges are threatened, mainly by habitat loss from logging and land conversion. The historic plume trade, which once exported skins in large numbers, is now illegal, though local hunting for feathers continues in places."
+      }
+    ],
+    "markdown": "When skins of birds-of-paradise first reached Europe, they arrived without feet — local preparators had removed them — and naturalists concluded the birds must live perpetually on the wing, feeding on dew, never touching the earth. The name stuck. The reality, discovered slowly in the forests of New Guinea, turned out stranger than the myth: these are birds that have turned mating into a performing art.\n\nThere are roughly forty-plus species in the family, depending on how the taxonomy is sliced, centred on New Guinea and its satellite islands with a few reaching Australia. Almost everything extravagant about them traces back to one arrangement: the females do all the work, and therefore the females make all the decisions.\n\n## The deal that drives everything {#the-deal}\n\nIn most birds-of-paradise, the male's contribution to reproduction begins and ends with mating. He holds no territory with food for chicks, builds no nest, feeds no young. The female does all of it alone.\n\nThat frees males to spend their entire energy budget on advertisement, and it makes females extremely choosy, because a mate is the only thing she gets from the encounter. Biologists call the resulting pressure sexual selection, and birds-of-paradise are its textbook showcase: when choice is the only currency, ornaments inflate without the usual brakes.\n\nThe males, meanwhile, are often gathered at traditional display sites called leks, where each holds a small perch or court and performs for visiting females. In well-studied lekking species, mating success is brutally skewed: a small share of males accounts for most matings, and the rest may display for seasons with nothing to show for it.\n\n## A repertoire of transformations {#displays}\n\nThe displays themselves defy summary, because each species has choreographed its own. The greater bird-of-paradise hangs upside down from a branch, wings spread, golden flank plumes cascading like a fountain. The twelve-wired bird-of-paradise brushes the female with the stiff wire-like feathers extending from its tail. Wilson's bird-of-paradise, a small jewel of a bird, clears a court on the forest floor, removing every fallen leaf, then performs in a shaft of light it appears to have arranged for the purpose.\n\nThe Vogelkop superb bird-of-paradise goes furthest toward illusion. The male fans his cape and breast shield into an oval so black and so smooth that his body seems to vanish, leaving a floating, glowing crescent of blue-green — a shape with no visible bird attached. Watching females see not a bird but a performance of pure contrast.\n\nSound matters too. Many species have loud, far-carrying calls that advertise the lek through the forest, and some produce mechanical noises with their wings. The whole production — perch, lighting, costume, choreography, soundtrack — is aimed at an audience of one, who may watch, leave, and return days later before deciding.\n\n## Feathers blacker than black {#super-black}\n\nThe illusion has a materials science behind it. In 2018, Dakota McCoy and colleagues reported in Nature Communications that the black plumage of certain birds-of-paradise is super-black: microscopic structures in the feather barbules trap light so effectively that the feathers absorb almost all of it, ranking among the blackest biological materials measured.\n\nThe function is contrast. A super-black surround makes adjacent iridescent patches — the breast shield, the crown — appear to glow with unnatural intensity, because the eye has no detail in the black to anchor on. It is the same principle as a jeweller's black velvet, evolved independently and refined over millions of years of female inspection.\n\nOther species work the opposite trick, with structural colours that shift with angle, or plumes so fine they read as mist. The family is effectively a catalogue of everything feathers can be made to do.\n\n## Wallace, the plume trade, and the cost of beauty {#history}\n\nAlfred Russel Wallace, co-discoverer of natural selection, travelled in the Malay Archipelago in the 1850s and 1860s partly to see these birds alive, and wrote about them with undisguised wonder. He also worried, early, about what European fashion would do to them.\n\nHe was right to worry. Through the late nineteenth and early twentieth centuries, the plume trade exported skins and feathers in large numbers for hats and decoration, and some species were hunted hard near accessible coasts. The trade eventually collapsed under a combination of changing fashion and protective legislation in the 1920s and after. It remains a cautionary tale about what happens when a species' main evolved trait is being beautiful to look at.\n\nToday the pressures are more ordinary and more pervasive: logging, agricultural conversion, and roads opening forest that was once effectively unreachable. Many species still do well where forest stands, and the birds hold deep cultural significance in New Guinea, where their feathers feature in ceremonial dress. Conservation that ignores that significance tends to fail; the more durable efforts work with local communities who have valued these birds far longer than science has.\n\n## Filming the unfilmable {#filming}\n\nFor a long time, most displays were known only from skins and fragmentary notes, because the birds perform in remote forest, often at dawn, for audiences that flee at disturbance. The Cornell Lab of Ornithology's Birds-of-Paradise Project, led by Edwin Scholes with photographer Tim Laman, spent years in the field and eventually filmed all known species in the wild.\n\nThat footage changed public understanding — the shape-shifting superb bird-of-paradise became an internet celebrity — and it sharpened the science, letting researchers compare display elements across the family and trace how dances evolved. It also confirmed how much of the performance is directed at the female's viewpoint: poses that look odd from the side resolve into perfect symmetry from where she sits.\n\n## What the theatre teaches {#why}\n\nBirds-of-paradise are sometimes presented as evolution gone frivolous. They are better understood as evolution with the constraints removed. Where survival is comparatively manageable and one sex does all the choosing, selection can elaborate ornaments far beyond anything utility would permit — until a bird becomes, briefly, a floating crescent of light.\n\nThe females inspecting those performances are not passive prizes; they are the selective force that built the whole theatre, one rejection at a time. Every plume, every cleared court, every super-black feather is a record of what generations of females preferred. The most extravagant birds on Earth are, in the end, a monument to female taste.\n"
+  },
+  "ar": {
+    "title": "طيور الجنة: الذكور الذين حوّلوا الغزل إلى مسرح",
+    "slug": "bird-of-paradise",
+    "imageAlt": "طائر جنة أكبر بريش جانبي ذهبي منساب جاثم على غصن",
+    "excerpt": "في غابات غينيا الجديدة، يرقص ذكور طيور الجنة ويبدّلون أشكالهم ويرتدون ريشًا يمتص الضوء كله تقريبًا — كل ذلك لإبهار إناث مشهورات بصعوبة إرضائهن.",
+    "seoTitle": "طيور الجنة: رقصات وريش فائق السواد واختيار",
+    "seoDescription": "يؤدي ذكور طيور الجنة رقصات مبدّلة للشكل بريش فائق السواد أمام إناث انتقائيات. كيف بنى الانتقاء الجنسي أغرب مسرح في الطبيعة.",
+    "ogTitle": "الطيور التي ترقص لتُختار",
+    "ogDescription": "رقصات مبدّلة للشكل، وريش أسود من السواد، وإناث يقررن كل شيء: داخل عالم طيور الجنة.",
+    "keywords": [
+      "طيور الجنة",
+      "رقصة طائر الجنة",
+      "الريش فائق السواد",
+      "الانتقاء الجنسي عند الطيور",
+      "طيور غينيا الجديدة",
+      "طائر جنة ويلسون"
+    ],
+    "keyTakeaways": [
+      "ثمة نحو أكثر من أربعين نوعًا من طيور الجنة، مركزها غينيا الجديدة والجزر المجاورة، وقليل منها في أستراليا.",
+      "في أغلب الأنواع لا دور للذكور في تربية الصغار؛ تختار الإناث الشركاء بالعرض وحده، وهو ما يدفع الزخرفة إلى التطرف.",
+      "تشمل العروض رقصات ونداءات وساحات عرض منظّفة ووضعيات تحوّل شكل الذكر الظاهر.",
+      "لبعض الأنواع ريش فائق السواد يمتص الضوء كله تقريبًا، جاعلًا الألوان المجاورة تبدو متوهجة.",
+      "الإناث انتقائيات وقد يعاينّ ذكورًا كثيرين؛ وحصة صغيرة من الذكور تفوز بمعظم التزاوجات في الأنواع المتجمعة للعرض.",
+      "قتلت تجارة الريش في القرن التاسع عشر ومطلع العشرين طيورًا بأعداد كبيرة؛ وفقدان الموئل هو التهديد الحديث الرئيس."
+    ],
+    "faq": [
+      {
+        "question": "لماذا ذكور طيور الجنة مبهرجة إلى هذا الحد؟",
+        "answer": "لأن الإناث يخترن، والذكور لا يسهمون إلا بالجينات. ففي أغلب الأنواع تبني الأنثى العش وتربي الصغار وحدها، لذا قرارها الوحيد أي ذكر تتزاوج معه. وعبر الأجيال، فضّلت تلك الانتقائية ريشًا ورقصات ونداءات أشد إتقانًا باستمرار — الانتقاء الجنسي في أكثر صوره مسرحية."
+      },
+      {
+        "question": "كم نوعًا من طيور الجنة يوجد؟",
+        "answer": "نحو أكثر من أربعين نوعًا، ويعتمد العدد الدقيق على كيفية تقسيم علماء التصنيف بعض الأشكال أو دمجها. ومركز تنوع الفصيلة غينيا الجديدة وجزرها المجاورة، مع عدد أصغر من الأنواع في شرق أستراليا وجزر الملوك."
+      },
+      {
+        "question": "ما الريش فائق السواد؟",
+        "answer": "في أنواع كطائر جنة فوغلكوب الرائع، للريش الأسود بنى مجهرية تحبس الضوء فتمتصه كله تقريبًا — من أشد المواد سوادًا المعروفة في الطبيعة. وعلى تلك الظلمة، يبدو درع الصدر المتقزح عائمًا ومتوهجًا، وهو أثر قاسه الباحثون عام 2018."
+      },
+      {
+        "question": "هل طيور الجنة مهددة بالانقراض؟",
+        "answer": "يختلف الأمر بحسب النوع. فكثير منها ما يزال شائعًا نسبيًا حيث تبقى الغابة، بينما بعض ذوات النطاقات الصغيرة مهددة، أساسًا بفقدان الموئل من قطع الأشجار وتحويل الأرض. وتجارة الريش التاريخية، التي صدّرت الجلود يومًا بأعداد كبيرة، غير قانونية الآن، وإن استمر الصيد المحلي من أجل الريش في أماكن."
+      }
+    ],
+    "markdown": "حين وصلت جلود طيور الجنة أول مرة إلى أوروبا، وصلت بلا أقدام — فقد أزالها المعدّون المحليون — فخلص علماء الطبيعة إلى أن الطيور لا بد تعيش على الجناح على الدوام، متغذية على الندى، لا تمس الأرض أبدًا. وبقي الاسم. أما الحقيقة، المكتشفة ببطء في غابات غينيا الجديدة، فتبينت أغرب من الأسطورة: هذه طيور حوّلت التزاوج إلى فن أدائي.\n\nثمة نحو أكثر من أربعين نوعًا في الفصيلة، بحسب كيفية تقطيع التصنيف، مركزها غينيا الجديدة وجزرها التابعة مع قليل يبلغ أستراليا. وكل ما هو مبهرج فيها تقريبًا يعود إلى ترتيب واحد: الإناث يقمن بكل العمل، ولذلك الإناث يتخذن كل القرارات.\n\n## الصفقة التي تدفع كل شيء {#the-deal}\n\nفي أغلب طيور الجنة، إسهام الذكر في التكاثر يبدأ وينتهي بالتزاوج. فهو لا يملك إقليمًا فيه طعام للفراخ، ولا يبني عشًا، ولا يطعم صغارًا. الأنثى تفعل كل ذلك وحدها.\n\nوهذا يحرر الذكور لإنفاق ميزانية طاقتهم كاملة على الإعلان، ويجعل الإناث انتقائيات للغاية، لأن الشريك هو الشيء الوحيد الذي تحصل عليه من اللقاء. يسمي علماء الأحياء الضغط الناتج الانتقاء الجنسي، وطيور الجنة واجهته الدراسية: حين يكون الاختيار العملة الوحيدة، تتضخم الزخارف بلا المكابح المعتادة.\n\nوالذكور، في هذه الأثناء، يتجمعون غالبًا في مواقع عرض تقليدية تُسمّى ساحات التجمع، حيث يملك كل منهم مجثمًا أو ساحة صغيرة ويؤدي للإناث الزائرات. وفي الأنواع المتجمعة المدروسة جيدًا، نجاح التزاوج منحرف بوحشية: حصة صغيرة من الذكور تستأثر بمعظم التزاوجات، والباقون قد يعرضون مواسم بلا شيء يظهرونه.\n\n## ذخيرة من التحولات {#displays}\n\nالعروض نفسها تتحدى التلخيص، لأن كل نوع صمّم رقصته. يتدلى طائر الجنة الأكبر مقلوبًا من غصن، جناحاه مفرودان، وريشه الجانبي الذهبي منهمر كنافورة. ويمسّ طائر الجنة ذو الأسلاك الاثني عشر الأنثى بالريش الصلب الشبيه بالأسلاك الممتد من ذيله. وطائر جنة ويلسون، جوهرة صغيرة من طائر، ينظّف ساحة على أرض الغابة مزيلًا كل ورقة ساقطة، ثم يؤدي في شعاع ضوء يبدو أنه رتّبه للغرض.\n\nويذهب طائر جنة فوغلكوب الرائع أبعد نحو الوهم. فيبسط الذكر عباءته ودرع صدره في بيضاوي أسود وأملس حتى يبدو جسمه مختفيًا، تاركًا هلالًا عائمًا متوهجًا من الأزرق المخضر — شكلًا بلا طائر مرئي ملحق. فالإناث المشاهدات لا يرين طائرًا بل أداء تباين خالص.\n\nوالصوت مهم أيضًا. فلكثير من الأنواع نداءات عالية بعيدة المدى تعلن ساحة التجمع عبر الغابة، وبعضها يصدر أصواتًا آلية بأجنحته. والإنتاج كله — مجثمًا وإضاءة وزيًّا وتصميم رقص وموسيقى تصويرية — موجه إلى جمهور من واحدة، قد تشاهد وتغادر وتعود بعد أيام قبل أن تقرر.\n\n## ريش أسود من السواد {#super-black}\n\nللوهم علم مواد خلفه. ففي عام 2018، أفاد داكوتا مكوي وزملاؤه في مجلة نيتشر كوميونيكيشنز أن الريش الأسود لأنواع بعينها من طيور الجنة فائق السواد: بنى مجهرية في شعيبات الريش تحبس الضوء بفعالية حتى يمتص الريش كله تقريبًا، مصنفًا بين أشد المواد البيولوجية سوادًا المقاسة.\n\nوالوظيفة هي التباين. فمحيط فائق السواد يجعل الرقع المتقزحة المجاورة — درع الصدر، التاج — تبدو متوهجة بشدة غير طبيعية، لأن العين لا تجد تفصيلًا في السواد ترتكز عليه. إنه مبدأ مخمل الصائغ الأسود نفسه، تطوّر مستقلًا وصُقل عبر ملايين السنين من معاينة الإناث.\n\nوتعمل أنواع أخرى الحيلة المعاكسة، بألوان بنيوية تتبدل مع الزاوية، أو ريش رقيق حتى يقرأ كضباب. والفصيلة فعليًا فهرس لكل ما يمكن جعل الريش يفعله.\n\n## والاس وتجارة الريش وكلفة الجمال {#history}\n\nسافر ألفرد راسل والاس، شريك اكتشاف الانتقاء الطبيعي، في أرخبيل الملايو في خمسينيات القرن التاسع عشر وستينياته جزئيًا لرؤية هذه الطيور حية، وكتب عنها بدهشة غير متخفية. وقلق أيضًا، مبكرًا، مما ستفعله بها الموضة الأوروبية.\n\nوكان محقًا في القلق. فعبر أواخر القرن التاسع عشر ومطلع العشرين، صدّرت تجارة الريش الجلود والريش بأعداد كبيرة للقبعات والزينة، واصطيدت أنواع بعضها بقسوة قرب السواحل الميسورة. وانهارت التجارة في النهاية تحت خليط من تغير الموضة وتشريعات حماية في عشرينيات القرن العشرين وبعدها. وتبقى حكاية تحذيرية عما يحدث حين تكون سمة النوع المتطورة الرئيسة جماله للنظر.\n\nواليوم الضغوط أعتيادية وأشمل: قطع أشجار، وتحويل زراعي، وطرق تفتح غابة كانت غير ميسورة فعليًا. وكثير من الأنواع ما يزال بخير حيث تقف الغابة، وللطيور أهمية ثقافية عميقة في غينيا الجديدة، حيث يظهر ريشها في اللباس الاحتفالي. والحماية التي تتجاهل تلك الأهمية تنزع إلى الفشل؛ والجهود الأبقى تعمل مع مجتمعات محلية قدّرت هذه الطيور قبل العلم بزمن طويل.\n\n## تصوير ما لا يُصوَّر {#filming}\n\nلزمن طويل، لم تُعرف أغلب العروض إلا من جلود وملاحظات مجزأة، لأن الطيور تؤدي في غابة نائية، غالبًا عند الفجر، لجماهير تفر عند الإزعاج. ومشروع طيور الجنة التابع لمختبر كورنيل لعلم الطيور، بقيادة إدوين سكولز مع المصور تيم لامان، أمضى سنوات في الميدان وصوّر في النهاية كل الأنواع المعروفة في البرية.\n\nغيّرت تلك اللقطات الفهم العام — فصار طائر الجنة الرائع المبدّل للشكل مشهورًا على الإنترنت — وشحذت العلم، متيحة للباحثين مقارنة عناصر العرض عبر الفصيلة وتتبّع كيفية تطور الرقصات. وأكدت أيضًا مقدار توجيه الأداء إلى وجهة نظر الأنثى: وضعيات تبدو غريبة من الجانب تنحل إلى تناظر كامل من حيث تجلس.\n\n## ماذا يعلّم المسرح {#why}\n\nتُقدَّم طيور الجنة أحيانًا بوصفها تطورًا صار عبثيًا. والأفضل فهمها تطورًا أُزيلت قيوده. فحيث البقاء ميسور نسبيًا وجنس واحد يقوم بكل الاختيار، يستطيع الانتقاء إتقان زخارف أبعد بكثير مما تسمح به المنفعة — حتى يصبح طائر، وجيزةً، هلال ضوء عائمًا.\n\nوالإناث المعاينات تلك العروض لسن جوائز سلبية؛ إنهن القوة الانتقائية التي بنت المسرح كله، رفضًا تلو رفض. فكل ريشة، وكل ساحة منظّفة، وكل ريش فائق السواد سجل لما فضّلته أجيال من الإناث. وأكثر طيور الأرض إبهارًا هي، في النهاية، نصب لذوق الإناث.\n"
+  }
+}

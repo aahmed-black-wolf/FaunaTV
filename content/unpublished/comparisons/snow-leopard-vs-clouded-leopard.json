@@ -1,0 +1,47 @@
+{
+  "slug": "snow-leopard-vs-clouded-leopard",
+  "animalASlug": "snow-leopard",
+  "animalBSlug": "clouded-leopard",
+  "imageQueries": [
+    "snow leopard and clouded leopard comparison",
+    "Panthera uncia Neofelis nebulosa",
+    "Asian cat comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Panthera uncia and Neofelis nebulosa",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Snow Leopard vs Clouded Leopard",
+    "slug": "snow-leopard-vs-clouded-leopard",
+    "summary": "Two elusive Asian cats that never meet in the wild — one a cold-adapted mountain specialist of Central Asia, the other a warm-forest canopy dweller of Southeast Asia.",
+    "keyDifferences": "The snow leopard is adapted to extreme cold and high altitude with a thick pale coat and enlarged nasal passages for breathing thin air, while the clouded leopard is a tropical forest specialist with extraordinary climbing ability and proportionally the longest canine teeth of any living cat. The snow leopard is generally larger by documented weight range, though the clouded leopard has a proportionally longer tail relative to its body, used for balance in the canopy. Their ranges are separated by thousands of kilometres — snow leopards inhabit the high mountains of Central and South Asia, while clouded leopards live in lowland and montane tropical forests from Nepal to Malaysia.",
+    "similarities": "Both are solitary, elusive ambush predators that rely on stealth and a powerful pounce rather than sustained pursuit, both are classified as threatened by the IUCN, and both are exceptional climbers adapted to steep, rugged terrain — one rocky and cold, the other forested and warm.",
+    "body": "Snow leopards and clouded leopards never encounter each other in the wild, since one is confined to Central Asian high mountains and the other to Southeast Asian tropical forests, so this comparison sets independently evolved traits side by side. The snow leopard's adaptations — thick fur, wide paws acting as natural snowshoes, and a long tail for balance on rocky ledges — reflect its life above the treeline. The clouded leopard's adaptations — rotating rear ankles that let it descend trees head-first, and proportionally the longest canines of any living cat relative to body size — reflect a life spent stalking through dense canopy. Despite their very different environments, both species solve the same problem of hunting large prey alone on steep terrain through ambush and a powerful pounce.",
+    "seoTitle": "Snow Leopard vs Clouded Leopard: Facts & Differences",
+    "seoDescription": "A factual snow leopard vs clouded leopard comparison: size, climbing adaptations, canine teeth and range — no fabricated winner.",
+    "keywords": [
+      "snow leopard vs clouded leopard",
+      "asian cat comparison",
+      "neofelis nebulosa panthera uncia"
+    ],
+    "imageAlt": "A snow leopard and a clouded leopard shown side by side"
+  },
+  "ar": {
+    "title": "النمر الثلجي مقابل النمر الملطخ",
+    "slug": "snow-leopard-vs-clouded-leopard",
+    "summary": "قطّان آسيويان مخفيّان لا يلتقيان في البرية أبدًا — أحدهما متخصص في الجبال الباردة وسط آسيا، والآخر ساكن ظلة الغابات الدافئة في جنوب شرقها.",
+    "keyDifferences": "النمر الثلجي متكيف مع البرد الشديد والارتفاعات العالية بفراء سميك شاحب وممرات أنفية موسّعة لتنفس الهواء الرقيق، بينما النمر الملطخ متخصص في الغابات الاستوائية بقدرة تسلق استثنائية وأنياب أطول نسبيًا من أي قط حي. النمر الثلجي أثقل عمومًا وفق نطاقات الوزن الموثقة، وإن كان للنمر الملطخ ذيل أطول نسبيًا مقارنة بحجم جسمه يستخدمه للتوازن في الظلة. يفصل بين مداهما آلاف الكيلومترات — يسكن النمر الثلجي جبال وسط وجنوب آسيا العالية، بينما يعيش النمر الملطخ في الغابات الاستوائية المنخفضة والجبلية من نيبال إلى ماليزيا.",
+    "similarities": "كلاهما مفترس كمين منفرد ومراوغ يعتمد على التخفي والانقضاض القوي لا المطاردة المستمرة، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، وكلاهما متسلق استثنائي متكيف مع تضاريس وعرة شديدة الانحدار — أحدهما صخري بارد والآخر غابي دافئ.",
+    "body": "لا يلتقي النمر الثلجي والنمر الملطخ في البرية أبدًا، إذ ينحصر أحدهما في جبال وسط آسيا العالية والآخر في غابات جنوب شرق آسيا الاستوائية، فهذه المقارنة تضع سمات تطورت مستقلة جنبًا إلى جنب. تكيفات النمر الثلجي — الفراء السميك، والكفوف الواسعة تعمل كأحذية ثلجية طبيعية، والذيل الطويل للتوازن على المنحدرات الصخرية — تعكس حياته فوق خط الأشجار. تكيفات النمر الملطخ — الكاحل الخلفية الدوّارة التي تتيح له النزول من الأشجار رأسًا أولًا، وأنياب أطول نسبيًا من أي قط حي مقارنة بحجم جسمه — تعكس حياة يتسلل عبر الظلة الكثيفة. رغم بيئتيهما المختلفة جدًا، يحل كلا النوعين مشكلة متشابهة — صيد فرائس كبيرة منفرد على تضاريس وعرة — عبر الكمين والانقضاض القوي.",
+    "seoTitle": "النمر الثلجي مقابل النمر الملطخ: حقائق وفروق",
+    "seoDescription": "مقارنة واقعية بين النمر الثلجي والنمر الملطخ: الحجم وتكيفات التسلق والأنياب والمدى — دون فائز مختلق.",
+    "keywords": [
+      "النمر الثلجي مقابل النمر الملطخ",
+      "مقارنة القطط الآسيوية"
+    ],
+    "imageAlt": "نمر ثلجي ونمر ملطخ معروضان جنبًا إلى جنب"
+  }
+}

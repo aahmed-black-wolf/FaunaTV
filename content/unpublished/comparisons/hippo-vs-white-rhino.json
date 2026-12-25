@@ -1,0 +1,47 @@
+{
+  "slug": "hippo-vs-white-rhino",
+  "animalASlug": "hippopotamus",
+  "animalBSlug": "white-rhinoceros",
+  "imageQueries": [
+    "hippo and white rhino comparison",
+    "Hippopotamus amphibius Ceratotherium simum",
+    "African megaherbivore comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Hippopotamus amphibius and Ceratotherium simum",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Hippo vs White Rhino",
+    "slug": "hippo-vs-white-rhino",
+    "summary": "Two of Africa's largest terrestrial megaherbivores — one a semi-aquatic river-dweller with one of the most dangerous bites in Africa, the other the largest living rhinoceros and a dedicated grazer.",
+    "keyDifferences": "The hippopotamus is a semi-aquatic animal weighing up to 1,800 kg that spends most of the day submerged in rivers and lakes, emerging at night to graze on land. The white rhinoceros is the largest living rhinoceros, weighing up to 2,300 kg, and is a dedicated terrestrial grazer with a wide, square lip adapted for cropping short grass. The hippo has one of the most powerful bites of any land animal — its canines can exceed 50 cm — while the white rhino has no significant biting ability and relies instead on its horn and sheer mass for defence.",
+    "similarities": "Both are large African megaherbivores with few natural predators as adults, both are classified as threatened by the IUCN, and both are critically endangered by poaching — hippos for their teeth and rhinos for their horns — making them among the most at-risk large mammals in Africa.",
+    "body": "Hippos and white rhinos are among Africa's largest and most vulnerable megaherbivores, both shaped by millions of years of evolution into highly specialised forms that are now under severe pressure from human activity. The hippo's semi-aquatic lifestyle — spending up to 16 hours a day submerged to avoid the African sun — is unique among large mammals and gives it access to a food source (night-time grass grazing) that avoids competition with other herbivores. The white rhino's wide, square-lipped mouth is a perfect grazing adaptation for the short grasses of the African savannah, and its large size means adults have virtually no natural predators. Both species are under catastrophic pressure from poaching: rhinos for their horn, which is composed of keratin and has no proven medicinal value, and hippos for their ivory-like teeth.",
+    "seoTitle": "Hippo vs White Rhino: Africa's Largest Grazers",
+    "seoDescription": "A factual hippo vs white rhino comparison: semi-aquatic giant versus largest rhinoceros, both critically threatened by poaching.",
+    "keywords": [
+      "hippo vs white rhino",
+      "african megaherbivore comparison",
+      "hippopotamus ceratotherium"
+    ],
+    "imageAlt": "A hippo and a white rhino shown side by side"
+  },
+  "ar": {
+    "title": "الفهد المائي مقابل وحيد القرن الأبيض",
+    "slug": "hippo-vs-white-rhino",
+    "summary": "من أكبر الوحوش العاشبة البرية في أفريقيا — أحدهما شبه مائي يعيش في الأنهار بأقوى عضة في القارة، والآخر أكبر وحيد قرن حي ورعّاء مخصص.",
+    "keyDifferences": "الفهد المائي حيوان شبه مائي يزن حتى 1,800 كجم يقضي معظم اليوم مغمورًا في الأنهار والبحيرات، ويظهر ليلًا للرعي على اليابسة. وحيد القرن الأبيض أكبر وحيد قرن حي، يزن حتى 2,300 كجم، ورعّاء مخصص بري بشفة عريضة مربعة متكيفة لقص العشب القصير. للفهد المائي من أقوى العضات لأي حيوان بري — كلابيه قد تتجاوز 50 سم — بينما وحيد القرن الأبيض بلا قدرة عض معتبرة ويعتمد بدلًا من ذلك على قرنه وكتلته للدفاع.",
+    "similarities": "كلاهما عاشب أفريقي كبير بمفترسات طبيعية قليلة بالغًا، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، وكلاهما مهدد بشكل حرج بالصيد غير المشروع — الفهد لأجل أسنانه ووحيد القرن لأجل قرنه — ما يجعله من أكثر الثدييات الكبيرة عرضة للخطر في أفريقيا.",
+    "body": "يمثل الفهد المائي ووحيد القرن الأبيض من أكثر الوحوش العاشبة الكبيرة وأكثرها ضعفًا في أفريقيا، كلاهما شكّله ملايين السنين من التطور في أشكال متخصصة للغاية تواجه الآن ضغطًا شديدًا من النشاط البشري. أسلوب الفهد المائي شبه المائي — قضاء حتى 16 ساعة يوميًا مغمورًا لتجنب شمس أفريقيا — فريد بين الثدييات الكبيرة ويمنحه وصولًا لمصدر غذائي (رعي العشب ليلًا) يتجنب المنافسة مع عاشبات أخرى. فم وحيد القرن الأبيض العريض المربع المسطح تكيف مثالي لرعية العشب القصير في سافانا أفريقيا، وحجمه الكبير يعني أن البالغين لا يملكان مفترسات طبيعية عمليًا. كلا النوعين تحت ضغط كارثي بالصيد غير المشروع: وحيد القرن لأجل قرنه المصنوع من الكيراتين بلا قيمة طبية مؤكدة، والفهد لأجل أسنانه شبيهة العاج.",
+    "seoTitle": "الفهد المائي مقابل وحيد القرن الأبيض: أكبر الرعاة في أفريقيا",
+    "seoDescription": "مقارنة واقعية بين الفهد المائي ووحيد القرن الأبيض: عملاق شبه مائي مقابل أكبر وحيد قرن، كلاهما مهدد بشكل حرج بالصيد.",
+    "keywords": [
+      "الفهد المائي مقابل وحيد القرن الأبيض",
+      "مقارنة الوحوش العاشبة الأفريقية"
+    ],
+    "imageAlt": "فهد مائي ووحيد قرن أبيض معروضان جنبًا إلى جنب"
+  }
+}

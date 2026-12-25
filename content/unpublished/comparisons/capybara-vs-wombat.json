@@ -1,0 +1,47 @@
+{
+  "slug": "capybara-vs-wombat",
+  "animalASlug": "capybara",
+  "animalBSlug": "wombat",
+  "imageQueries": [
+    "capybara and wombat comparison",
+    "Hydrochoerus hydrochaeris Vombatus ursinus",
+    "large rodent comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Hydrochoerus hydrochaeris and Vombatus ursinus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Capybara vs Wombat",
+    "slug": "capybara-vs-wombat",
+    "summary": "Two of the world's largest burrowing or semi-aquatic rodents-like mammals from opposite hemispheres — the capybara, the largest living rodent of South America, and the wombat, a powerful Australian burrower.",
+    "keyDifferences": "The capybara is the largest living rodent, reaching about 35–66 kg and 1.3 metres, while the wombat is a marsupial that is not a rodent, reaching about 20–35 kg and 1.2 metres, with a pouch facing backwards. The capybara is semi-aquatic, spending much time in water with eyes, nostrils and ears high on its head, while the wombat is a fully terrestrial burrower that digs extensive tunnels with strong claws. The capybara lives in large herds by water and feeds on grasses and aquatic plants, while the wombat is largely solitary, feeding on grasses and roots and defending its burrow with a bony rear plate.",
+    "similarities": "Both are heavy-set, short-legged grazers of grasses and plants, both are largely found in open or grassy habitats, and both are known for their gentle, slow-moving temperament despite their size.",
+    "body": "The capybara and wombat are both stocky, ground-dwelling plant-eaters that are often compared for their similar-looking build, but they belong to very different evolutionary lines. The capybara is a true rodent, in fact the largest rodent in the world, a semi-aquatic grazer of South American rivers, lakes and wetlands, where it lives in herds and, when threatened, escapes into water. The wombat is a marsupial of Australia, a powerful burrower with continuously growing teeth like a rodent but a pouch and egg far removed, and it uses its strong rear to block predators in its tunnel. Both are classified as Least Concern and are abundant in their ranges, with the capybara a familiar sight across much of South America and the wombat common across southeastern Australia, though its closest relative in parts of the north is Endangered.",
+    "seoTitle": "Capybara vs Wombat: Two Stocky Grass Eaters",
+    "seoDescription": "A factual capybara vs wombat comparison: the largest rodent versus an armoured Australian burrower — no fabricated winner.",
+    "keywords": [
+      "capybara vs wombat",
+      "grass eater comparison",
+      "semi-aquatic vs burrowing mammal"
+    ],
+    "imageAlt": "A capybara and a wombat shown side by side"
+  },
+  "ar": {
+    "title": "الكابيبارا مقابل الومبت",
+    "slug": "capybara-vs-wombat",
+    "summary": "اثنان من أكبر الثدييات القارضة أو الحافرة شبه المائية في العالم من نصفي الكرة المتقابلين — الكابيبارا، أكبر قارض حي في أمريكا الجنوبية، والومبت، حافر أسترالي قوي.",
+    "keyDifferences": "الكابيبارا أكبر قارض حي، يصل إلى نحو 35–66 كجم و1.3 متر، بينما الومبت جرابي ليس قارضًا، يصل إلى نحو 20–35 كجم و1.2 متر، بجراب متجه للخلف. الكابيبارا شبه مائي، يقضي وقتًا طويلًا في الماء بعينيه ومنخريه وأذنيه عالية على رأسه، بينما الومبت حافر أرضي كليًا يحفر أنفاقًا واسعة بمخالب قوية. تعيش الكابيبارا في قطعان كبيرة قرب الماء وتتغذى على الأعشاب والنباتات المائية، بينما الومبت شبه منفرد، يتغذى على الأعشاب والجذور ويدافع عن جحره بصفيحة عظمية خلفية.",
+    "similarities": "كلاهما رعّاء قصير الأرجل ثقيل الجسم يأكل الأعشاب والنباتات، وكلاهما يوجد أساسًا في موائل عشبية أو مفتوحة، وكلاهما معروف بمزاجه اللطيف البطيء رغم حجمه.",
+    "body": "الكابيبارا والومبت كلاهما آكل نباتات أرضي مكتنز يُقارن غالبًا لتشابه بنيتهما، لكنهما ينتميان إلى خطين تطوريين مختلفين جدًا. الكابيبارا قارض حقيقي، في الواقع أكبر قارض في العالم، رعّاء شبه مائي لأنهار وبحيرات وأراضٍ رطبة في أمريكا الجنوبية، يعيش في قطعان ويهرب إلى الماء عند التهديد. الومبت جرابي أسترالي، حافر قوي بأسنان تنمو باستمرار كالقوارض لكن بجراب وبيض بعيدين كل البعد، ويستخدم مؤخرته القوية لسد الجحر أمام المفترسات. كلاهما مصنف «أقل خطورة» ووفير في مداه، والكابيبارا مشهد مألوف عبر معظم أمريكا الجنوبية والومبت شائع عبر جنوب شرق أستراليا، وإن كان أقرب أقربائه في أجزاء من الشمال مهددًا بالانقراض.",
+    "seoTitle": "الكابيبارا مقابل الومبت: آكلا عشب مكتنزان",
+    "seoDescription": "مقارنة واقعية بين الكابيبارا والومبت: أكبر قارض مقابل حافر أسترالي مدرّع — دون فائز مختلق.",
+    "keywords": [
+      "الكابيبارا مقابل الومبت",
+      "مقارنة آكلي العشب"
+    ],
+    "imageAlt": "كابيبارا وومبت معروضان جنبًا إلى جنب"
+  }
+}

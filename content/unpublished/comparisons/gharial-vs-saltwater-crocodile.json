@@ -1,0 +1,47 @@
+{
+  "slug": "gharial-vs-saltwater-crocodile",
+  "animalASlug": "gharial",
+  "animalBSlug": "saltwater-crocodile",
+  "imageQueries": [
+    "gharial and saltwater crocodile comparison",
+    "Gavialis gangeticus Crocodylus porosus",
+    "crocodilian comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Gavialis gangeticus and Crocodylus porosus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Gharial vs Saltwater Crocodile",
+    "slug": "gharial-vs-saltwater-crocodile",
+    "summary": "Two crocodilians that illustrate opposite evolutionary strategies — one with an extremely narrow, fish-catching snout and Critically Endangered status, the other the largest living reptile and a broad-snouted generalist.",
+    "keyDifferences": "The gharial has an extremely long, narrow snout filled with interlocking needle-like teeth, perfectly adapted for catching fish with a rapid sideways snap in water, while the saltwater crocodile has a broad, powerful snout and the strongest directly measured bite force of any living animal. The saltwater crocodile is the largest living reptile, reaching over 6 metres and 1,000 kg, while the gharial is smaller and weighs considerably less. The gharial is Critically Endangered with fewer than 500 adults remaining, while the saltwater crocodile is Least Concern and has recovered strongly in parts of its range.",
+    "similarities": "Both are large crocodilians that depend on aquatic habitats, both are ambush predators that rely on stealth and a powerful strike, and both have undergone significant historical population declines — though the gharial's decline has been far more severe.",
+    "body": "Gharials and saltwater crocodiles represent the extremes of crocodilian snout design, each perfectly adapted to different prey. The gharial's extraordinarily narrow snout — so thin it would break under the stress of struggling mammalian prey — is lined with over 100 interlocking needle teeth that snap shut on fish with a rapid sideways motion. The saltwater crocodile's broad, muscular snout generates the strongest directly measured bite of any living animal and can crush bone, take prey as large as water buffalo and survive ocean crossings between islands. Their ranges do not overlap — the gharial is confined to rivers of the Indian subcontinent, while the saltwater crocodile ranges from eastern India to northern Australia — and their divergent conservation trajectories underscore how different two crocodilians' fates can be: one on the brink of extinction, the other abundant and expanding.",
+    "seoTitle": "Gharial vs Saltwater Crocodile: Snout Shape & Conservation",
+    "seoDescription": "A factual gharial vs saltwater crocodile comparison: narrow fish-snatcher versus broad-jawed generalist — no fabricated winner.",
+    "keywords": [
+      "gharial vs saltwater crocodile",
+      "crocodilian comparison",
+      "gavialis crocodylus"
+    ],
+    "imageAlt": "A gharial and a saltwater crocodile shown side by side"
+  },
+  "ar": {
+    "title": "الغاريال مقابل تمساح المياه المالحة",
+    "slug": "gharial-vs-saltwater-crocodile",
+    "summary": "تمساحيان يُظهران استراتيجيات تطورية متضادة — أحدهما بخطم ضيق للغاية يصطاد به الأسماك وحالة «مهدد بالانقراض حرجًا»، والآخر أكبر زاحف حي وخطم عريض عامة.",
+    "keyDifferences": "للغاريال خطم طويل للغاية ضيق مفروش بأسنان إبرية متداخلة، متكيف تمامًا لصيد الأسماك باندفاع جانبي سريع في الماء، بينما لتمساح المياه المالحة خطم عريض قوي وقوة عضة مباشرة مقيسة هي الأقوى بين أي حيوان حي. تمساح المياه المالحة أكبر زاحف حي، يتجاوز 6 أمتار و1,000 كجم، بينما الغاريال أصغر وأخف بكثير. الغاريال «مهدد بالانقراض حرجًا» بأقل من 500 بالغ متبقي، بينما تمساح المياه المالحة «أقل خطورة» وقد تعافى بقوة في أجزاء من مداه.",
+    "similarities": "كلاهما تمساح كبير يعتمد على الموائل المائية، وكلاهما مفترس كمين يعتمد على التخفي والانقضاض القوي، وكلاهما شهد انخفاضات تاريخية كبيرة في أعداده — وإن كانت انخفاضات الغاريال أشد بكثير.",
+    "body": "يمثل الغاريال وتمساح المياه المالحة طرفي النقيض في تصميم خطم التمساحيات، كل منهما متكيف تمامًا لفريستين مختلفتين. خطم الغاريال الضيق للغاية — رقيق لدرجة أنه ينكسر تحت إجهاد الثدييات المقاومة — مفروش بأكثر من 100 سن إبري متداخل ينطبق على الأسماك بحركة جانبي. خطم تمساح المياه المالحة العريض العضلي يُنتج أقوى قوة عضة مباشرة مقيسة لأي حيوان حي ويمكنه كسر العظام وأخذ فرائس بحجم جاموس الماء والعبور من الجزر. لا يتداخل مداهما — الغاريال منحصر في أنهار شبه القارة الهندية، بينما تمساح المياه المالحة يمتد من شرق الهند إلى شمال أستراليا — ومسارات الحفظ المتبادلة تُبرز مدى اختلاف مصيرين ممكنين لتمساحيين: أحدهما على حافة الانقراض والآخر وافي العدد وتوسّع.",
+    "seoTitle": "الغاريال مقابل تمساح المياه المالحة: شكل الخطم والحفظ",
+    "seoDescription": "مقارنة واقعية بين الغاريال وتمساح المياه المالحة: صائد الأسماك الضيق الخطم مقابل العريض العامة — دون فائز مختلق.",
+    "keywords": [
+      "الغاريال مقابل تمساح المياه المالحة",
+      "مقارنة التمساحيات"
+    ],
+    "imageAlt": "غاريال وتمساح مياه مالحة معروضان جنبًا إلى جنب"
+  }
+}

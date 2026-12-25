@@ -1,0 +1,120 @@
+{
+  "key": "crow-facial-recognition",
+  "category": "behaviour",
+  "tags": [
+    "birds",
+    "animal-intelligence",
+    "field-research",
+    "north-america"
+  ],
+  "imageQueries": [
+    "American crow close up",
+    "crow looking at camera",
+    "crows mobbing"
+  ],
+  "sources": [
+    {
+      "title": "Lasting recognition of threatening people by wild American crows",
+      "publisher": "Animal Behaviour (Marzluff et al., 2010)",
+      "note": "Masked-trapping experiments showing crows later scolded the dangerous mask but not neutral masks."
+    },
+    {
+      "title": "Social learning spreads knowledge about dangerous humans among American crows",
+      "publisher": "Proceedings of the Royal Society B (Cornell, Marzluff & Pecoraro, 2012)",
+      "note": "Evidence that crows which never witnessed trapping learned to scold the dangerous mask from others."
+    },
+    {
+      "title": "Brain imaging reveals neuronal circuitry underlying the crow's perception of human faces",
+      "publisher": "Proceedings of the National Academy of Sciences (Marzluff et al., 2012)",
+      "note": "Neural responses in crows viewing threatening versus caring human faces."
+    }
+  ],
+  "en": {
+    "title": "Crows Remember Your Face — and Tell Their Friends About You",
+    "slug": "crow-facial-recognition",
+    "imageAlt": "An American crow in profile, its dark eye fixed on the camera",
+    "excerpt": "Researchers who trapped crows while wearing a distinctive mask found the birds scolded that face for years afterwards — and taught other crows, who had never been trapped, to do the same.",
+    "seoTitle": "Crows Remember Human Faces for Years, Study Shows",
+    "seoDescription": "Seattle crows learned to recognise a threatening mask, scolded it for years, and taught the lesson to crows that were never trapped.",
+    "ogTitle": "Crows Remember Your Face — and Warn Their Friends",
+    "ogDescription": "A mask worn during trapping drew scolding from crows for years, including birds that never saw the trapping.",
+    "keywords": [
+      "crow facial recognition",
+      "crows remember faces",
+      "Marzluff crow mask experiment",
+      "American crow intelligence",
+      "crow social learning"
+    ],
+    "keyTakeaways": [
+      "American crows in Seattle learned to recognise a mask worn by researchers who had trapped them.",
+      "Years later, crows still scolded and mobbed people wearing that 'dangerous' mask, but largely ignored neutral masks.",
+      "Crows that never witnessed the trapping also learned to scold the mask, showing social transmission of information.",
+      "Brain-imaging studies found distinct neural responses to threatening versus caring human faces.",
+      "Recognition is tied to experience: crows remember who treated them badly, not faces in the abstract.",
+      "The findings fit a wider picture of corvid intelligence — memory, social learning, and long lives in human neighbourhoods."
+    ],
+    "faq": [
+      {
+        "question": "Can crows really recognise individual human faces?",
+        "answer": "Experiments with American crows show they can learn to distinguish a particular human face associated with trapping from other faces, and respond to it years later. Whether they recognise faces exactly as humans do is a separate question; functionally, they remember who is dangerous."
+      },
+      {
+        "question": "How long do crows remember a threatening person?",
+        "answer": "In the Seattle studies, scolding of the dangerous mask persisted for years after the trapping — the researchers reported responses continuing well beyond five years, and the behaviour spread to new birds during that time."
+      },
+      {
+        "question": "Do crows tell each other about dangerous people?",
+        "answer": "Effectively, yes. Crows that had never seen the trapping learned to scold the dangerous mask, apparently by observing the reactions of experienced birds. Parents and flock-mates appear to pass the information on socially."
+      },
+      {
+        "question": "Will crows in my garden remember me?",
+        "answer": "If you regularly feed or threaten them, plausibly yes. Crows living around people learn routines and individuals, which is why they may gather for a regular feeder and avoid someone who has chased them. Kindness, like menace, seems to be remembered."
+      }
+    ],
+    "markdown": "Somewhere in Seattle there is a rubber mask that crows hate. It is not a monster mask or a Halloween ghoul; it is an ordinary, if slightly blank, human face. But years after researchers wore it while trapping crows for a study, birds across the University of Washington campus would erupt in harsh scolding calls whenever someone walked by wearing it — including crows that had never been trapped, and some that had not even hatched when the trapping happened. The crows had learned a face, remembered it, and passed the knowledge along.\n\nThat experiment, led by wildlife biologist John Marzluff, has become one of the most cited demonstrations of animal intelligence, partly because it is so easy to picture and partly because its implications are genuinely unsettling. The birds outside your window may know exactly who you are.\n\n## The mask experiment {#mask-experiment}\n\nThe design was elegantly simple. Marzluff and his colleagues trapped American crows at several sites around Seattle while wearing a distinctive mask — the \"dangerous\" face. The birds were caught in nets, briefly handled and banded, then released unharmed. At other sites, or with other masks, researchers went through neutral routines that gave crows no reason for alarm.\n\nThen the team waited, and later walked through crow territories wearing either the dangerous mask or a neutral one, recording how the birds responded. The difference was stark. Crows scolded the dangerous mask — harsh, repeated cawing, often gathering in groups and following the wearer — at far higher rates than the neutral mask. They were not reacting to a person in a mask in general, nor to the researcher's body or clothing, which varied. They were reacting to that face.\n\nFollow-up work refined the point. Crows distinguished the dangerous mask from similar masks, and their response was specific to the face they had learned. This is not proof that crows see faces the way primates do, with the same neural machinery. It is proof that, whatever machinery they use, it solves the same problem: telling one human from another and remembering which one matters.\n\n## A memory measured in years {#long-memory}\n\nA party trick that fades in a week would be interesting. What made the Seattle crows famous is persistence. The scolding continued year after year. The researchers reported that recognition lasted at least five years and, in later updates, longer still — approaching a significant fraction of a wild crow's lifespan, since American crows commonly live seven or eight years in the wild and sometimes much longer.\n\nConsider what that requires. A crow trapped once, briefly, retained an association between a particular face and a frightening experience, and retrieved it on sight, seasons later, among the hundreds of human faces passing through its territory every day. For an animal that lives alongside people — raiding bins, dodging traffic, exploiting our scraps and our routines — knowing which specific humans are threats, and which are harmless or generous, is valuable information worth storing.\n\nIt also reframes everyday encounters. The crow that watches you from a fence is not seeing \"a human\" in the abstract. It may be seeing you, with a history attached: the person who throws crumbs, the person who chases, the person whose dog once lunged. Anecdotes from people who feed crows regularly — birds arriving at a set time, following a particular person, leaving small objects behind — are not controlled experiments, but they sit comfortably alongside the laboratory-grade evidence that individual recognition is real.\n\n## The lesson spreads {#social-learning}\n\nThe most remarkable finding came next. Crows that had never been trapped — birds from territories where no trapping occurred, and young birds born afterwards — also scolded the dangerous mask. The information had moved through the crow community without each bird needing its own bad experience.\n\nA 2012 study in the Proceedings of the Royal Society B documented this social transmission. Young crows appeared to learn from their parents, scolding the mask when the adults did, and unrelated crows joined in after witnessing mobbing events. In effect, the Seattle crows had created a piece of shared, culturally transmitted knowledge: that face means danger.\n\nThis matters beyond crows. Social learning lets animals acquire information about threats far faster than individual trial and error, and it can preserve knowledge beyond the lifespan of any single individual. It is one reason crows are so hard to control where they conflict with people: persecuting a few birds may teach the whole neighbourhood flock to recognise and avoid — or harass — the persecutor, while the underlying attractants, usually food, remain.\n\nThere is a gentler corollary. If crows transmit warnings, they may also transmit tolerance. Birds habituated to a harmless or generous person raise young that treat that person as safe, which may explain why some neighbourhood crows become almost companionable while others stay wary.\n\n## Inside the crow brain {#crow-brain}\n\nSceptics could still ask whether scolding a mask really requires anything like face recognition, or whether crows were keying on some simpler cue. Brain-imaging work helped answer that. In a study published in the Proceedings of the National Academy of Sciences, Marzluff's team showed crows images of threatening and caring human faces while measuring brain activity with PET imaging. The birds' brains responded differently: threatening faces activated regions associated with fear and aversive memory, including the amygdala, while caring faces engaged areas linked to reward and motivation.\n\nThat does not mean a crow's inner experience of a face resembles ours. Bird brains are organised differently from mammal brains, with the pallium doing much of the work the cortex does in us. But the functional parallel is striking: a face is not just seen, it is evaluated, tagged with emotional significance, and stored. Corvids — crows, ravens, jays, magpies — have repeatedly performed at levels once thought reserved for primates on tasks involving memory, planning, and social reasoning, and their brains pack neurons densely despite their small size.\n\n## Why crows bother {#why}\n\nNone of this evolved for our benefit or our embarrassment. Crows are long-lived, social, opportunistic birds that make a living in landscapes dominated by a large, unpredictable primate. For such an animal, distinguishing the farmer with a gun from the farmer with a feed bucket is not a parlour trick; it is survival economics. Remembering for years suits a bird that may hold the same territory for most of its life. Teaching offspring suits a species with extended family groups, where young crows often stay and help raise later broods.\n\nSeen that way, facial recognition is one strand in a coherent way of life, alongside tool manufacture in some crow species, food caching with memory of thousands of hiding places, and the ability to learn from watching others. The mask experiment simply made the ability visible to us, in terms we could not ignore: our own faces, remembered.\n\n## Living with being known {#living-with}\n\nThe practical advice that falls out of this research is almost comically simple: behave as if the crows know you, because they do. Chasing or harming them is likely to be remembered and broadcast. Feeding them predictably, in a place where it causes no nuisance, is likely to be remembered too — which is either delightful or a commitment, depending on your view of a dawn chorus of expectant crows.\n\nFor scientists, the deeper lesson is about the texture of animal minds. A crow's world is evidently populated by recognised individuals, human and otherwise, with reputations attached. That is a social world, maintained by memory and communication, running in parallel to ours on the same streets. The mask in Seattle is still, presumably, being scolded. The crows have not forgotten, and now their children know too.\n"
+  },
+  "ar": {
+    "title": "الغربان تتذكر وجهك — وتخبر أصدقاءها عنك",
+    "slug": "crow-facial-recognition",
+    "imageAlt": "غراب أمريكي من الجانب، عينه الداكنة مثبتة على الكاميرا",
+    "excerpt": "وجد باحثون اصطادوا غربانًا وهم يرتدون قناعًا مميزًا أن الطيور ظلت توبّخ ذلك الوجه سنوات بعدها — وعلّمت غربانًا أخرى لم تُصطد قط أن تفعل الشيء نفسه.",
+    "seoTitle": "الغربان تتذكر وجوه البشر لسنوات، كما أظهرت دراسة",
+    "seoDescription": "تعلّمت غربان سياتل التعرّف على قناع مهدّد، وظلت توبّخه سنوات، وعلّمت الدرس لغربان لم تُصطد أبدًا.",
+    "ogTitle": "الغربان تتذكر وجهك — وتحذّر أصدقاءها",
+    "ogDescription": "قناع ارُتدي أثناء الاصطياد ظل يثير توبيخ الغربان سنوات، بما فيها طيور لم ترَ الاصطياد قط.",
+    "keywords": [
+      "تعرّف الغربان على الوجوه",
+      "الغربان تتذكر الوجوه",
+      "تجربة قناع الغربان مارزلوف",
+      "ذكاء الغراب الأمريكي",
+      "التعلم الاجتماعي عند الغربان"
+    ],
+    "keyTakeaways": [
+      "تعلّمت غربان أمريكية في سياتل التعرّف على قناع ارتداه باحثون اصطادوها.",
+      "بعد سنوات ظلت الغربان توبّخ وتهاجم من يرتدون ذلك القناع «الخطير»، بينما تجاهلت غالبًا الأقنعة المحايدة.",
+      "الغربان التي لم تشهد الاصطياد قط تعلّمت أيضًا توبيخ القناع، مما يظهر انتقال المعلومات اجتماعيًا.",
+      "أظهرت دراسات تصوير الدماغ استجابات عصبية مميزة للوجوه البشرية المهددة مقابل الحانية.",
+      "التعرّف مرتبط بالتجربة: تتذكر الغربان من أساء معاملتها، لا الوجوه في المجرد.",
+      "تنسجم النتائج مع صورة أوسع لذكاء الغرابيات — ذاكرة وتعلم اجتماعي وأعمار طويلة في أحياء البشر."
+    ],
+    "faq": [
+      {
+        "question": "هل تستطيع الغربان فعلًا التعرّف على وجوه بشرية بعينها؟",
+        "answer": "تُظهر تجارب على الغربان الأمريكية أنها تستطيع تعلّم تمييز وجه بشري معين ارتبط بالاصطياد عن وجوه أخرى، والاستجابة له بعد سنوات. أما هل تتعرّف على الوجوه تمامًا كما يفعل البشر فمسألة أخرى؛ وظيفيًا، هي تتذكر من هو خطير."
+      },
+      {
+        "question": "كم تتذكر الغربان شخصًا مهددًا؟",
+        "answer": "في دراسات سياتل استمر توبيخ القناع الخطير سنوات بعد الاصطياد — أبلغ الباحثون عن استجابات استمرت أكثر من خمس سنوات بكثير، وانتشر السلوك إلى طيور جديدة خلال تلك المدة."
+      },
+      {
+        "question": "هل تخبر الغربان بعضها عن الأشخاص الخطرين؟",
+        "answer": "فعليًا، نعم. فالغربان التي لم ترَ الاصطياد قط تعلّمت توبيخ القناع الخطير، على ما يبدو بملاحظة ردود أفعال الطيور ذات الخبرة. ويبدو أن الوالدين ورفاق السرب ينقلون المعلومات اجتماعيًا."
+      },
+      {
+        "question": "هل ستتذكرني غربان حديقتي؟",
+        "answer": "إن كنت تطعمها أو تهددها بانتظام، فمن المرجح نعم. فالغربان التي تعيش حول البشر تتعلّم الروتينات والأفراد، ولهذا قد تتجمع لمُطعم منتظم وتتجنب من طاردها. ويبدو أن اللطف، كالتهديد، يُتذكَّر."
+      }
+    ],
+    "markdown": "في مكان ما في سياتل يوجد قناع مطاطي تكرهه الغربان. ليس قناع وحش ولا شبح هالوين؛ إنه وجه بشري عادي، وإن كان فارغ التعبير قليلًا. لكن بعد سنوات من ارتداء الباحثين له أثناء اصطياد الغربان لدراسة، كانت الطيور عبر حرم جامعة واشنطن تنفجر بصيحات توبيخ قاسية كلما مرّ شخص يرتديه — بما فيها غربان لم تُصطد قط، وبعضها لم يكن قد فقس حتى حين حدث الاصطياد. لقد تعلّمت الغربان وجهًا، وتذكرته، ونقلت المعرفة إلى غيرها.\n\nأصبحت تلك التجربة، التي قادها عالم الأحياء البرية جون مارزلوف، من أكثر عروض ذكاء الحيوان استشهادًا، جزئيًا لأن تصوّرها سهل، وجزئيًا لأن مضامينها مقلقة حقًا. فالطيور خارج نافذتك قد تعرف بالضبط من أنت.\n\n## تجربة القناع {#mask-experiment}\n\nكان التصميم بسيطًا بأناقة. اصطاد مارزلوف وزملاؤه غربانًا أمريكية في مواقع عدة حول سياتل وهم يرتدون قناعًا مميزًا — الوجه «الخطير». أُمسكت الطيور في شباك، وتُعامل معها لفترة وجيزة ووُضعت عليها حلقات، ثم أُطلقت دون أذى. وفي مواقع أخرى، أو بأقنعة أخرى، قام الباحثون بروتينات محايدة لم تعطِ الغربان سببًا للذعر.\n\nثم انتظر الفريق، وسار لاحقًا عبر مناطق الغربان مرتديًا إما القناع الخطير أو قناعًا محايدًا، مسجلًا كيفية استجابة الطيور. كان الفرق صارخًا. وبّخت الغربان القناع الخطير — نعيقًا قاسيًا متكررًا، غالبًا متجمعة في مجموعات تتبع مرتديه — بمعدلات أعلى بكثير من القناع المحايد. لم تكن تستجيب لشخص مقنّع عمومًا، ولا لجسم الباحث أو ملابسه التي تغيرت. كانت تستجيب لذلك الوجه.\n\nوصقلت أعمال لاحقة النقطة. ميّزت الغربان القناع الخطير عن أقنعة مشابهة، وكانت استجابتها خاصة بالوجه الذي تعلّمته. وليس هذا إثباتًا أن الغربان ترى الوجوه كما تراها الرئيسيات، بالآلية العصبية نفسها. بل إثبات أن آليتها، أيًا كانت، تحل المشكلة نفسها: تمييز إنسان من آخر وتذكّر أيهم يهم.\n\n## ذاكرة تُقاس بالسنوات {#long-memory}\n\nحيلة تنطفئ في أسبوع ستكون مثيرة للاهتمام. وما جعل غربان سياتل مشهورة هو الاستمرار. استمر التوبيخ سنة بعد سنة. وأبلغ الباحثون أن التعرّف دام خمس سنوات على الأقل، وفي تحديثات لاحقة أطول من ذلك — مقتربًا من جزء كبير من عمر غراب بري، إذ تعيش الغربان الأمريكية عادة سبع أو ثماني سنوات في البرية وأحيانًا أطول بكثير.\n\nتأمل ما يتطلبه ذلك. غراب اصطيد مرة واحدة، لفترة وجيزة، احتفظ بارتباط بين وجه معين وتجربة مخيفة، واسترجعه عند الرؤية، بعد فصول، بين مئات الوجوه البشرية التي تمر عبر منطقته كل يوم. ولحيوان يعيش إلى جوار البشر — يغير على صناديق القمامة، ويتفادى المرور، ويستغل فتاتنا وروتيناتنا — فإن معرفة أي البشر بعينهم تهديد، وأيهم غير مؤذٍ أو كريم، معلومة قيّمة تستحق التخزين.\n\nوهو يعيد تأطير اللقاءات اليومية أيضًا. فالغراب الذي يراقبك من سياج لا يرى «إنسانًا» في المجرد. قد يراك أنت، بتاريخ ملحق: الشخص الذي يرمي الفتات، والشخص الذي يطارد، والشخص الذي اندفع كلبه ذات مرة. وحكايات من يطعمون الغربان بانتظام — طيور تصل في وقت محدد، تتبع شخصًا معينًا، تترك أشياء صغيرة خلفها — ليست تجارب مضبوطة، لكنها تنسجم بسهولة مع الأدلة المخبرية على أن التعرّف الفردي حقيقي.\n\n## الدرس ينتشر {#social-learning}\n\nجاءت النتيجة الأبرز بعد ذلك. فالغربان التي لم تُصطد قط — طيور من مناطق لم يحدث فيها اصطياد، وصغار وُلدت بعده — وبّخت أيضًا القناع الخطير. لقد تحركت المعلومات عبر مجتمع الغربان دون أن يحتاج كل طائر إلى تجربته السيئة الخاصة.\n\nوثّقت دراسة عام 2012 في مجلة وقائع الجمعية الملكية ب هذا الانتقال الاجتماعي. بدا أن الغربان الصغيرة تتعلّم من والديها، موبّخة القناع حين يوبّخه البالغون، وانضمت غربان غير قريبة بعد مشاهدة أحداث مهاجمة جماعية. وفعليًا، خلقت غربان سياتل قطعة معرفة مشتركة منقولة ثقافيًا: ذلك الوجه يعني الخطر.\n\nوهذا يهم بما يتجاوز الغربان. فالتعلم الاجتماعي يتيح للحيوانات اكتساب معلومات عن التهديدات أسرع بكثير من التجربة والخطأ الفرديين، ويستطيع حفظ المعرفة إلى ما بعد عمر أي فرد. وهو أحد أسباب صعوبة السيطرة على الغربان حيث تتصارع مع البشر: فاضطهاد طيور قليلة قد يعلّم سرب الحي كله التعرّف على المضطهِد وتجنبه — أو مضايقته — بينما تبقى عوامل الجذب الأساسية، عادة الطعام، قائمة.\n\nوثمة نتيجة ألطف. فإذا نقلت الغربان التحذيرات، فقد تنقل التسامح أيضًا. فالطيور المعتادة على شخص غير مؤذٍ أو كريم تربي صغارًا تعامل ذلك الشخص بوصفه آمنًا، وهو ما قد يفسر لماذا تصبح بعض غربان الأحياء شبه أليفة بينما تبقى أخرى حذرة.\n\n## داخل دماغ الغراب {#crow-brain}\n\nقد يسأل المشككون مع ذلك هل يتطلب توبيخ قناع شيئًا كالتعرّف على الوجوه، أم أن الغربان اعتمدت إشارة أبسط. وساعد تصوير الدماغ على الإجابة. ففي دراسة نُشرت في وقائع الأكاديمية الوطنية للعلوم، عرض فريق مارزلوف على الغربان صور وجوه بشرية مهددة وحانية مع قياس نشاط الدماغ بالتصوير المقطعي بالإصدار البوزيتروني. واستجابت أدمغة الطيور بشكل مختلف: فعّلت الوجوه المهددة مناطق مرتبطة بالخوف والذاكرة المنفرة، منها اللوزة، بينما أشركت الوجوه الحانية مناطق مرتبطة بالمكافأة والدافعية.\n\nولا يعني هذا أن تجربة الغراب الداخلية لوجه تشبه تجربتنا. فأدمغة الطيور منظمة بشكل مختلف عن أدمغة الثدييات، إذ يقوم الباليوم بكثير من عمل القشرة لدينا. لكن التوازي الوظيفي لافت: الوجه لا يُرى فحسب، بل يُقيَّم ويُوسم بأهمية عاطفية ويُخزَّن. وقد أدت الغرابيات — الغربان والغدافان والقيق والعقعق — مرارًا بمستويات ظُنّت حكرًا على الرئيسيات في مهام تشمل الذاكرة والتخطيط والاستدلال الاجتماعي، وتحزم أدمغتها الخلايا العصبية بكثافة رغم صغر حجمها.\n\n## لماذا تبالي الغربان؟ {#why}\n\nلم يتطور شيء من هذا لمنفعتنا أو إحراجنا. فالغربان طيور طويلة العمر اجتماعية انتهازية تكسب عيشها في مناظر يهيمن عليها رئيسيات كبير لا يمكن التنبؤ به. ولمثل هذا الحيوان، تمييز المزارع ذي البندقية عن المزارع ذي دلو العلف ليس حيلة صالون؛ إنه اقتصاد بقاء. والتذكّر لسنوات يناسب طائرًا قد يحتفظ بالمنطقة نفسها معظم حياته. وتعليم النسل يناسب نوعًا ذا مجموعات عائلية ممتدة، حيث تبقى الغربان الصغيرة غالبًا وتساعد في تربية فراخ لاحقة.\n\nوبهذا المنظور، التعرّف على الوجوه خيط واحد في أسلوب حياة متماسك، إلى جانب صناعة الأدوات في بعض أنواع الغربان، وتخزين الطعام مع تذكّر آلاف أماكن الإخفاء، والقدرة على التعلم من مشاهدة الآخرين. وقد جعلت تجربة القناع القدرة مرئية لنا ببساطة، بمصطلحات لم نستطع تجاهلها: وجوهنا نحن، متذكَّرة.\n\n## العيش مع كونك معروفًا {#living-with}\n\nالنصيحة العملية التي تخرج من هذا البحث بسيطة حد الكوميديا تقريبًا: تصرّف كما لو أن الغربان تعرفك، لأنها تعرفك. فمطاردتها أو إيذاؤها سيُتذكَّر ويُذاع على الأرجح. وإطعامها بشكل يمكن التنبؤ به، في مكان لا يسبب إزعاجًا، سيُتذكَّر أيضًا على الأرجح — وهو إما مبهج أو التزام، بحسب نظرتك إلى جوقة فجر من غربان منتظرة.\n\nوللعلماء، الدرس الأعمق عن نسيج عقول الحيوانات. فعالم الغراب مأهول بوضوح بأفراد متعرَّف عليهم، بشرًا وغيرهم، بسمعات ملحقة. إنه عالم اجتماعي، تحفظه الذاكرة والتواصل، يعمل بالتوازي مع عالمنا في الشوارع نفسها. والقناع في سياتل ما زال، على الأرجح، يُوبَّخ. لم تنسَ الغربان، والآن يعرف أطفالها أيضًا.\n"
+  }
+}
