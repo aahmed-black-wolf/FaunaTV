@@ -1,0 +1,47 @@
+{
+  "slug": "elephant-vs-giraffe",
+  "animalASlug": "african-bush-elephant",
+  "animalBSlug": "giraffe",
+  "imageQueries": [
+    "elephant and giraffe comparison",
+    "Loxodonta africana Giraffa camelopardalis",
+    "African megafauna comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Loxodonta africana and Giraffa camelopardalis",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Elephant vs Giraffe",
+    "slug": "elephant-vs-giraffe",
+    "summary": "Two of Africa's most iconic megaherbivores — one the largest land animal alive, the other the tallest — that share the same savannah but feed at completely different heights.",
+    "keyDifferences": "The African bush elephant is the largest living land animal, weighing up to 6,000 kg, with a trunk containing over 40,000 muscles that serves as nose, hand and social tool. The giraffe is the tallest living animal, reaching up to 5.7 metres, with a neck containing only seven vertebrae — the same number as a human — but each enormously elongated to reach high tree foliage. Elephants are generalist browsers and grazers that fell trees and strip bark, while giraffes are specialist high-canopy browsers feeding on acacia leaves no other African herbivore can reach.",
+    "similarities": "Both are large African megaherbivores that shape their ecosystems through feeding — elephants by knocking down trees and opening woodland, giraffes by pruning high canopy — and both are classified as threatened by the IUCN, facing habitat loss, human-wildlife conflict and, for elephants, poaching.",
+    "body": "African elephants and giraffes share savannah and woodland habitat across much of sub-Saharan Africa, but they feed at such different heights that they rarely compete for the same food. The elephant's trunk — an organ with no equivalent in any other animal — serves as nose, hand, water hose and social greeting tool, and its feeding habits as a bulk browser can transform entire landscapes by toppling trees. The giraffe's neck, despite having the same number of vertebrae as a human or most other mammals, is elongated to reach foliage at heights no other herbivore can access, making it a complementary rather than competitive feeder alongside elephants. Both species are socially complex, but in very different ways: elephants live in tight matriarchal family groups with long-term memory, while giraffes form loose, fluid herds that change composition frequently.",
+    "seoTitle": "Elephant vs Giraffe: Size, Feeding & Ecosystem Roles",
+    "seoDescription": "A factual elephant vs giraffe comparison: the largest land animal versus the tallest, feeding at different heights on the same savannah.",
+    "keywords": [
+      "elephant vs giraffe",
+      "african megafauna comparison",
+      "loxodonta giraffe"
+    ],
+    "imageAlt": "An African elephant and a giraffe shown side by side"
+  },
+  "ar": {
+    "title": "الفيل مقابل الزراف",
+    "slug": "elephant-vs-giraffe",
+    "summary": "من أيقونات أفريقيا العاشبة الكبيرة — أحدهما أكبر حيوان بري حي والآخر أطولها — يتشاركان السافانا لكنهما يطعمان على ارتفاعات مختلفة كليًا.",
+    "keyDifferences": "الفيل الأفريقي أكبر حيوان بري حي، يزن حتى 6,000 كجم، بخرطوم يحوي أكثر من 40,000 عضلة يعمل أنفًا وأداة اجتماعية. الزراف أطول حيوان حي، يصل إلى 5.7 متر، برقبة تحوي سبع فقرات فقط — نفس عددها عند الإنسان — لكن كل منها ممتدة هائلًا للوصول إلى أوراق الأشجار العالية. الفيلة عاشبة عامة تقتلع الأشجار وتقشّر اللحاء، بينما الزراف متخصص في التصفح العلوي للأوراق في الظلة العالية من أشجار السنط لا يصلها أي عاشب أفريقي آخر.",
+    "similarities": "كلاهما عاشب أفريقي كبير يشكل منظومته البيئية عبر التغذية — الفيلة بقتلع الأشجار وفتح الغابات، والزراف بتصحيح الظلة العالية — وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، يواجه فقدان الموئل والصراع بين الإنسان والحياة البرية، وللفيلة الصيد الجائر.",
+    "body": "تتشارك الفيلة والزرافات موئل السافانا والغابات عبر معظم أفريقيا جنوب الصحراء، لكنهما يطعمان على ارتفاعات مختلفة لدرجة أنهما نادرًا ما يتنافسان على نفس الغذاء. الخرطوم — العضو الذي لا مثيل له في أي حيوان آخر — يعمل عند الفيل أنفًا وساقية ماء وأداة ترحيب اجتماعي، وعاداته الغذائية كعاشب ضخم يمكنها تحويل مناظر طبيعية بأكملها بقتلع الأشجار. رقبة الزراف، رغم احتوائها نفس عدد فقرات الإنسان أو معظم الثدييات الأخرى، ممتدة للوصول إلى الأوراق على ارتفاعات لا يصلها أي عاشب آخر، ما يجعلها متكاملة لا منافسة للفيلة في التغذية. كلاهما معقد اجتماعيًا، لكن بطريقتين مختلفتين: الفيلة تعيش في مجموعات عائلية أمومية متماسكة بذاكرة طويلة المدى، بينما الزرافة تشكل قطعان فضفاضة متغيرة التركيب.",
+    "seoTitle": "الفيل مقابل الزراف: الحجم والتغذية والأدوار البيئية",
+    "seoDescription": "مقارنة واقعية بين الفيل والزراف: أكبر حيوان بري مقابل أطولها، يطعمان على ارتفاعات مختلفة على السافانا نفسها.",
+    "keywords": [
+      "الفيل مقابل الزراف",
+      "مقارنة الوحوش الأفريقية الكبيرة"
+    ],
+    "imageAlt": "فيل أفريقي وزراف معروضان جنبًا إلى جنب"
+  }
+}

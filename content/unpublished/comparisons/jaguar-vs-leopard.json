@@ -1,0 +1,47 @@
+{
+  "slug": "jaguar-vs-leopard",
+  "animalASlug": "jaguar",
+  "animalBSlug": "leopard",
+  "imageQueries": [
+    "jaguar and leopard comparison",
+    "Panthera onca Panthera pardus",
+    "big spotted cat comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Panthera onca and Panthera pardus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Jaguar vs Leopard",
+    "slug": "jaguar-vs-leopard",
+    "summary": "Two large spotted cats that are often confused but live on opposite sides of the Atlantic — one a powerful New World ambush hunter with an exceptionally strong bite, the other the most widespread Old World big cat.",
+    "keyDifferences": "The jaguar is generally the larger and heavier of the two, weighing up to about 96 kg, with a stockier build, a broader head and a bite force among the strongest of any cat, adapted for crushing turtle shells and reptile armour. The leopard weighs up to about 90 kg and is more slender, with longer legs relative to its body and a distinctively long tail for balance in the trees. The jaguar has rosette spots with darker dots inside them, while the leopard's rosettes are smaller and have no inner dots. The jaguar is confined to the Americas, from the southwestern United States to northern Argentina, while the leopard ranges across Africa and much of Asia.",
+    "similarities": "Both are spotted big cats of the genus Panthera, both are solitary ambush hunters that rely on stealth and powerful final attacks rather than sustained chases, and both are classified as threatened or near-threatened by the IUCN, primarily due to habitat loss and conflict with humans.",
+    "body": "Jaguars and leopards are two of the most recognisable spotted cats on Earth, yet they never meet in the wild: the jaguar is the largest cat of the Americas, and the leopard the most widely distributed of all big cats across Africa and Asia. Their similar coats evolved independently as camouflage for life in dappled forest light — a case of convergent evolution rather than close similarity of habit. The jaguar's heavier skull and remarkable bite force let it pierce the shells of turtles and caiman, a hunting niche no other cat matches, while the leopard is the supreme tree-climber of the big cats, hauling prey into branches to keep it from scavengers like hyenas. Both face mounting pressure from habitat loss and being hunted in retaliation for livestock losses, but neither species is descending as steeply as some other cats, thanks to wide ranges and adaptability.",
+    "seoTitle": "Jaguar vs Leopard: Size, Bite and Range Differences",
+    "seoDescription": "A factual jaguar vs leopard comparison: bite force and stocky build versus climbing agility — no fabricated winner.",
+    "keywords": [
+      "jaguar vs leopard",
+      "big cat comparison",
+      "panthera onca pardus"
+    ],
+    "imageAlt": "A jaguar and a leopard shown side by side"
+  },
+  "ar": {
+    "title": "اليغور مقابل النمر",
+    "slug": "jaguar-vs-leopard",
+    "summary": "قطّان مرقطان كبيران كثيرًا ما يُخلط بينهما ويعيشان على ضفتي الأطلسي المتقابلتين — أحدهما صياد كمين قوي في العالم الجديد بعضة استثنائية، والآخر أكثر قط كبير انتشارًا في العالم القديم.",
+    "keyDifferences": "اليغور عادة الأكبر والأثقل بينهما، يصل وزنه إلى نحو 96 كجم، ببنية أضخم ورأس أعرض وقوة عضة من الأقوى بين أي قط، متكيفة لسحق أصداف السلاحف ودماء الزواحف. النمر يصل وزنه إلى نحو 90 كجم وهو أكثر رشاقة، بأرجل أطول نسبيًا لجسمه وذيل طويل مميز للتوازن في الأشجار. لليغور بقع وردية بداخلها نقاط داكنة، بينما ورديات النمر أصغر وبلا نقاط داخلية. اليغور منحصر في الأمريكتين، من جنوب غرب الولايات المتحدة إلى شمال الأرجنتين، بينما يمتد مدى النمر عبر أفريقيا ومعظم آسيا.",
+    "similarities": "كلاهما قط مرقط كبير من جنس القطط الكبيرة، وكلاهما مفترس كمين منفرد يعتمد على التخفي والهجوم النهائي القوي لا المطاردة المستمرة، وكلاهما مصنف مهددًا أو قريبًا من التهديد من الاتحاد الدولي لصون الطبيعة، أساسًا بسبب فقدان الموئل والصراع مع البشر.",
+    "body": "اليغور والنمر من أشهر القطط المرقطة على الأرض، لكنهما لا يلتقيان أبدًا في البرية: اليغور أكبر قط في الأمريكتين، والنمر الأكثر انتشارًا بين كل القطط الكبيرة عبر أفريقيا وآسيا. طوّر معطفاهما المتشابهان تطورًا مستقلًا كتمويه للحياة في ضوء الغابات المرقّش — حالة تطور تقاربي لا تشابهًا في العادات. جمجمة اليغور الأثقل وقوة عضته المذهلة تتيحان له اختراق أصداف السلاحف وقشور الكيمن، موطن صيد لا يضاهيه أي قط آخر، بينما النمر المتسلق الأفضل بين القطط الكبيرة، يسحب فريسته إلى الأغصان لإبعادها عن القادحين كالضباع. يواجه كلاهما ضغطًا متصاعدًا من فقدان الموئل والصيد الانتقامي للمواشي، لكن لا تنحدر أعداد أي منهما بحدّة بعض القطط الأخرى، بفضل مداهما الواسع وقدرتهما على التكيف.",
+    "seoTitle": "اليغور مقابل النمر: الحجم وقوة العضة والمدى",
+    "seoDescription": "مقارنة واقعية بين اليغور والنمر: قوة العضة والبنية الضخمة مقابل رشاقة التسلق — دون فائز مختلق.",
+    "keywords": [
+      "اليغور مقابل النمر",
+      "مقارنة القطط الكبيرة"
+    ],
+    "imageAlt": "يغور ونمر معروضان جنبًا إلى جنب"
+  }
+}

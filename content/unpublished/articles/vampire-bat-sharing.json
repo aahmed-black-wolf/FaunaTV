@@ -1,0 +1,121 @@
+{
+  "key": "vampire-bat-sharing",
+  "category": "behaviour",
+  "tags": [
+    "social-structure",
+    "animal-intelligence",
+    "field-research"
+  ],
+  "imageQueries": [
+    "common vampire bat",
+    "Desmodus rotundus",
+    "vampire bat roost"
+  ],
+  "sources": [
+    {
+      "title": "Reciprocal food sharing in the vampire bat (Nature, 1984)",
+      "publisher": "Nature — Gerald S. Wilkinson, University of Maryland",
+      "note": "Field observations in Costa Rica showing that bats that failed to feed were often fed by roostmates, with sharing concentrated among relatives and frequent roost associates."
+    },
+    {
+      "title": "Food sharing in vampire bats: reciprocal help predicts donations more than relatedness or harassment (Proceedings of the Royal Society B, 2013)",
+      "publisher": "Royal Society Publishing — Gerald Carter and Gerald Wilkinson",
+      "note": "Captive experiments in which past help received predicted how much a bat later gave, even after accounting for kinship."
+    },
+    {
+      "title": "Social bet-hedging in vampire bats (Current Biology, 2019) and friendship-network studies (2020)",
+      "publisher": "Cell Press — Simon Ripperger, Gerald Carter and colleagues",
+      "note": "Tracking of wild bats showing that individuals maintain networks of social bonds, and that bats with more bonds were buffered when they failed to feed."
+    }
+  ],
+  "en": {
+    "title": "Vampire Bats Share Blood With Hungry Friends — and Remember Who Helped",
+    "slug": "vampire-bat-sharing",
+    "imageAlt": "A common vampire bat clinging to a tree trunk in the dark",
+    "excerpt": "A vampire bat that comes home hungry can starve within days. Its roostmates know this, and they regurgitate blood for the unlucky — especially for those who have helped them before.",
+    "seoTitle": "Vampire Bats Share Blood and Remember Their Helpers",
+    "seoDescription": "Common vampire bats regurgitate blood for hungry roostmates and give more to past helpers. Decades of research show friendship, memory, and real risk.",
+    "ogTitle": "The Vampire Bats That Feed Their Hungry Friends",
+    "ogDescription": "Miss a meal and a vampire bat may starve. Roostmates share blood — and remember who shared with them.",
+    "keywords": [
+      "vampire bat sharing",
+      "Desmodus rotundus",
+      "vampire bat reciprocity",
+      "bat food sharing",
+      "Gerald Wilkinson vampire bats",
+      "animal cooperation"
+    ],
+    "keyTakeaways": [
+      "Common vampire bats feed only on blood, and a bat that misses meals can approach starvation within a few days.",
+      "Well-fed bats regurgitate blood for hungry roostmates, mouth to mouth, in the roost before dawn.",
+      "Sharing is not random: relatives and long-term roost associates receive the most, and past help strongly predicts future help.",
+      "Experiments by Gerald Carter and Gerald Wilkinson showed that help received predicted help given better than kinship alone.",
+      "Wild bats maintain networks of social bonds, and well-connected bats are more likely to be fed after a failed night.",
+      "Researchers debate the right label — reciprocity, friendship, or kin-biased cooperation — but the sharing itself is firmly documented."
+    ],
+    "faq": [
+      {
+        "question": "Do vampire bats really share blood with each other?",
+        "answer": "Yes. A bat that has fed successfully will sometimes regurgitate part of its blood meal for a hungry roostmate, which laps it up mouth to mouth. The behaviour was documented in the wild by Gerald Wilkinson in Costa Rica in the early 1980s and has since been studied in detail in captivity and in wild colonies."
+      },
+      {
+        "question": "Why would a vampire bat give away its food?",
+        "answer": "Because the risk is shared. Any bat can have a bad night, and a vampire bat that goes roughly two to three nights without blood is in serious danger. Giving a small amount when well fed costs relatively little, and bats that help others tend to receive help when their own luck runs out."
+      },
+      {
+        "question": "Do vampire bats remember who helped them?",
+        "answer": "The evidence points that way. In controlled experiments, how much help a bat had received from a partner predicted how much it later gave that partner, even when the two were not close relatives. Bats also groom and associate preferentially with particular individuals over long periods."
+      },
+      {
+        "question": "Is this the same as human friendship?",
+        "answer": "Not exactly, and researchers are careful with the word. Vampire bat bonds involve grooming, roosting together, and food sharing over months or years, which resembles friendship in function. Whether bats feel anything like human affection is unknown, and the studies measure behaviour, not emotion."
+      }
+    ],
+    "markdown": "The common vampire bat has an image problem it did not earn. It does not drain sleeping victims, it rarely feeds on people at all, and its typical meal is a few spoonfuls of blood lapped from a small cut on a cow or a horse. What makes the species genuinely remarkable is not how it takes blood, but what it does with it afterwards: it gives some away.\n\nThat generosity is not a cute footnote. It is a survival system, built over long relationships, in an animal that lives permanently close to starvation.\n\n## A diet with no margin for error {#no-margin}\n\nVampire bats are unusual among mammals in feeding exclusively on blood. Blood is mostly water, so a bat must drink a large volume relative to its body weight to extract enough nutrition, then shed the excess water quickly just to be able to fly home.\n\nThe flip side of that specialisation is fragility. A bat that fails to find a host on a given night returns to the roost with nothing, and researchers estimate that roughly two to three consecutive nights without a meal can push a vampire bat toward starvation. There is no pantry, no cached food, no alternative menu. Every night is a fresh gamble, and young or inexperienced bats lose that gamble fairly often.\n\nThis is the pressure that makes sharing intelligible. In a colony where anyone can come home empty, a system that moves food from the lucky to the unlucky smooths out the risk for everyone — provided the lucky can expect the favour to come back.\n\n## Wilkinson's discovery in Costa Rica {#wilkinson}\n\nThe sharing behaviour entered science through fieldwork by biologist Gerald Wilkinson, who studied a colony of common vampire bats in Costa Rica and published his findings in Nature in 1984. Wilkinson could tell which bats had fed by their swollen bellies, and he watched what happened among roostmates in the hours before dawn.\n\nBats that had failed to feed were frequently fed by others, which regurgitated blood for them mouth to mouth. The donors were usually close relatives — mothers feeding offspring accounted for much of it — but sharing also occurred between unrelated females that roosted together regularly. Crucially, Wilkinson found that a bat's chance of being fed was predicted by whether it had fed others in the past.\n\nThat last detail turned a natural-history observation into a famous case study. Reciprocal altruism — helping now in expectation of help later — had been proposed in theory, but clear animal examples were scarce. Vampire bats became one of the standard exhibits, cited in textbooks ever since.\n\n## Putting memory to the test {#experiments}\n\nField observations can only go so far, because relatives also tend to be neighbours, and disentangling kinship from reciprocity in a wild roost is hard. Gerald Carter, who had studied under Wilkinson, spent years running controlled experiments, many with a captive colony descended from bats caught in Belize.\n\nIn one influential design, published with Wilkinson in Proceedings of the Royal Society B in 2013, researchers prevented individual bats from feeding, then watched which roostmates donated blood to them, rotating who was hungry across many trials. The result was striking: how much help a bat had previously received from a partner was a strong predictor of how much it gave back, stronger than relatedness between the pair. Bats also seemed to build up relationships gradually, with grooming and small donations preceding larger ones.\n\nLater work complicated the simple ledger model in a productive way. Rather than keeping exact accounts of who owes what, bats appear to invest in bonds — grooming, roosting in contact, sharing — and then draw on those bonds when in need. Carter and colleagues have described this as something closer to friendship than to bookkeeping, while noting that the two ideas are not mutually exclusive.\n\n## Networks that catch you when you fall {#networks}\n\nStudies of wild bats have since shown what those bonds look like outside the laboratory. In work published in Current Biology in 2019, Simon Ripperger, Carter and colleagues fitted vampire bats in Panama with tiny proximity sensors that logged which individuals spent time together. When the researchers simulated bad luck by keeping some bats from foraging, the bats with more social connections were more likely to receive food.\n\nThe authors called this social bet-hedging: a portfolio of relationships as insurance. A bat cannot know which partner will succeed on a given night, so maintaining several bonds spreads the risk. It is a quietly sophisticated strategy for an animal weighing less than a tennis ball.\n\nIt also reframes the colony. A vampire bat roost is not an anonymous crowd but a web of individual relationships, some between kin, many not, maintained over months and years through grooming and proximity as much as through the dramatic act of sharing blood.\n\n## What sharing is not {#caveats}\n\nHonest accounts should keep a few caveats in view. Sharing is not indiscriminate kindness: hungry bats beg, donors choose, and some individuals are far more generous or far better connected than others. Mothers feeding pups remain a large part of what happens in any roost, and kinship still matters even if it is not the whole story.\n\nNor does the research show that bats reason about fairness the way people do. The experiments demonstrate memory, partner choice, and responsiveness to past help. They do not demonstrate gratitude as a felt emotion, and careful researchers say so plainly.\n\nThere is also a darker footnote to the species' reputation. Vampire bats can transmit rabies, and where they feed on livestock they cause real economic harm, which is why control programmes in parts of Latin America have historically targeted them. Understanding their social lives does not erase those conflicts, though it does argue for targeted, informed management rather than blanket destruction of roosts, which often harms harmless bat species sharing the same caves.\n\n## Why a blood-sharing bat matters {#why}\n\nVampire bats matter to science because they test ideas about how cooperation evolves. Helping a non-relative at a cost to yourself is exactly the kind of behaviour natural selection should tend to erase, unless something — repeated interaction, memory, partner choice — makes it pay. Few wild animals let researchers measure those ingredients as cleanly as a bat that either comes home full or comes home empty.\n\nThey matter beyond theory, too. The popular image of the vampire bat is a monster in miniature. The documented animal is something stranger and more interesting: a small, vulnerable mammal that survives by keeping track of its relationships and feeding its friends. Evolution, it turns out, can build generosity out of pure necessity — and the result looks a lot like loyalty.\n"
+  },
+  "ar": {
+    "title": "خفافيش مصاصة الدماء تتقاسم الدم مع الأصدقاء الجائعين — وتتذكّر من ساعدها",
+    "slug": "vampire-bat-sharing",
+    "imageAlt": "خفاش مصاص دماء شائع متشبث بجذع شجرة في الظلام",
+    "excerpt": "الخفاش مصاص الدماء الذي يعود جائعًا قد يموت جوعًا خلال أيام. ورفاقه في المجثم يعرفون ذلك، فيتقيّؤون الدم للتعساء — ولا سيما لمن ساعدوهم من قبل.",
+    "seoTitle": "خفافيش مصاصة الدماء تتقاسم الدم وتتذكّر مساعديها",
+    "seoDescription": "يتقيّأ الخفاش مصاص الدماء الشائع الدم لرفاقه الجائعين في المجثم، ويعطي أكثر لمن ساعدوه سابقًا. عقود من البحث تُظهر صداقة وذاكرة ومخاطرة حقيقية.",
+    "ogTitle": "الخفافيش مصاصة الدماء التي تُطعم أصدقاءها الجائعين",
+    "ogDescription": "تفويت وجبة قد يقتل الخفاش مصاص الدماء جوعًا. رفاقه يتقاسمون الدم — ويتذكّرون من تقاسمه معهم.",
+    "keywords": [
+      "تقاسم الدم عند الخفافيش",
+      "الخفاش مصاص الدماء",
+      "التبادل عند الخفافيش",
+      "تقاسم الطعام عند الحيوانات",
+      "جيرالد ويلكنسون",
+      "تعاون الحيوانات"
+    ],
+    "keyTakeaways": [
+      "يتغذى الخفاش مصاص الدماء الشائع على الدم وحده، ومن يفوّت وجبات قد يقترب من الموت جوعًا خلال أيام قليلة.",
+      "تتقيّأ الخفافيش الشبعانة الدم لرفاقها الجائعين في المجثم، فمًا لفم، قبل الفجر.",
+      "التقاسم ليس عشوائيًا: الأقارب والرفاق القدامى في المجثم ينالون النصيب الأكبر، والمساعدة السابقة تتنبأ بقوة بالمساعدة اللاحقة.",
+      "أظهرت تجارب جيرالد كارتر وجيرالد ويلكنسون أن المساعدة المتلقاة تنبأت بالمساعدة الممنوحة أفضل من القرابة وحدها.",
+      "تحافظ الخفافيش البرية على شبكات من الروابط الاجتماعية، وحسنة الاتصال منها أرجح أن تُطعَم بعد ليلة فاشلة.",
+      "يختلف الباحثون على التسمية الصحيحة — تبادل أم صداقة أم تعاون منحاز للأقارب — لكن التقاسم نفسه موثّق بثبات."
+    ],
+    "faq": [
+      {
+        "question": "هل تتقاسم الخفافيش مصاصة الدماء الدم فعلًا؟",
+        "answer": "نعم. فالخفاش الذي نجح في التغذية يتقيّأ أحيانًا جزءًا من وجبته لرفيق جائع في المجثم يلعقه فمًا لفم. وثّق جيرالد ويلكنسون هذا السلوك في البرية في كوستاريكا في مطلع الثمانينيات، ودُرس منذ ذلك الحين بالتفصيل في الأسر وفي المستعمرات البرية."
+      },
+      {
+        "question": "لماذا يتنازل خفاش مصاص دماء عن طعامه؟",
+        "answer": "لأن المخاطرة مشتركة. فأي خفاش قد يمر بليلة سيئة، ومن يمضي ليلتين أو ثلاثًا تقريبًا بلا دم يكون في خطر جدي. وإعطاء كمية صغيرة عند الشبع كلفتها محدودة نسبيًا، والخفافيش التي تساعد غيرها تنال عادةً المساعدة حين ينفد حظها."
+      },
+      {
+        "question": "هل تتذكّر الخفافيش مصاصة الدماء من ساعدها؟",
+        "answer": "تشير الأدلة إلى ذلك. ففي تجارب مضبوطة، تنبّأ مقدار المساعدة التي تلقّاها خفاش من شريك بمقدار ما أعطاه لاحقًا لذلك الشريك، حتى حين لم يكونا قريبين مقربين. كما تفضّل الخفافيش أفرادًا بعينهم في التنظيف والمجاورة لفترات طويلة."
+      },
+      {
+        "question": "هل هذا هو الصداقة البشرية نفسها؟",
+        "answer": "ليس تمامًا، والباحثون حذرون في استخدام الكلمة. فروابط الخفافيش تشمل التنظيف المتبادل والمجاورة في المجثم وتقاسم الطعام على مدى أشهر أو سنوات، وهو ما يشبه الصداقة في الوظيفة. أما إن كانت الخفافيش تشعر بشيء كالمودة البشرية فغير معروف، والدراسات تقيس السلوك لا العاطفة."
+      }
+    ],
+    "markdown": "يعاني الخفاش مصاص الدماء الشائع مشكلة سمعة لم يستحقها. فهو لا يستنزف النائمين، ونادرًا ما يتغذى على البشر أصلًا، ووجبته المعتادة بضع ملاعق من الدم يلعقها من جرح صغير في بقرة أو حصان. وما يجعل النوع لافتًا حقًا ليس كيفية أخذه الدم، بل ما يفعله به بعد ذلك: إنه يعطي بعضه لغيره.\n\nوهذا الكرم ليس هامشًا لطيفًا، بل منظومة بقاء مبنية على علاقات طويلة، عند حيوان يعيش على الدوام قريبًا من الجوع.\n\n## نظام غذائي بلا هامش للخطأ {#no-margin}\n\nالخفافيش مصاصة الدماء فريدة بين الثدييات في تغذيتها على الدم وحده. والدم في معظمه ماء، لذا يجب على الخفاش أن يشرب حجمًا كبيرًا قياسًا إلى وزن جسمه ليستخلص غذاءً كافيًا، ثم يتخلص من الماء الزائد سريعًا ليقدر أصلًا على الطيران عائدًا.\n\nوالوجه الآخر لهذا التخصص هو الهشاشة. فالخفاش الذي يفشل في العثور على مضيف في ليلة ما يعود إلى المجثم خالي الوفاض، ويقدّر الباحثون أن ليلتين أو ثلاثًا متتالية تقريبًا بلا وجبة قد تدفع الخفاش مصاص الدماء نحو الموت جوعًا. لا مخزن، ولا طعام مدّخر، ولا قائمة بديلة. كل ليلة مقامرة جديدة، والخفافيش الصغيرة أو قليلة الخبرة تخسر تلك المقامرة كثيرًا.\n\nوهذا هو الضغط الذي يجعل التقاسم مفهومًا. ففي مستعمرة قد يعود فيها أي فرد فارغًا، منظومة تنقل الطعام من المحظوظين إلى التعساء توزّع المخاطرة على الجميع — بشرط أن يتوقع المحظوظون عودة المعروف إليهم.\n\n## اكتشاف ويلكنسون في كوستاريكا {#wilkinson}\n\nدخل سلوك التقاسم إلى العلم عبر عمل ميداني لعالم الأحياء جيرالد ويلكنسون، الذي درس مستعمرة من الخفافيش مصاصة الدماء الشائعة في كوستاريكا ونشر نتائجه في مجلة نيتشر عام 1984. كان ويلكنسون يميّز الخفافيش المتغذية من بطونها المنتفخة، وراقب ما يجري بين رفاق المجثم في ساعات ما قبل الفجر.\n\nكثيرًا ما أُطعمت الخفافيش التي فشلت في التغذية من قِبل غيرها، إذ تقيّأت لها الدم فمًا لفم. وكان المانحون عادةً أقارب مقربين — فالأمهات المُطعِمات صغارها شكّلن جانبًا كبيرًا — لكن التقاسم وقع أيضًا بين إناث غير قريبات يجثمن معًا بانتظام. والأهم أن ويلكنسون وجد أن احتمال إطعام خفاش ما يتنبأ به ما إذا كان قد أطعم غيره في الماضي.\n\nحوّلت تلك الملاحظة الأخيرة مشاهدة في التاريخ الطبيعي إلى دراسة حالة شهيرة. فقد كان الإيثار المتبادل — المساعدة الآن توقعًا لمساعدة لاحقة — مقترحًا نظريًا، لكن الأمثلة الحيوانية الواضحة كانت نادرة. وصارت الخفافيش مصاصة الدماء من الشواهد القياسية، تُستشهد بها الكتب الدراسية منذ ذلك الحين.\n\n## اختبار الذاكرة {#experiments}\n\nلا تذهب المشاهدات الميدانية بعيدًا، لأن الأقارب غالبًا جيران أيضًا، وفصل القرابة عن التبادل في مجثم بري أمر صعب. وقد أمضى جيرالد كارتر، الذي تتلمذ على ويلكنسون، سنوات في تجارب مضبوطة، كثير منها على مستعمرة أسيرة منحدرة من خفافيش اصطيدت في بليز.\n\nفي تصميم مؤثر نُشر مع ويلكنسون في وقائع الجمعية الملكية ب عام 2013، منع الباحثون خفافيش بعينها من التغذية، ثم راقبوا أي رفاق المجثم تبرع لها بالدم، مع تدوير من يجوع عبر تجارب كثيرة. وكانت النتيجة لافتة: مقدار المساعدة التي تلقّاها خفاش سابقًا من شريك كان متنبئًا قويًا بمقدار ما ردّه، أقوى من القرابة بين الطرفين. وبدا أيضًا أن الخفافيش تبني العلاقات تدريجيًا، إذ يسبق التنظيف المتبادل والتبرعات الصغيرة التبرعات الأكبر.\n\nوعقّدت أعمال لاحقة نموذج دفتر الحسابات البسيط تعقيدًا مثمرًا. فبدل الاحتفاظ بحسابات دقيقة لمن يدين لمن، يبدو أن الخفافيش تستثمر في روابط — تنظيفًا ومجاورة وتقاسمًا — ثم تسحب من تلك الروابط عند الحاجة. ووصف كارتر وزملاؤه هذا بأنه أقرب إلى الصداقة منه إلى المحاسبة، مع ملاحظة أن الفكرتين ليستا متنافيتين.\n\n## شبكات تلتقطك عند السقوط {#networks}\n\nأظهرت دراسات الخفافيش البرية منذ ذلك الحين شكل تلك الروابط خارج المختبر. ففي عمل نُشر في مجلة كارنت بيولوجي عام 2019، زوّد سيمون ريبيرغر وكارتر وزملاؤهما خفافيش مصاصة دماء في بنما بحساسات قرب صغيرة سجّلت أي الأفراد أمضوا وقتًا معًا. وحين حاكى الباحثون سوء الحظ بمنع بعض الخفافيش من البحث عن الطعام، كانت الخفافيش ذات الاتصالات الاجتماعية الأكثر أرجح أن تتلقى طعامًا.\n\nسمّى المؤلفون هذا التحوط الاجتماعي: محفظة علاقات بوصفها تأمينًا. فالخفاش لا يعرف أي شريك سينجح في ليلة بعينها، لذا فإن الحفاظ على روابط عدة يوزّع المخاطرة. إنها استراتيجية راقية بهدوء لحيوان يزن أقل من كرة تنس.\n\nوهي تعيد أيضًا تأطير المستعمرة. فمجثم الخفافيش مصاصة الدماء ليس حشدًا مجهولًا بل شبكة علاقات فردية، بعضها بين أقارب وكثير منها ليس كذلك، تُصان على مدى أشهر وسنوات بالتنظيف والمجاورة بقدر ما تُصان بفعل تقاسم الدم الدرامي.\n\n## ما ليس التقاسم إياه {#caveats}\n\nينبغي للحسابات الصادقة أن تُبقي بضعة تحفظات في الاعتبار. فالتقاسم ليس لطفًا بلا تمييز: الجائعون يتوسلون، والمانحون يختارون، وبعض الأفراد أكثر كرمًا أو أفضل اتصالًا بكثير من غيرهم. وما تزال الأمهات المُطعِمات صغارها جانبًا كبيرًا مما يجري في أي مجثم، والقرابة ما تزال مهمة حتى لو لم تكن القصة كاملة.\n\nولا يُظهر البحث أيضًا أن الخفافيش تفكر في الإنصاف كما يفعل البشر. فالتجارب تثبت الذاكرة واختيار الشريك والاستجابة للمساعدة السابقة، ولا تثبت الامتنان عاطفةً محسوسة، والباحثون الحذرون يقولون ذلك صراحة.\n\nوثمة هامش أظلم لسمعة النوع. فالخفافيش مصاصة الدماء قد تنقل داء الكلب، وحيث تتغذى على الماشية تسبب ضررًا اقتصاديًا حقيقيًا، وهو سبب استهداف برامج المكافحة في أجزاء من أمريكا اللاتينية لها تاريخيًا. وفهم حياتها الاجتماعية لا يمحو تلك الصراعات، لكنه يدعو إلى إدارة موجهة ومستنيرة بدل التدمير الشامل للمجاثم، الذي كثيرًا ما يؤذي أنواع خفافيش غير ضارة تشاركها الكهوف نفسها.\n\n## لماذا يهم خفاش يتقاسم الدم {#why}\n\nتهم الخفافيش مصاصة الدماء العلم لأنها تختبر أفكارًا عن كيفية تطور التعاون. فمساعدة غير القريب بكلفة على النفس هي بالضبط نوع السلوك الذي ينبغي للانتقاء الطبيعي أن يمحوه، ما لم يجعله شيء ما — تفاعل متكرر، ذاكرة، اختيار شريك — مجديًا. وقليل من الحيوانات البرية يتيح للباحثين قياس تلك المكونات بنقاء خفاش يعود إما ممتلئًا وإما فارغًا.\n\nوتهم أيضًا خارج النظرية. فالصورة الشعبية للخفاش مصاص الدماء وحش مصغّر. أما الحيوان الموثّق فشيء أغرب وأكثر إثارة: ثديي صغير هش يبقى بتتبّع علاقاته وإطعام أصدقائه. فالتطور، كما يتبين، قادر على بناء الكرم من الضرورة الخالصة — والنتيجة تشبه كثيرًا الوفاء.\n"
+  }
+}

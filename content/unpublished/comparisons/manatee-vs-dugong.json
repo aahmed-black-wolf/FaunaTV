@@ -1,0 +1,47 @@
+{
+  "slug": "manatee-vs-dugong",
+  "animalASlug": "manatee",
+  "animalBSlug": "dugong",
+  "imageQueries": [
+    "manatee and dugong comparison",
+    "Trichechus manatus Dugong dugon",
+    "sirenian marine mammal comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Trichechus manatus and Dugong dugon",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Manatee vs Dugong",
+    "slug": "manatee-vs-dugong",
+    "summary": "The only two surviving families of sea cows — both gentle, seagrass-grazing marine mammals, but with different ranges, body shapes and levels of conservation concern.",
+    "keyDifferences": "The West Indian manatee weighs up to 590 kg and is found in the Atlantic from Florida to Brazil, including rivers and freshwater springs, while the dugong weighs up to 420 kg and is restricted to the Indo-Pacific from East Africa to Australia. The manatee has a rounded, paddle-shaped tail used for propulsion, while the dugong has a fluked, whale-like tail. The manatee can tolerate fresh water and regularly enters rivers, while the dugong is strictly marine and never enters fresh water. The manatee has molars that are replaced for life, migrating forward through the jaw, while the dugong has continuously growing tusks in both sexes.",
+    "similarities": "Both are the only surviving members of the order Sirenia, both are large, slow-moving herbivorous marine mammals that graze on seagrass, both are classified as threatened by the IUCN, and both face serious threats from boat strikes, habitat loss and entanglement in fishing gear.",
+    "body": "Manatees and dugongs are the last surviving members of the order Sirenia, once diverse and widespread, and their comparison highlights both their shared heritage and their divergent adaptations. Both are among the least energetic marine mammals, spending most of their time grazing on seagrass at a slow, peaceful pace that makes them uniquely vulnerable to boat strikes — the leading cause of manatee mortality in Florida. The manatee's tolerance of fresh water gives it access to river habitats unavailable to the strictly marine dugong, potentially offering some resilience as ocean conditions change. The dugong's more restricted range and dependence on extensive seagrass meadows makes it more vulnerable to coastal development and habitat degradation, and it is classified as Vulnerable globally while the manatee is Least Concern.",
+    "seoTitle": "Manatee vs Dugong: Sea Cow Comparison",
+    "seoDescription": "A factual manatee vs dugong comparison: two sea cow species with different ranges, tail shapes and conservation status.",
+    "keywords": [
+      "manatee vs dugong",
+      "sea cow comparison",
+      "sirenian comparison"
+    ],
+    "imageAlt": "A manatee and a dugong shown side by side"
+  },
+  "ar": {
+    "title": "خروف البحر مقابل الدوغونغ",
+    "slug": "manatee-vs-dugong",
+    "summary": "العائلتان الوحيدتان المتبقيتان من بقرات البحر — كلاهما عاشبان بحريان بطيئا الحركة يرعيان الأعشاب البحرية، لكن بمداهما وشكل جسمهما ومستوى القلق على حفظهما المختلف.",
+    "keyDifferences": "خروف البحر غرب الهندي يزن حتى 590 كجم ويوجد في الأطلسي من فلوريدا إلى البرازيل، بما في ذلك الأنهار والينابيع العذبة، بينما الدوغونغ يزن حتى 420 كجم ومنحصر في المحيط الهندي-الهادئ من شرق أفريقيا إلى أستراليا. خروف البحر له ذيل مستدير شكل مجداف يُستخدم للدفع، بينما الدوغونغ ذيل شقّي شبيه بالحيتاني. خروف البحر يتحمل الماء العذب ويدخل الأنهار بانتظام، بينما الدوغونغ بحري صرف ولا يدخل الماء العذب أبدًا. لخروف البحر أضراس تُستبدل مدى الحياة، تهاجر عبر الفك، بينما الدوغونغ له أنياب تنمو باستمرار في كلا الجنسين.",
+    "similarities": "كلاهما العضوان الوحيدان الحيين في رتبة الخيلانيات، وكلاهما ثديي بحري كبير بطيء الحركة عاشب يرعى الأعشاب البحرية، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة، وكلاهما يواجه تهديدات خطيرة من اصطدام القوارب وفقدان الموئل والتفاف معدات الصيد.",
+    "body": "يمثل خروف البحر والدوغونغ آخر الأعضاء الحيين في رتبة الخيلانيات، التي كانت واسعة الانتشار ومتعددة الأنواع ذات يوم، ومقارنتهما تُبرز تراثهما المشترك وتكيفاتهما المتباعدة. كلاهما من أقل الثدييات البحرية نشاطًا، يقضي معظم وقته في رعي الأعشاب البحرية بوتيرة بطيئة ومسالمة تجعله عرضة بشكل فريد لاصطدام القوارب — السبب الرئيسي لوفيات خروف البحر في فلوريدا. تحمل خروف البحر للماء العذب يمنحه وصولًا لأنهار لا يتاحها الدوغونغ البحري الصرف، ما قد يمنحه بعض المرونة مع تغير ظروف المحيط. مدى الدوغونغ الأضيق واعتماديته على مروج الأعشاب البحرية الواسعة تجعله أكثر عرضة للتنمية الساحلية وتدهور الموئل، وهو مصنف «معرض للخطر» عالميًا بينما خروف البحر «أقل خطورة».",
+    "seoTitle": "خروف البحر مقابل الدوغونغ: مقارنة بقرات البحر",
+    "seoDescription": "مقارنة واقعية بين خروف البحر والدوغونغ: نوعان من بقرات البحر بمداهما وذيليهما وحالة حفظهما المختلف.",
+    "keywords": [
+      "خروف البحر مقابل الدوغونغ",
+      "مقارنة بقرات البحر"
+    ],
+    "imageAlt": "خروف بحر ودوغونغ معروضان جنبًا إلى جنب"
+  }
+}

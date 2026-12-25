@@ -1,0 +1,127 @@
+{
+  "key": "box-jellyfish",
+  "category": "marine",
+  "tags": [
+    "australia",
+    "predation",
+    "animal-intelligence",
+    "field-research"
+  ],
+  "imageQueries": [
+    "box jellyfish",
+    "Chironex fleckeri",
+    "Tripedalia cystophora"
+  ],
+  "sources": [
+    {
+      "title": "Associative learning in the box jellyfish Tripedalia cystophora",
+      "publisher": "Current Biology (Bielecki et al., 2023)",
+      "note": "Experimental evidence that a cubozoan can learn from visual and mechanical cues despite a distributed nervous system."
+    },
+    {
+      "title": "Visual ecology and rhopalia of cubozoan jellyfish",
+      "publisher": "Journal of Experimental Biology and related vision research (Garm and colleagues)",
+      "note": "Work on the 24 eyes, image-forming lenses, and obstacle avoidance in box jellyfish."
+    },
+    {
+      "title": "Marine stinger guidance for northern Australia",
+      "publisher": "Queensland Government and Surf Life Saving Australia",
+      "note": "Seasonal risk, protective clothing, vinegar use for box jellyfish stings, and emergency care context."
+    },
+    {
+      "title": "Cubozoan taxonomy and venom reviews",
+      "publisher": "Peer-reviewed marine toxinology literature (including Gershwin and colleagues)",
+      "note": "Distinguishes Chironex and Irukandji species, their habitats, and the limits of sting records."
+    }
+  ],
+  "en": {
+    "title": "The Box Jellyfish Has 24 Eyes, Learns, and Can Kill",
+    "slug": "box-jellyfish",
+    "imageAlt": "A translucent box jellyfish with a cube-shaped bell and trailing tentacles",
+    "excerpt": "It is not a drifting bag of jelly. A box jellyfish swims with purpose, sees obstacles with image-forming eyes, and can learn from experience. A few species also carry venom among the most dangerous in the sea.",
+    "seoTitle": "Box Jellyfish: 24 Eyes, Learning, and a Deadly Sting",
+    "seoDescription": "Box jellyfish swim, see with 24 eyes, and can learn. Why Chironex and Irukandji differ, how their venom works, and how people stay safe.",
+    "ogTitle": "The Box Jellyfish Has 24 Eyes — and Learns",
+    "ogDescription": "A brainless animal that navigates mangroves, avoids obstacles, learns from collisions, and demands respect in tropical water.",
+    "keywords": [
+      "box jellyfish",
+      "box jellyfish eyes",
+      "Chironex fleckeri sting",
+      "Irukandji jellyfish",
+      "box jellyfish learning",
+      "Tripedalia cystophora"
+    ],
+    "keyTakeaways": [
+      "Box jellyfish are cubozoans with a cube-shaped bell and tentacles at its corners; the group contains many species, not one uniform animal.",
+      "They swim actively and steer, unlike the largely drifting image most people have of jellyfish.",
+      "Many have 24 eyes of several types, including image-forming eyes, arranged on sensory structures called rhopalia.",
+      "Experiments with Tripedalia show associative learning even though the animal has no central brain.",
+      "Chironex species can deliver a rapidly life-threatening sting; tiny Irukandji species can cause a delayed, severe syndrome.",
+      "Prevention — seasonal awareness, nets where provided, and full-body protective suits — matters more than any remedy after contact."
+    ],
+    "faq": [
+      {
+        "question": "How many eyes does a box jellyfish have?",
+        "answer": "Many box jellyfish have 24 eyes: four clusters, called rhopalia, each typically carrying six eyes of different types. Some are simple light detectors, while others have lenses and retinas capable of forming images. The exact arrangement varies by species."
+      },
+      {
+        "question": "What is the difference between Chironex and Irukandji?",
+        "answer": "Chironex are relatively large box jellyfish whose long tentacles can cause immediate, severe pain and, in serious cases, cardiovascular collapse. Irukandji are much smaller cubozoans whose sting may at first seem mild, followed by delayed whole-body symptoms that require hospital care."
+      },
+      {
+        "question": "Can a box jellyfish really learn?",
+        "answer": "Experimental work with Tripedalia cystophora found that the animals changed their obstacle-avoidance behaviour after repeated visual and mechanical experience, consistent with associative learning. They do this with a distributed nervous system rather than a central brain."
+      },
+      {
+        "question": "What should someone do after a box jellyfish sting?",
+        "answer": "Get out of the water and seek emergency help immediately. In northern Australia, current guidance for suspected box jellyfish stings includes pouring vinegar over the sting area and removing remaining tentacles carefully, but local protocols and emergency services should direct care. Do not delay calling for help."
+      }
+    ],
+    "markdown": "The phrase jellyfish invites the wrong mental picture: a translucent blob pulsing wherever the current takes it, stinging by accident. A box jellyfish breaks that picture. It has a squared bell, tentacles grouped at the corners, and a way of swimming that looks directed because it is. It can turn toward or away from what it sees, hold position in a mangrove channel, and learn that a faint shape means an obstacle worth avoiding. It does all this without a brain in the familiar sense. And in a handful of species, the same elegant machinery carries venom that can stop a human heart.\n\nRespect begins with precision. Box jellyfish is a group name, not a single monster.\n\n## Not one animal, but a class {#class}\n\nBox jellyfish belong to the class Cubozoa, distinct from the true jellyfish most beachgoers picture. Their bell is roughly cube-shaped when seen from above, with a tentacle or group of tentacles at each corner and a muscular rim that helps produce a stronger swimming pulse. Species range from animals only a few centimetres across to the large Chironex of northern Australia and nearby Indo-Pacific waters, whose bell can reach roughly the size of a dinner plate or larger and whose tentacles trail for metres.\n\nHabitat divides them just as sharply. Tripedalia cystophora, the small species used in many vision and learning experiments, lives among Caribbean mangrove roots and feeds on tiny crustaceans. Chironex fleckeri favours coastal waters and estuaries in northern Australia during the warmer stinger season, moving with tides and conditions. Irukandji species are small, often barely visible, and associated with open coastal water as well as reefs and beaches.\n\nLumping these animals together produces bad biology and bad safety advice. A mangrove specialist a few centimetres wide and a large Chironex do not pose the same risk, hunt in the same place, or need the same response from a swimmer.\n\n## A swimmer with a sense of direction {#swimming}\n\nCubozoans pulse the bell to drive water out and move forward, then steer by changing the shape and angle of the bell. They are still limited by currents, especially strong ones, but they are not passive. They can swim toward light or away from it, avoid obstacles, and in some settings maintain position where food concentrates.\n\nThat control matters in cluttered habitats. Mangrove roots offer food and shelter but also a maze. A Tripedalia that blundered into roots repeatedly would waste energy and risk damage. Instead, it uses visual information to judge distance and turn before contact — or, after experience, to treat a low-contrast obstacle as closer than it first appeared.\n\nThe nervous system behind this is distributed. Box jellyfish have nerve networks and rhopalia, sensory structures around the bell that integrate light, gravity, and chemical cues. There is no central brain issuing orders like a tiny captain. Coordination emerges from connected parts, which makes the behaviour more instructive, not less.\n\n## Twenty-four eyes, several kinds of seeing {#eyes}\n\nThe famous number is 24: four rhopalia, each typically bearing six eyes. Not all are camera-like. Some are pigment-cup eyes that detect light and shadow. Others have lenses and retinas and can form images, though with a very different sharpness and purpose from a human eye. In some species, eyes point upward through the water toward the canopy or surface, while others look outward or downward.\n\nThis arrangement fits a life without a head. A box jellyfish cannot turn a face toward a threat; its bell must sample the world in several directions at once. Upward-looking eyes may help it stay in a lit habitat beneath mangrove canopy. Outward eyes can detect roots, prey, or approaching objects. The animal does not need a detailed portrait of the scene. It needs reliable signals: brighter here, darker there, obstacle close, turn now.\n\nResearchers have shown that cubozoans respond to visual patterns and avoid obstacles in controlled settings. That does not mean they see the world as we do, or that every eye forms a picture. It means vision is a real navigational sense in an animal once assumed to be little more than a drifting trap.\n\n## Learning without a brain {#learning}\n\nIn 2023, experiments published in Current Biology reported associative learning in Tripedalia cystophora. The animals were placed in tanks where pale stripes represented mangrove roots at a certain distance. At first they often approached too closely and bumped the wall. With repeated experience combining what they saw and the mechanical consequence of contact, they began turning earlier. Visual cues alone or touch alone did not produce the same change; the pairing mattered.\n\nThat is a striking result because learning is often treated as a brain's job. Tripedalia has no central brain, yet its rhopalial nervous centres can modify behaviour based on experience. The finding does not make the jellyfish conscious in a human sense, and it should not be inflated into a claim about thoughts or feelings. It does show that the machinery for learning can be far more decentralised than our own anatomy suggests.\n\nFor the animal, the benefit is practical. Mangrove roots vary in visibility with light and water clarity. An individual that updates its estimate of distance after a few collisions will navigate its feeding habitat more efficiently than one locked into a fixed response.\n\n## Venom: two different dangers {#venom}\n\nThe sting comes from nematocysts, microscopic capsules that fire barbed threads into skin and deliver venom. Box jellyfish use them to subdue fish and crustaceans quickly, before struggling prey can damage delicate tentacles. Human skin is simply another surface those capsules can penetrate.\n\nChironex stings are the emergency most people imagine: immediate intense pain, whip-like marks where tentacles contact skin, and in severe cases rapid cardiovascular collapse. The danger depends on the species, the amount of tentacle contact, the victim's size and health, and how quickly treatment begins. Fatalities are documented, but global totals are hard to verify because species identification and reporting are inconsistent. A precise worldwide league table would be false confidence.\n\nIrukandji syndrome is different. The initial sting from a small cubozoan may be modest, then within minutes to an hour or so the victim can develop severe muscle pain, nausea, sweating, agitation, and dangerous rises in blood pressure, among other symptoms. The delay can mislead people into thinking the worst has passed. Hospital assessment matters even when the skin mark looks trivial.\n\n## Living with a seasonal risk {#safety}\n\nIn northern Australia, box jellyfish risk is managed as a seasonal fact of life. Warning signs, patrolled beaches, stinger-resistant enclosures, and full-body lycra suits reduce contact. The suits work because nematocysts need skin contact; a thin barrier can prevent many stings, though it is not armour against every hazard in tropical water.\n\nFirst aid must follow local guidance. For suspected box jellyfish stings in Australia, vinegar is used to inactivate remaining nematocysts, tentacles are removed carefully, and emergency help and CPR take priority if the person collapses. Advice for other jellyfish and other regions can differ, which is why a generic internet remedy is a poor substitute for the protocol posted at the beach and the instructions of emergency services.\n\nThe larger point is coexistence through knowledge. Box jellyfish are predators in food webs that also support fish, turtles, and coastal ecosystems. Eradicating them is neither practical nor the goal of stinger management. The goal is to know which animal is present, when, and how to keep human skin and tentacles apart.\n\nA box jellyfish is therefore two stories at once. It is a warning about venom, best handled with humility and local rules. And it is a lesson in how much perception and learning can be built without a brain — twenty-four eyes around a bell, turning a supposed blob into a navigator.\n"
+  },
+  "ar": {
+    "title": "قنديل الصندوق له 24 عينًا، ويتعلّم، وقد يقتل",
+    "slug": "box-jellyfish",
+    "imageAlt": "قنديل صندوق شفاف ذو جرس مكعب الشكل ولوامس متدلية",
+    "excerpt": "ليس كيس هلام منجرفًا. يسبح قنديل الصندوق بقصد، ويرى العوائق بعيون مكوّنة للصور، ويستطيع التعلم من الخبرة. وتحمل أنواع قليلة منه أيضًا سمًا من أخطر سموم البحر.",
+    "seoTitle": "قنديل الصندوق: 24 عينًا وتعلّم ولسعة قاتلة",
+    "seoDescription": "يسبح قنديل الصندوق ويرى بـ24 عينًا ويستطيع التعلم. لماذا يختلف كيرونكس عن إيروكانجي، وكيف يعمل سمه، وكيف يبقى الناس آمنين.",
+    "ogTitle": "قنديل الصندوق له 24 عينًا ويتعلّم",
+    "ogDescription": "حيوان بلا دماغ يتنقل في المانغروف ويتجنب العوائق ويتعلم من الاصطدامات ويفرض الاحترام في المياه الاستوائية.",
+    "keywords": [
+      "قنديل الصندوق",
+      "عيون قنديل الصندوق",
+      "لسعة كيرونكس",
+      "قنديل إيروكانجي",
+      "تعلم قنديل الصندوق",
+      "تريبيداليا"
+    ],
+    "keyTakeaways": [
+      "قناديل الصندوق مكعبات ذات جرس مكعب ولوامس عند زواياه؛ وتضم المجموعة أنواعًا كثيرة لا حيوانًا واحدًا متجانسًا.",
+      "تسبح بنشاط وتوجّه حركتها، خلافًا لصورة الانجراف التي يحملها معظم الناس عن القناديل.",
+      "لكثير منها 24 عينًا من أنواع عدة، منها عيون مكوّنة للصور، مرتبة على تراكيب حسية تسمى روباليا.",
+      "تُظهر تجارب على تريبيداليا تعلمًا ترابطيًا رغم غياب دماغ مركزي.",
+      "قد تسبب أنواع كيرونكس لسعة مهددة للحياة بسرعة؛ وقد تسبب أنواع إيروكانجي الصغيرة متلازمة شديدة متأخرة.",
+      "الوقاية، بمعرفة الموسم والشباك حيث تتوفر وبدلات تغطي الجسم، أهم من أي علاج بعد التلامس."
+    ],
+    "faq": [
+      {
+        "question": "كم عينًا لقنديل الصندوق؟",
+        "answer": "لكثير من قناديل الصندوق 24 عينًا: أربع عناقيد تسمى روباليا، يحمل كل منها عادة ست عيون من أنواع مختلفة. بعضها كاشفات ضوء بسيطة، وبعضها الآخر له عدسات وشبكيات قادرة على تكوين صور. ويختلف الترتيب الدقيق بحسب النوع."
+      },
+      {
+        "question": "ما الفرق بين كيرونكس وإيروكانجي؟",
+        "answer": "كيرونكس قناديل صندوق كبيرة نسبيًا قد تسبب لوامسها الطويلة ألمًا شديدًا فوريًا، وفي الحالات الخطيرة انهيارًا قلبيًا وعائيًا. أما إيروكانجي فمكعبات أصغر بكثير قد تبدو لسعتها أولًا خفيفة، ثم تتبعها أعراض جسدية متأخرة تحتاج رعاية مستشفى."
+      },
+      {
+        "question": "هل يستطيع قنديل الصندوق التعلم حقًا؟",
+        "answer": "وجد عمل تجريبي على تريبيداليا سيستوفورا أن الحيوانات غيّرت سلوك تجنب العوائق بعد خبرة بصرية وميكانيكية متكررة، بما يتسق مع التعلم الترابطي. وتفعل ذلك بجهاز عصبي موزع لا بدماغ مركزي."
+      },
+      {
+        "question": "ماذا ينبغي أن يفعل شخص بعد لسعة قنديل صندوق؟",
+        "answer": "الخروج من الماء وطلب مساعدة طارئة فورًا. في شمال أستراليا تشمل الإرشادات الحالية للسعات قنديل الصندوق المشتبهة سكب الخل على موضع اللسعة وإزالة اللوامس الباقية بحذر، لكن البروتوكولات المحلية وخدمات الطوارئ ينبغي أن توجه الرعاية. ولا تؤخر الاتصال طلبًا للمساعدة."
+      }
+    ],
+    "markdown": "تستدعي عبارة قنديل البحر صورة ذهنية خاطئة: كتلة شفافة تنبض حيث يحملها التيار وتلسع مصادفة. ويكسر قنديل الصندوق تلك الصورة. له جرس مربع ولوامس مجمعة عند الزوايا وطريقة سباحة تبدو موجهة لأنها كذلك. يستطيع الالتفاف نحو ما يراه أو بعيدًا عنه، والحفاظ على موقعه في قناة مانغروف، وتعلم أن شكلًا باهتًا يعني عائقًا يستحق التجنب. ويفعل كل هذا بلا دماغ بالمعنى المألوف. وفي أنواع قليلة تحمل الآلات الأنيقة نفسها سمًا قد يوقف قلب إنسان.\n\nويبدأ الاحترام بالدقة. فقنديل الصندوق اسم مجموعة لا وحش واحد.\n\n## ليس حيوانًا واحدًا بل طائفة {#class}\n\nتنتمي قناديل الصندوق إلى طائفة المكعبات، المتميزة عن قناديل البحر الحقيقية التي يتصورها معظم رواد الشواطئ. جرسها مكعب تقريبًا من الأعلى، مع لامس أو مجموعة لوامس عند كل زاوية وحافة عضلية تساعد في نبضة سباحة أقوى. وتتراوح الأنواع من حيوانات عرضها سنتيمترات قليلة إلى كيرونكس الكبير في شمال أستراليا ومياه المحيطين الهندي والهادئ القريبة، الذي قد يبلغ جرسه حجم طبق عشاء تقريبًا أو أكبر وتتدلى لوامسه أمتارًا.\n\nويقسمها الموئل بحدة مماثلة. يعيش تريبيداليا سيستوفورا، النوع الصغير المستخدم في تجارب بصر وتعلم كثيرة، بين جذور مانغروف الكاريبي ويتغذى بقشريات دقيقة. ويفضل كيرونكس فليكري مياه السواحل والمصبات في شمال أستراليا أثناء موسم اللسعات الأدفأ، متنقلًا مع المد والظروف. أما أنواع إيروكانجي فصغيرة، بالكاد تُرى غالبًا، وترتبط بمياه ساحلية مفتوحة وشعاب وشواطئ أيضًا.\n\nوينتج عن جمع هذه الحيوانات معًا بيولوجيا رديئة ونصيحة سلامة رديئة. فمتخصص مانغروف عرضه سنتيمترات قليلة وكيرونكس كبير لا يشكلان الخطر نفسه ولا يصيدان في المكان نفسه ولا يحتاجان الاستجابة نفسها من سبّاح.\n\n## سبّاح يعرف الاتجاه {#swimming}\n\nتنبض المكعبات بالجرس لدفع الماء والتحرك إلى الأمام، ثم توجه بتغيير شكل الجرس وزاويته. وما زالت محدودة بالتيارات، خاصة القوية، لكنها ليست سلبية. تستطيع السباحة نحو الضوء أو بعيدًا عنه وتجنب العوائق، وفي بعض البيئات الحفاظ على موقع حيث يتركز الغذاء.\n\nوتلك السيطرة مهمة في موائل مزدحمة. تقدم جذور المانغروف غذاء ومأوى لكنها متاهة أيضًا. وتريبيداليا يصطدم بالجذور مرارًا سيهدر طاقة ويخاطر بضرر. بدلًا من ذلك يستخدم معلومات بصرية لتقدير المسافة والالتفاف قبل التلامس، أو بعد خبرة لمعاملة عائق منخفض التباين كأنه أقرب مما بدا أولًا.\n\nوالجهاز العصبي خلف هذا موزع. لقناديل الصندوق شبكات عصبية وروباليا، تراكيب حسية حول الجرس تدمج إشارات الضوء والجاذبية والكيمياء. لا يوجد دماغ مركزي يصدر أوامر كقبطان صغير. ينشأ التنسيق من أجزاء متصلة، مما يجعل السلوك أكثر إفادة لا أقل.\n\n## أربع وعشرون عينًا وأنواع عدة من الرؤية {#eyes}\n\nالعدد الشهير 24: أربع روباليا يحمل كل منها عادة ست عيون. ليست كلها كالكاميرا. بعضها عيون كأس صبغية تكشف الضوء والظل. وبعضها الآخر له عدسات وشبكيات ويستطيع تكوين صور، وإن بحدة وغرض مختلفين جدًا عن عين إنسان. وفي بعض الأنواع تشير عيون إلى الأعلى عبر الماء نحو المظلة أو السطح، بينما تنظر أخرى إلى الخارج أو الأسفل.\n\nويناسب هذا الترتيب حياة بلا رأس. لا يستطيع قنديل الصندوق إدارة وجه نحو تهديد؛ وعلى جرسه أخذ عينات من العالم في اتجاهات عدة معًا. وقد تساعد عيون ناظرة إلى الأعلى في بقائه في موئل مضيء تحت مظلة مانغروف. وتستطيع عيون خارجية كشف جذور أو فرائس أو أجسام مقتربة. ولا يحتاج الحيوان صورة مفصلة للمشهد، بل إشارات موثوقة: أفتح هنا، أظلم هناك، عائق قريب، التفت الآن.\n\nوقد أظهر باحثون أن المكعبات تستجيب لأنماط بصرية وتتجنب عوائق في بيئات مضبوطة. ولا يعني ذلك أنها ترى العالم كما نراه أو أن كل عين تكوّن صورة. يعني أن البصر حاسة ملاحة حقيقية في حيوان افُترض يومًا أنه أكثر قليلًا من فخ منجرف.\n\n## تعلم بلا دماغ {#learning}\n\nفي عام 2023 أبلغت تجارب نُشرت في مجلة كارنت بيولوجي عن تعلم ترابطي في تريبيداليا سيستوفورا. وُضعت الحيوانات في أحواض مثلت فيها خطوط باهتة جذور مانغروف على مسافة معينة. في البداية اقتربت غالبًا أكثر من اللازم وصدمت الجدار. ومع خبرة متكررة جمعت ما رأته ونتيجة التلامس الميكانيكية بدأت تلتف أبكر. ولم تنتج الإشارات البصرية وحدها أو اللمس وحده التغيير نفسه؛ كان الاقتران مهمًا.\n\nوهذه نتيجة لافتة لأن التعلم يعامل غالبًا كعمل دماغ. لا دماغ مركزي لتريبيداليا، ومع ذلك تستطيع مراكزه العصبية الروبالية تعديل السلوك بناء على خبرة. ولا تجعل النتيجة القنديل واعيًا بمعنى بشري، ولا ينبغي تضخيمها إلى ادعاء عن أفكار أو مشاعر. لكنها تبيّن أن آلات التعلم قد تكون أكثر لا مركزية بكثير مما يوحي به تشريحنا.\n\nوبالنسبة إلى الحيوان الفائدة عملية. تختلف جذور المانغروف في وضوحها مع الضوء وصفاء الماء. وفرد يحدّث تقديره للمسافة بعد اصطدامات قليلة سيتنقل في موئل تغذيته بكفاءة أكبر من فرد مقيد باستجابة ثابتة.\n\n## السم: خطران مختلفان {#venom}\n\nتأتي اللسعة من خلايا لاسعة، كبسولات مجهرية تطلق خيوطًا شائكة في الجلد وتوصل سمًا. تستخدمها قناديل الصندوق لإخضاع سمك وقشريات بسرعة، قبل أن تضر فريسة مكافحة بلوامس رقيقة. وجلد الإنسان مجرد سطح آخر تستطيع تلك الكبسولات اختراقه.\n\nولسعات كيرونكس هي الطارئة التي يتصورها معظم الناس: ألم شديد فوري وعلامات كالسياط حيث تلامس اللوامس الجلد، وفي حالات شديدة انهيار قلبي وعائي سريع. ويتوقف الخطر على النوع وكمية تلامس اللوامس وحجم الضحية وصحتها وسرعة بدء العلاج. والوفيات موثقة، لكن المجاميع العالمية صعبة التحقق لأن تعريف النوع والإبلاغ غير متسقين. وجدول ترتيب عالمي دقيق سيكون ثقة زائفة.\n\nومتلازمة إيروكانجي مختلفة. قد تكون اللسعة الأولية من مكعب صغير متواضعة، ثم في دقائق إلى نحو ساعة قد يصاب الضحية بألم عضلي شديد وغثيان وتعرق وهياج وارتفاعات خطرة في ضغط الدم، ضمن أعراض أخرى. وقد يضلّل التأخير الناس فيظنون الأسوأ قد مر. ويهم تقييم المستشفى حتى حين تبدو علامة الجلد تافهة.\n\n## العيش مع خطر موسمي {#safety}\n\nفي شمال أستراليا تُدار مخاطر قنديل الصندوق كحقيقة موسمية في الحياة. تقلل لافتات التحذير والشواطئ المراقبة والحظائر المقاومة للسعات وبدلات الليكرا الكاملة التلامس. وتعمل البدلات لأن الخلايا اللاسعة تحتاج تلامس جلد؛ وقد يمنع حاجز رقيق لسعات كثيرة، وإن لم يكن درعًا ضد كل خطر في مياه استوائية.\n\nويجب أن تتبع الإسعافات الأولية إرشادات محلية. فلسعات قنديل الصندوق المشتبهة في أستراليا يُستخدم الخل لتعطيل خلايا لاسعة باقية وتُزال اللوامس بحذر وتتقدم مساعدة الطوارئ والإنعاش القلبي الرئوي إن انهار الشخص. وقد تختلف النصيحة لقناديل أخرى ومناطق أخرى، ولهذا يعد علاج عام على الإنترنت بديلًا رديئًا عن البروتوكول المعلن على الشاطئ وتعليمات خدمات الطوارئ.\n\nوالنقطة الأكبر تعايش بالمعرفة. قناديل الصندوق مفترسات في شبكات غذائية تدعم أيضًا سمكًا وسلاحف ومنظومات ساحلية. واستئصالها ليس عمليًا ولا هدف إدارة اللسعات. الهدف معرفة أي حيوان حاضر ومتى وكيف إبعاد جلد الإنسان عن اللوامس.\n\nفقنديل الصندوق إذن قصتان معًا. إنه تحذير عن سم، يُعامل أفضل بتواضع وقواعد محلية. وهو درس في مقدار الإدراك والتعلم الذي يمكن بناؤه بلا دماغ: أربع وعشرون عينًا حول جرس تحول كتلة مفترضة إلى ملّاح.\n"
+  }
+}

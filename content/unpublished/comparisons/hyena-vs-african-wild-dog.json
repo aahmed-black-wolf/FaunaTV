@@ -1,0 +1,47 @@
+{
+  "slug": "hyena-vs-african-wild-dog",
+  "animalASlug": "spotted-hyena",
+  "animalBSlug": "african-wild-dog",
+  "imageQueries": [
+    "spotted hyena and African wild dog comparison",
+    "Crocuta crocuta Lycaon pictus",
+    "African pack hunter comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Crocuta crocuta and Lycaon pictus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Hyena vs African Wild Dog",
+    "slug": "hyena-vs-african-wild-dog",
+    "summary": "Two of Africa's most successful cooperative hunters — one famous for bone-crushing jaws and female dominance, the other for extraordinary hunting success rates and a painted coat.",
+    "keyDifferences": "Spotted hyenas are significantly heavier by documented weight range, with proportionally more powerful jaws capable of crushing bone, while African wild dogs are lighter, leaner and rely on relay-style endurance pursuit. Hyena clans are strictly matriarchal, with every adult female outranking every adult male, while wild dog packs have a dominance hierarchy less strictly tied to sex. The wild dog has a hunting success rate exceeding 80%, among the highest of any large predator, while the hyena is both a proficient hunter and a well-known scavenger that can drive other predators off kills.",
+    "similarities": "Both are highly social African carnivores that hunt cooperatively in groups, both rely on group coordination rather than individual size to take prey, and both face serious conservation threats from habitat fragmentation, human conflict and disease, with the African wild dog classified as Endangered and the spotted hyena as Least Concern.",
+    "body": "Spotted hyenas and African wild dogs are Africa's two most successful cooperative pack hunters, but they employ very different strategies. The wild dog's strategy is speed and endurance: the pack runs prey down in relay-style pursuit over kilometres, achieving kill rates above 80% that surpass even lions. The hyena's strategy combines hunting with scavenging: its bone-crushing jaws let it access marrow and bone that other predators leave behind, and its large clan size — sometimes exceeding 80 individuals — lets it drive lions off kills. The social structures differ markedly: wild dog packs are typically 6–20 individuals with a breeding pair, while hyena clans are much larger, rigidly matriarchal, and their famous 'giggle' vocalisation is linked to social stress within this complex hierarchy.",
+    "seoTitle": "Hyena vs African Wild Dog: Pack Hunting & Success Rates",
+    "seoDescription": "A factual hyena vs African wild dog comparison: bone-crushing jaws versus 80% hunting success — no fabricated winner.",
+    "keywords": [
+      "hyena vs wild dog",
+      "african pack hunter comparison",
+      "crocuta lycaon"
+    ],
+    "imageAlt": "A spotted hyena and an African wild dog shown side by side"
+  },
+  "ar": {
+    "title": "الضبع المرقط مقابل الكلب البري الأفريقي",
+    "slug": "hyena-vs-african-wild-dog",
+    "summary": "أكبر صيّادي أفريقيا التعاونية نجاحًا — أحدهما مشهور بأفكاك كاسرة العظم وهيمنة الإناث، والآخر بمعدلات صيد استثنائية ومعطف مُلوَّن.",
+    "keyDifferences": "الضبع المرقط أثقل بكثير وفق نطاقات الوزن الموثقة، بأفكاك أقوى نسبيًا قادرة على كسر العظام، بينما الكلب البري الأفريقي أخف وأكثر نحافة ويعتمد على مطاردة تحمّلية بنمط مرحلي متواصل. عشائر الضبع أمومية صارمة، وكل أنثى بالغة أعلى رتبة من كل ذكر بالغ، بينما قطعان الكلاب البرية لها تراتبية هيمنة أقل ارتباطًا بالجنس صرامةً. معدل صيد الكلب البري يتجاوز 80%، من أعلى المعدلات لأي مفترس كبير، بينما الضبع صياد فعال ونبّاش معروف يستطيع طرد مفترسات أخرى عن الفرائس.",
+    "similarities": "كلاهما لاحم اجتماعي أفريقي يصطاد تعاونيًا في مجموعات، وكلاهما يعتمد على التنسيق الجماعي لا الحجم الفردي لإسقاط الفرائس، وكلاهما يواجه تهديدات حفظية خطيرة من تجزئة الموئل والصراع البشري والمرض، مع تصنيف الكلب البري الأفريقي «مهددًا بالانقراض» والضبع المرقط «أقل خطورة».",
+    "body": "يشغل الضبع المرقط والكلب البري الأفريقي دوري الصيادين التعاونيين الأكثر نجاحًا في أفريقيا، لكنهما يستخدمان استراتيجيات مختلفة جدًا. استراتيجية الكلب البري السرعة والتحمّل: يطارد القطيع الفريسة على مسافات كيلومترات عبر مطاردة متواصلة، محققًا معدلات صيد تتجاوز 80% تتفوق حتى على الأسود. استراتيجية الضبع تجمع بين الصيد والنبش: أفكاكه كاسرة العظم تتيح الوصول إلى نخاع العظام والأجزاء التي يتركها مفترسات أخرى، وحجم عشيرته الكبير — يتجاوز 80 فردًا أحيانًا — يتيح طرد الأسود عن الفرائس. البنيتان الاجتماعيتان مختلفتان بشكل لافت: قطعان الكلاب البرية عادة 6–20 فردًا بزوج تناسل، بينما عشائر الضبع أكبر بكثير وأمومية صارمة، وصوت «الضحكة» الشهير مرتبط بالتوتر الاجتماعي داخل هذا التراتب المعقد.",
+    "seoTitle": "الضبع المرقط مقابل الكلب البري الأفريقي: الصيد التعاوني ومعدلات النجاح",
+    "seoDescription": "مقارنة واقعية بين الضبع والكلب البري الأفريقي: أفكاك كاسرة العظم مقابل 80% نسبة صيد — دون فائز مختلق.",
+    "keywords": [
+      "الضبع مقابل الكلب البري",
+      "مقارنة صيادي أفريقيا التعاونيين"
+    ],
+    "imageAlt": "ضبع مرقط وكلب بري أفريقي معروضان جنبًا إلى جنب"
+  }
+}

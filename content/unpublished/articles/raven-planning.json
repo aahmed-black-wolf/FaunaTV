@@ -1,0 +1,120 @@
+{
+  "key": "raven-planning",
+  "category": "behaviour",
+  "tags": [
+    "birds",
+    "animal-intelligence",
+    "field-research",
+    "europe"
+  ],
+  "imageQueries": [
+    "common raven close up",
+    "raven in flight mountains",
+    "raven perched branch"
+  ],
+  "sources": [
+    {
+      "title": "Ravens parallel great apes in flexible planning for tool-use and bartering",
+      "publisher": "Science (Kabadayi & Osvath, 2017)",
+      "note": "Ravens selected tools and exchange tokens for future use, with success rates comparable to great apes."
+    },
+    {
+      "title": "Episodic-like memory and future planning in food-caching corvids",
+      "publisher": "Peer-reviewed corvid cognition literature (Clayton and colleagues)",
+      "note": "Scrub-jay studies of what-where-when memory and caching for future needs."
+    },
+    {
+      "title": "Self-control and delayed gratification in corvids",
+      "publisher": "Peer-reviewed animal cognition literature",
+      "note": "Experiments on ravens and crows waiting for better rewards rather than taking immediate food."
+    }
+  ],
+  "en": {
+    "title": "Ravens Plan Ahead Like Great Apes — Choosing Tools for Tomorrow",
+    "slug": "raven-planning",
+    "imageAlt": "A common raven perched on a branch, its heavy bill and throat feathers visible",
+    "excerpt": "Given a choice between an immediate treat and a tool that would earn a better reward later, ravens repeatedly picked the tool — and kept it safe until it was needed. Planning, it turns out, is not only for primates.",
+    "seoTitle": "Ravens Plan for the Future Like Great Apes",
+    "seoDescription": "Ravens chose tools and bartering tokens for rewards they could not get until later, matching great apes in planning experiments.",
+    "ogTitle": "Ravens Plan Ahead — Choosing Tools for Tomorrow",
+    "ogDescription": "Offered a snack now or a tool for later, ravens picked the tool. Their planning rivals that of great apes.",
+    "keywords": [
+      "raven planning",
+      "raven intelligence",
+      "corvid future planning",
+      "Kabadayi Osvath ravens",
+      "animal tool use planning"
+    ],
+    "keyTakeaways": [
+      "In experiments, ravens selected a tool they would need later over an immediate food reward.",
+      "They also chose tokens they could later exchange with a human for food — planning to barter.",
+      "Their success rates were comparable to great apes on similar tasks and better than young children's.",
+      "Ravens kept chosen tools safe over delays, suggesting they understood the tool's future value.",
+      "The results challenge the idea that flexible future planning requires a primate brain.",
+      "Caching, social competition, and long lives may have driven planning abilities in corvids."
+    ],
+    "faq": [
+      {
+        "question": "Can ravens really plan for the future?",
+        "answer": "Experiments show ravens can choose tools and exchange tokens for rewards that only become available later, even when an immediate treat is on offer. That is planning in a functional sense, comparable to performance by great apes on similar tasks."
+      },
+      {
+        "question": "How did researchers test raven planning?",
+        "answer": "Ravens learned that a particular tool could open a box containing food, or that a token could be exchanged with a human. Later, with the box or exchange unavailable, they were offered the tool or token alongside immediate food, and often chose the item useful only in the future."
+      },
+      {
+        "question": "Are ravens as intelligent as apes?",
+        "answer": "On specific planning tasks, raven performance has rivalled that of great apes, and corvids excel at memory and social reasoning. Intelligence is not a single scale, so blanket comparisons mislead; the safe statement is that ravens solve some problems once thought to require a primate brain."
+      },
+      {
+        "question": "Why would a bird need to plan?",
+        "answer": "Ravens cache food for later, compete with rivals who steal caches, and live long social lives. Remembering the past and preparing for future needs — including protecting food from thieves — rewards exactly the abilities the experiments measured."
+      }
+    ],
+    "markdown": "A raven is offered a choice. On one side, a piece of food it can eat right now. On the other, a stone tool of no immediate use — the box it opens is not present, and will not appear for some time. A hungry animal with no sense of tomorrow takes the food. The ravens in a Swedish laboratory, again and again, took the tool, carried it off, kept it safe, and used it when the box finally arrived. They were planning.\n\nThat result, published in Science in 2017 by Can Kabadayi and Mathias Osvath, landed with unusual force because of the company it put ravens in. On comparable tasks, their performance paralleled that of great apes — orangutans, gorillas, chimpanzees, bonobos — and exceeded that of young human children. A bird with a brain the size of a walnut was doing something long treated as a hallmark of large-brained primates: sacrificing a present reward for a future one it could not yet see.\n\n## The experiment: tools for later {#tool-experiment}\n\nThe design had to rule out simple explanations. First, the ravens learned, through experience, that a particular tool could be used to open an apparatus containing food. That part was straightforward learning, well within corvid abilities.\n\nThe test came when the apparatus was absent. The raven was presented with a tray of objects: the useful tool, some useless distractors, and an immediate food reward — a smaller but certain treat available on the spot. Choosing the tool meant forgoing food now in favour of better food later, when the apparatus returned after a delay. The ravens chose the tool at high rates, and then did the unglamorous but crucial part: they kept it. A plan that ends with losing the tool is no plan at all, and the birds guarded their choice through the waiting period before using it successfully.\n\nCrucially, the researchers varied the setup to check flexibility. Delays were lengthened. The context changed. The ravens still selected the future-useful item, which argues against a rigid habit of grabbing the tool whenever it appears. They appeared to understand what the tool was for, in a situation where its purpose lay entirely in the future.\n\n## Planning to barter {#bartering}\n\nTools are concrete; their use is visible in their shape. The second part of the study was more abstract. The ravens learned that a token — a small object with no use of its own — could be exchanged with a human experimenter for food. Bartering of this kind is itself a learned social routine.\n\nThen, as before, the exchange opportunity was removed, and the raven faced a choice between immediate food and the token, useful only later when the human returned. Again the ravens frequently chose the token, kept it, and exchanged it when they could. A token has no smell of food, no mechanical function, nothing but a remembered promise of future value. Choosing it over a snack requires representing a future situation — the returning human, the exchange, the reward — and acting now on its behalf.\n\nThis is why the study drew comparisons to apes and children. Great apes pass similar token and tool tasks; children typically manage them from around four or five years of age. The ravens, on their first trials in some conditions, performed at levels that would credit either.\n\n## What planning does and does not prove {#interpretation}\n\nCare is needed with the word planning, and the researchers themselves were measured. The experiments demonstrate flexible, future-oriented behaviour: choosing and safeguarding items whose value lies in a later event, across delays and changed contexts, at the cost of immediate reward. They do not directly reveal what it feels like to be a raven anticipating tomorrow, and philosophers can argue about whether the birds mentally simulate the future or follow sophisticated learned rules.\n\nBut the rule-based alternative has to work hard. The ravens succeeded in novel combinations, with an abstract token, after delays, and without training on the exact test arrangement. Each added flexibility narrows the space for a simple explanation. The most economical reading is that ravens possess some form of future-oriented cognition — a capacity to act now for a need they do not currently feel. Hunger later, not hunger now, governed the choice; indeed the birds passed up food while presumably perfectly willing to eat it.\n\nThis connects to a wider corvid literature. Scrub-jays, raven relatives, remember what food they cached, where, and when, adjusting for perishability — an episodic-like memory once thought uniquely human. Jays cache food in the evening in places where they expect to be hungry in the morning, even if they are full at the time. Crows and ravens wait for better rewards in self-control tasks, and New Caledonian crows manufacture tools with a sophistication that still startles biologists. Planning ravens are not an anomaly; they are part of a pattern.\n\n## Why a raven would evolve foresight {#evolution}\n\nRavens live long, social, competitive lives across some of the harshest landscapes on Earth, from Arctic tundra to desert. They cache surplus food and retrieve it later, and their caches are constantly at risk from thieves — other ravens, and other species. A bird that remembers where it hid food, anticipates who saw it hide, and re-hides caches when watched is already running a kind of future-oriented simulation. Ravens do all of these things.\n\nSocial life adds pressure. Ravens form alliances, track relationships, remember individuals — including, as crow research shows, individual humans — and compete for status and mates over years. In such a world, the ability to defer gratification and prepare for later opportunities is not an academic curiosity. It is the difference between eating in February and not.\n\nThere is also a brain story. Bird brains are not small mammalian brains; they are organised differently, with a pallium structured unlike the layered cortex of primates. Yet corvid pallia pack neurons at high density, so a raven brain contains a number of forebrain neurons comparable to that of a much larger primate. Evolution, it turns out, found more than one way to build a flexible mind. The raven lineage and the primate lineage diverged hundreds of millions of years ago, and both arrived at planning.\n\n## The company ravens keep {#company}\n\nThe history of animal cognition is partly a history of human exceptionalism retreating. Tool use, language-like communication, self-recognition, empathy, planning — each was claimed as uniquely ours, then found, in some form, elsewhere. Ravens have been central to that retreat, which is fitting for a bird that appears in myths from Norse ravens of memory and thought to tricksters across North American traditions. People who lived alongside ravens clearly suspected something long before laboratories confirmed it.\n\nNone of this makes a raven a feathered human. Ravens fail other tasks, perceive the world through different senses and priorities, and their planning presumably serves raven purposes, not ours. The point is narrower and more interesting: the mental toolkit we associated with big primate brains — memory of the past, preparation for the future, restraint in the present — is not the only route to those abilities.\n\n## Watching a raven think {#watching}\n\nFor anyone who meets ravens in the wild — tumbling in mountain wind, croaking from a crag, investigating a picnic with unnerving focus — the research adds a layer to the encounter. That bird is likely remembering places, individuals, and outcomes, and quite possibly preparing for a later it has in mind. Leave it a problem, and it may solve it. Leave it a choice between now and later, and it may surprise you by choosing later.\n\nThe ravens in Sweden, offered a snack or a stone, chose the stone and waited. It is hard to watch that result and keep believing that foresight belongs to us alone.\n"
+  },
+  "ar": {
+    "title": "الغدافان تخطط للمستقبل كالقردة العليا — تختار أدوات للغد",
+    "slug": "raven-planning",
+    "imageAlt": "غراب أسود كبير جاثم على غصن، منقاره الثقيل وريش حلقه ظاهر",
+    "excerpt": "حين خُيّرت بين مكافأة فورية وأداة تكسبها مكافأة أفضل لاحقًا، اختارت الغدافان الأداة مرارًا — وحفظتها بأمان حتى حان وقتها. فالتخطيط، على ما يبدو، ليس حكرًا على الرئيسيات.",
+    "seoTitle": "الغدافان تخطط للمستقبل كالقردة العليا",
+    "seoDescription": "اختارت الغدافان أدوات ورموز مقايضة لمكافآت لا تحصل عليها إلا لاحقًا، مضاهية القردة العليا في تجارب التخطيط.",
+    "ogTitle": "الغدافان تخطط مسبقًا — تختار أدوات للغد",
+    "ogDescription": "عُرضت عليها وجبة الآن أو أداة لاحقًا، فاختارت الغدافان الأداة. تخطيطها ينافس تخطيط القردة العليا.",
+    "keywords": [
+      "تخطيط الغدافان",
+      "ذكاء الغراب الأسود",
+      "تخطيط الغرابيات للمستقبل",
+      "تجربة كابادايي أوسفاث",
+      "استخدام الحيوان للأدوات"
+    ],
+    "keyTakeaways": [
+      "في التجارب اختارت الغدافان أداة ستحتاجها لاحقًا على مكافأة طعام فورية.",
+      "واختارت أيضًا رموزًا تستطيع لاحقًا مبادلتها مع إنسان بطعام — أي التخطيط للمقايضة.",
+      "كانت معدلات نجاحها مماثلة للقردة العليا في مهام مشابهة وأفضل من أطفال صغار.",
+      "حفظت الغدافان الأدوات المختارة بأمان عبر فترات انتظار، مما يوحي بفهمها قيمتها المستقبلية.",
+      "تتحدى النتائج فكرة أن التخطيط المرن للمستقبل يتطلب دماغ رئيسيات.",
+      "قد يكون تخزين الطعام والتنافس الاجتماعي وطول العمر قد دفعا قدرات التخطيط في الغرابيات."
+    ],
+    "faq": [
+      {
+        "question": "هل تستطيع الغدافان فعلًا التخطيط للمستقبل؟",
+        "answer": "تُظهر التجارب أن الغدافان تستطيع اختيار أدوات ورموز مبادلة لمكافآت لا تصبح متاحة إلا لاحقًا، حتى حين تُعرض مكافأة فورية. وهذا تخطيط بالمعنى الوظيفي، مماثل لأداء القردة العليا في مهام مشابهة."
+      },
+      {
+        "question": "كيف اختبر الباحثون تخطيط الغدافان؟",
+        "answer": "تعلّمت الغدافان أن أداة معينة تستطيع فتح صندوق فيه طعام، أو أن رمزًا يمكن مبادلته مع إنسان. ولاحقًا، حين غاب الصندوق أو فرصة المبادلة، عُرضت عليها الأداة أو الرمز إلى جانب طعام فوري، فاختارت غالبًا الشيء النافع في المستقبل فقط."
+      },
+      {
+        "question": "هل الغدافان بذكاء القردة؟",
+        "answer": "في مهام تخطيط محددة نافس أداء الغدافان أداء القردة العليا، وتتفوق الغرابيات في الذاكرة والاستدلال الاجتماعي. والذكاء ليس مقياسًا واحدًا، لذا تضلّل المقارنات الشاملة؛ والقول الآمن أن الغدافان تحل بعض المشكلات التي ظُنّت تتطلب دماغ رئيسيات."
+      },
+      {
+        "question": "لماذا يحتاج طائر إلى التخطيط؟",
+        "answer": "تخزّن الغدافان الطعام لاحقًا، وتنافس خصومًا يسرقون المخازن، وتعيش حيوات اجتماعية طويلة. وتذكّر الماضي والاستعداد لحاجات المستقبل — بما فيه حماية الطعام من اللصوص — يكافئ بالضبط القدرات التي قاستها التجارب."
+      }
+    ],
+    "markdown": "يُعرض على غراب أسود خيار. في جانب، قطعة طعام يستطيع أكلها الآن. وفي الآخر، أداة حجرية لا نفع فوريًا لها — فالصندوق الذي تفتحه غير موجود، ولن يظهر لبعض الوقت. الحيوان الجائع بلا حس بالغد يأخذ الطعام. أما الغدافان في مختبر سويدي فأخذت، مرة بعد مرة، الأداة، وحملتها، وحفظتها بأمان، واستخدمتها حين وصل الصندوق أخيرًا. كانت تخطط.\n\nوصلت تلك النتيجة، المنشورة في مجلة ساينس عام 2017 بقلم جان كابادايي وماتياس أوسفاث، بقوة غير معتادة بسبب الصحبة التي وضعت الغدافان فيها. ففي مهام مماثلة، وازى أداؤها أداء القردة العليا — إنسان الغاب والغوريلا والشمبانزي والبونوبو — وتجاوز أداء أطفال بشر صغار. كان طائر بدماغ بحجم حبة جوز يفعل شيئًا عومل طويلًا بوصفه علامة الرئيسيات كبيرة الدماغ: التضحية بمكافأة حاضرة من أجل مكافأة مستقبلية لا يستطيع رؤيتها بعد.\n\n## التجربة: أدوات لاحقًا {#tool-experiment}\n\nكان على التصميم استبعاد التفسيرات البسيطة. أولًا تعلّمت الغدافان، بالخبرة، أن أداة معينة يمكن استخدامها لفتح جهاز فيه طعام. وكان ذلك الجزء تعلمًا مباشرًا، في متناول قدرات الغرابيات تمامًا.\n\nجاء الاختبار حين غاب الجهاز. عُرض على الغراب صينية أشياء: الأداة النافعة، ومشتتات عديمة النفع، ومكافأة طعام فورية — وجبة أصغر لكنها مؤكدة ومتاحة على الفور. واختيار الأداة يعني التخلي عن طعام الآن لصالح طعام أفضل لاحقًا، حين يعود الجهاز بعد تأخير. اختارت الغدافان الأداة بمعدلات عالية، ثم فعلت الجزء غير البراق لكنه الحاسم: احتفظت بها. فالخطة التي تنتهي بفقدان الأداة ليست خطة أصلًا، وحرس الطيور اختيارها عبر فترة الانتظار قبل استخدامها بنجاح.\n\nوالأهم أن الباحثين نوّعوا الإعداد لفحص المرونة. أُطيلت التأخيرات. وتغيّر السياق. وظلت الغدافان تختار الشيء النافع مستقبلًا، وهو ما يحاج ضد عادة جامدة في خطف الأداة كلما ظهرت. بدا أنها تفهم ما الأداة لأجله، في موقف يكمن غرضها فيه كليًا في المستقبل.\n\n## التخطيط للمقايضة {#bartering}\n\nالأدوات ملموسة؛ نفعها ظاهر في شكلها. وكان الجزء الثاني من الدراسة أكثر تجريدًا. تعلّمت الغدافان أن رمزًا — شيئًا صغيرًا لا نفع له بذاته — يمكن مبادلته مع مجرّب بشري بطعام. والمقايضة من هذا النوع روتين اجتماعي متعلَّم بحد ذاته.\n\nثم، كما قبل، أُزيلت فرصة المبادلة، وواجه الغراب خيارًا بين طعام فوري والرمز، النافع لاحقًا فقط حين يعود الإنسان. ومرة أخرى اختارت الغدافان الرمز غالبًا، واحتفظت به، وبادلته حين استطاعت. فالرمز لا رائحة طعام له، ولا وظيفة ميكانيكية، لا شيء سوى وعد متذكَّر بقيمة مستقبلية. واختياره على وجبة يتطلب تمثيل موقف مستقبلي — الإنسان العائد، والمبادلة، والمكافأة — والتصرف الآن لصالحه.\n\nولهذا جذبت الدراسة مقارنات بالقردة والأطفال. فالقردة العليا تنجح في مهام رمز وأداة مشابهة؛ ويتقنها الأطفال عادة من نحو الرابعة أو الخامسة. وأدت الغدافان، في محاولاتها الأولى في بعض الشروط، بمستويات تليق بأي منهما.\n\n## ما يثبته التخطيط وما لا يثبته {#interpretation}\n\nيلزم الحذر مع كلمة تخطيط، وكان الباحثون أنفسهم متزنين. فالتجارب تُظهر سلوكًا مرنًا موجهًا نحو المستقبل: اختيار أشياء تكمن قيمتها في حدث لاحق وحفظها، عبر تأخيرات وسياقات متغيرة، بكلفة مكافأة فورية. ولا تكشف مباشرة ما يشبه أن تكون غرابًا يتوقع الغد، ويستطيع الفلاسفة الجدال هل تحاكي الطيور المستقبل ذهنيًا أم تتبع قواعد متعلَّمة متطورة.\n\nلكن البديل القائم على القواعد عليه أن يعمل بجد. فقد نجحت الغدافان في تركيبات جديدة، برمز مجرد، بعد تأخيرات، ودون تدريب على ترتيب الاختبار الدقيق. وكل مرونة مضافة تضيّق مساحة التفسير البسيط. والقراءة الأكثر اقتصادًا أن الغدافان تملك صورة من الإدراك الموجه نحو المستقبل — قدرة على التصرف الآن من أجل حاجة لا تشعر بها حاليًا. فالجوع لاحقًا، لا الجوع الآن، حكم الاختيار؛ بل تخلت الطيور عن طعام وهي على الأرجح راغبة تمامًا في أكله.\n\nويتصل هذا بأدبيات غرابيات أوسع. فالقيق، قريب الغدافان، يتذكر ما خزّنه من طعام وأين ومتى، معدّلًا لقابلية التلف — ذاكرة شبيهة بالعرضية ظُنّت بشرية فريدة. ويخزّن القيق الطعام مساء في أماكن يتوقع أن يجوع فيها صباحًا، حتى إن كان شبعانًا وقتها. وتنتظر الغربان والغدافان مكافآت أفضل في مهام ضبط النفس، وتصنع غربان كاليدونيا الجديدة أدوات بتطور ما زال يذهل علماء الأحياء. فالغدافان المخططة ليست شذوذًا؛ إنها جزء من نمط.\n\n## لماذا يطوّر غراب البصيرة؟ {#evolution}\n\nتعيش الغدافان حيوات طويلة اجتماعية تنافسية عبر بعض أقسى مناظر الأرض، من تندرا القطب الشمالي إلى الصحراء. تخزّن فائض الطعام وتسترجعه لاحقًا، ومخازنها في خطر دائم من اللصوص — غدافان أخرى، وأنواع أخرى. والطائر الذي يتذكر أين أخفى الطعام، ويتوقع من رآه يخفي، ويعيد إخفاء المخازن حين يُراقَب، يدير أصلًا نوعًا من محاكاة موجهة نحو المستقبل. وتفعل الغدافان كل ذلك.\n\nوتضيف الحياة الاجتماعية ضغطًا. تشكّل الغدافان تحالفات، وتتبع العلاقات، وتتذكر الأفراد — بما فيهم، كما تُظهر أبحاث الغربان، بشر بعينهم — وتتنافس على المكانة والأزواج عبر سنوات. وفي عالم كهذا، القدرة على تأجيل الإشباع والاستعداد لفرص لاحقة ليست فضولًا أكاديميًا. إنها الفرق بين الأكل في فبراير وعدمه.\n\nوثمة قصة دماغ أيضًا. فأدمغة الطيور ليست أدمغة ثدييات صغيرة؛ إنها منظمة بشكل مختلف، بباليوم مهيكل على غير قشرة الرئيسيات الطبقية. ومع ذلك تحزم باليومات الغرابيات الخلايا العصبية بكثافة عالية، فيحتوي دماغ الغراب عددًا من خلايا الدماغ الأمامي العصبية مماثلًا لما لدى رئيسيات أكبر بكثير. فقد وجد التطور، على ما يبدو، أكثر من طريقة لبناء عقل مرن. وتباعد سلالتا الغدافان والرئيسيات قبل مئات ملايين السنين، ووصل كلاهما إلى التخطيط.\n\n## الصحبة التي تحفظها الغدافان {#company}\n\nتاريخ إدراك الحيوان جزئيًا تاريخ تراجع الاستثنائية البشرية. استخدام الأدوات، والتواصل الشبيه باللغة، والتعرّف على الذات، والتعاطف، والتخطيط — ادُّعي كل منها فريدًا لنا، ثم وُجد، بصورة ما، في مكان آخر. وكانت الغدافان مركزية في ذلك التراجع، وهو لائق بطائر يظهر في أساطير من غدافي الذاكرة والفكر النورديين إلى المحتالين عبر تقاليد أمريكا الشمالية. فالناس الذين عاشوا إلى جوار الغدافان اشتبهوا بوضوح في شيء قبل أن تؤكده المختبرات بزمن طويل.\n\nولا شيء من هذا يجعل الغراب إنسانًا مريشًا. فالغدافان تفشل في مهام أخرى، وتدرك العالم بحواس وأولويات مختلفة، وتخطيطها يخدم على الأرجح أغراض الغدافان لا أغراضنا. والنقطة أضيق وأكثر إثارة: فعدة العقل التي ربطناها بأدمغة الرئيسيات الكبيرة — ذاكرة الماضي، والاستعداد للمستقبل، وضبط النفس في الحاضر — ليست الطريق الوحيد إلى تلك القدرات.\n\n## مشاهدة غراب يفكر {#watching}\n\nلمن يقابل الغدافان في البرية — تتقلب في ريح الجبال، تنعق من جرف، تستكشف نزهة بتركيز مقلق — يضيف البحث طبقة إلى اللقاء. فذلك الطائر يتذكر على الأرجح أماكن وأفرادًا ونتائج، وربما يستعد للاحق في ذهنه. اترك له مشكلة، فقد يحلها. واترك له خيارًا بين الآن ولاحقًا، فقد يفاجئك باختيار لاحقًا.\n\nالغدافان في السويد، عُرضت عليها وجبة أو حجر، فاختارت الحجر وانتظرت. ويصعب مشاهدة تلك النتيجة والاستمرار في الاعتقاد أن البصيرة ملكنا وحدنا.\n"
+  }
+}

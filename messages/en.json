@@ -1,0 +1,664 @@
+{
+  "brand": "FaunaTV",
+  "common": {
+    "home": "Home",
+    "backHome": "Back to Home",
+    "retry": "Try Again",
+    "legendCountSuffix": "legends",
+    "documentedLegendCountSuffix": "documented legends"
+  },
+  "nav": {
+    "legends": "Legends",
+    "discover": "Discover",
+    "worlds": "Worlds",
+    "documentaries": "Documentaries",
+    "knowledge": "Knowledge"
+  },
+  "header": {
+    "homeAria": "FaunaTV — Home",
+    "mainNavAria": "Main navigation",
+    "searchAria": "Search the archive",
+    "openMenuAria": "Open menu",
+    "mobileNavAria": "Main menu",
+    "mobileNavLabelAria": "Mobile navigation",
+    "closeMenuAria": "Close menu",
+    "languageAria": "Change site language",
+    "loginAria": "Log in",
+    "profileAria": "Profile"
+  },
+  "footer": {
+    "tagline": "A cinematic, interactive archive documenting the lives and histories of nature's greatest predators and survivors.",
+    "newsletterAria": "Newsletter",
+    "newsletterTitle": "Join the explorers' community",
+    "emailPlaceholder": "Your email...",
+    "emailAria": "Email address",
+    "subscribe": "Subscribe Now",
+    "comingSoon": "Coming soon",
+    "quickLinks": "Quick Links",
+    "homeLink": "Home",
+    "adminLink": "Admin Panel",
+    "languageHeading": "Language",
+    "languageNote": "This site is published in full in both English and Arabic.",
+    "worldsHeading": "Worlds of the Wild",
+    "topLegendsHeading": "Featured Legends",
+    "communityTitle": "Explorers' Community",
+    "communityDescription": "A coming space to share stories and discuss nature's legends with other explorers.",
+    "communityCta": "Be the first to join",
+    "copyright": "All rights reserved. Made with passion to document the greatness of the wild.",
+    "backToTop": "Back to top",
+    "legalHeading": "Transparency",
+    "companyHeading": "About FaunaTV",
+    "companyNavAria": "Primary site links",
+    "companyLinks": {
+      "about": "About Us",
+      "contact": "Contact Us",
+      "privacy": "Privacy Policy"
+    },
+    "legalNavAria": "Legal links",
+    "legalLinks": {
+      "trustCenter": "Trust Center",
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "cookies": "Cookie Policy",
+      "copyright": "Copyright",
+      "dmca": "DMCA Policy"
+    }
+  },
+  "search": {
+    "dialogAria": "Search the archive",
+    "inputAria": "Search the archive",
+    "placeholder": "Search for a legend, category or video...",
+    "close": "Close",
+    "closeAria": "Close search",
+    "resultsCount": "Results",
+    "suggestions": "Suggestions from the archive",
+    "noResults": "No results match \"{query}\". Try another word.",
+    "footerNote": "Coming soon to the archive: long-form articles, and the Ocean Depths world.",
+    "groups": {
+      "legend": "Legends",
+      "category": "Categories",
+      "video": "Videos"
+    },
+    "eyebrow": "Search the archive",
+    "popular": "Popular searches",
+    "clear": "Clear search",
+    "hints": {
+      "navigate": "to navigate",
+      "open": "to open",
+      "close": "to close"
+    }
+  },
+  "breadcrumbs": {
+    "nav": "Breadcrumb"
+  },
+  "hero": {
+    "title": "Where Nature's Legends Live Forever",
+    "subtitle": "True epics of the greatest the wild has ever known — documented by name and date.",
+    "searchPlaceholder": "Search for a legend... lion, tiger, shark, documentary, world...",
+    "exploreCta": "Start Exploring",
+    "documentariesCta": "Watch Documentaries",
+    "eyebrow": "A cinematic archive of the wild's legends",
+    "scrollHint": "Scroll to discover",
+    "marquee": [
+      "Lions",
+      "Tigers",
+      "Sharks",
+      "Wolves",
+      "Elephants",
+      "Eagles",
+      "Bears",
+      "Whales"
+    ]
+  },
+  "home": {
+    "emptyTitle": "The archive is being documented",
+    "emptyMessage": "No legends have been added yet — check back soon to explore the collection.",
+    "legendsShowcase": {
+      "eyebrow": "Heart of the Archive",
+      "title": "Legendary Characters",
+      "subtitle": "The greatest nature has ever documented — by name, by battle, by ending"
+    },
+    "discover": {
+      "eyebrow": "Chapter One",
+      "title": "Discover the Worlds of the Wild",
+      "description": "A mix from every corner of the archive — big cats, birds of prey, reptiles and giants of the wild side by side. Every card is a door to a different story."
+    },
+    "newest": {
+      "eyebrow": "Latest Additions",
+      "title": "Recently Added to the Archive"
+    },
+    "documentaryReel": {
+      "eyebrow": "Film Archive",
+      "title": "Documentary Collection",
+      "subtitle": "Documented films for every legend, in full cinematic quality"
+    },
+    "categoryBanners": {
+      "eyebrow": "Worlds of the Wild",
+      "title": "Choose Your World",
+      "subtitle": "Every world is a gateway to a different lineage of nature's legends"
+    },
+    "featured": {
+      "badge": "Featured",
+      "cta": "Explore the Legend"
+    },
+    "cta": {
+      "eyebrow": "The Archive Keeps Growing",
+      "titleLine1": "Every legend here is a chapter",
+      "titleLine2": "of the wild's true history",
+      "description": "{count} documented legends await whoever discovers their full story.",
+      "exploreCta": "Explore the Legends",
+      "documentariesCta": "Watch Documentaries"
+    },
+    "knowledge": {
+      "eyebrow": "Knowledge Hub",
+      "title": "Wildlife Knowledge Library",
+      "subtitle": "A documented encyclopedia, species comparisons, and major events in wildlife history — built from verified science, never from sensational headlines.",
+      "animals": {
+        "label": "Animal Guide",
+        "lede": "Documented profiles for every species: taxonomy, habitat, behaviour and real measurements — sourced from scientific records.",
+        "cta": "Browse the Encyclopedia"
+      },
+      "compare": {
+        "label": "Animal Comparisons",
+        "lede": "Head-to-head wildlife comparisons organised around documented measurements, revealing the real differences without manufactured drama.",
+        "cta": "See the Comparisons"
+      },
+      "events": {
+        "label": "Famous Wildlife Events",
+        "lede": "Documented moments that shaped how science and the public understand wildlife — by date, place and impact.",
+        "cta": "Explore the Events"
+      },
+      "ocean": {
+        "label": "The Ocean World",
+        "lede": "Everything documented below the waterline — legends, species, events and long reads — as one descent from the surface to the floor.",
+        "cta": "Begin the Descent"
+      }
+    }
+  },
+  "shelfRow": {
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "videoCard": {
+    "liveNow": "Now Playing"
+  },
+  "legendPage": {
+    "loadErrorTitle": "Couldn't load this legend",
+    "loadErrorMessage": "An error occurred while connecting to the archive: {message}",
+    "notFoundTitle": "Legend not found",
+    "notFoundMessage": "We couldn't find this legend in the archive. It may not be documented yet, or the link may be incorrect.",
+    "watchDocumentary": "Watch the Documentary",
+    "readFullStory": "Read the Full Story",
+    "story": {
+      "eyebrow": "The Full Story",
+      "chapterOf": "Chapter {index} of {total}"
+    },
+    "gallery": {
+      "eyebrow": "Photo Gallery"
+    },
+    "theatre": {
+      "eyebrow": "Documentary Archive",
+      "enterFullscreen": "Fullscreen",
+      "exitFullscreen": "Exit Fullscreen",
+      "unavailable": "This film is not available to play right now.",
+      "fileFailed": "This file could not be played in your browser.",
+      "openDirect": "Open the file directly",
+      "quality": "Quality",
+      "qualityAuto": "Auto",
+      "qualityAutoAt": "Auto ({label})",
+      "audioEnglishOnly": "English audio only",
+      "audioEnglishOnlyAria": "This film has English audio only"
+    },
+    "timeline": {
+      "eyebrow": "Timeline",
+      "heading": "Unforgettable Milestones"
+    },
+    "related": {
+      "eyebrow": "Keep Exploring",
+      "title": "Related Legends",
+      "subtitle": "From this legend's own world first, then the rest of the archive"
+    }
+  },
+  "worldPage": {
+    "notFoundTitle": "This world doesn't exist",
+    "notFoundMessage": "The link may have changed, or this world hasn't been documented in the archive yet.",
+    "eyebrow": "A World of the Wild",
+    "description": "A complete cinematic documentation of the greatest legends this wild has ever known — in image and true story.",
+    "introEyebrow": "The Full Collection",
+    "introTitle": "Every Legend in This World",
+    "introSubtitle": "A visual journey through every documented story in this world — one legend at a time.",
+    "stats": {
+      "legends": "documented story",
+      "documentaries": "documentary film",
+      "events": "historical event"
+    },
+    "storiesEyebrow": "Guide to this world",
+    "storiesTitle": "The documented stories in this world",
+    "storiesSubtitle": "A summary of every story in this world — what sets each one apart, before you open its full file.",
+    "readStory": "Read the full story"
+  },
+  "notFound": {
+    "eyebrow": "404 error",
+    "title": "Page not found",
+    "body": "This page doesn't exist, or it has been removed. The link may have changed, or the content may have moved elsewhere.",
+    "suggestionsHeading": "Or explore these instead",
+    "cta": "Back to home"
+  },
+  "errorPage": {
+    "title": "Something went wrong",
+    "body": "We're sorry about that. Our team gets notified about issues like this — you can try again or head back home.",
+    "retry": "Try again",
+    "home": "Back to home"
+  },
+  "contentUnavailable": {
+    "title": "This content is being updated",
+    "body": "We're refreshing this section and it will be back in a few minutes. In the meantime, the articles and the animal encyclopedia are a good place to explore.",
+    "home": "Back to home",
+    "browse": "Browse articles"
+  },
+  "pageTitles": {
+    "login": "Log In",
+    "register": "Create Account",
+    "profile": "Profile",
+    "forgotPassword": "Reset Your Password",
+    "resetPassword": "Set a New Password"
+  },
+  "legal": {
+    "hubEyebrow": "Trust Center",
+    "hubTitle": "Transparency & policies",
+    "hubSubtitle": "Everything governing your relationship with FaunaTV in one place: the agreement, what we do with your data, your rights, and the standards we make the content to.",
+    "breadcrumb": "Legal",
+    "tocLabel": "On this page",
+    "updatedLabel": "Last updated",
+    "lastReviewed": "Policies last reviewed",
+    "documentCount": "{n, plural, one {{n} document} other {{n} documents}}",
+    "relatedEyebrow": "Read next",
+    "relatedTitle": "Related documents",
+    "backToHub": "All policies",
+    "readDocument": "Read document",
+    "contactEyebrow": "Get in touch",
+    "contactTitle": "Not finding what you need?",
+    "contactSubtitle": "Write to the team that handles it. Every category of request has a published response time.",
+    "responseLabel": "Response time",
+    "summaryLabel": "In summary",
+    "filterPlaceholder": "Search policies… privacy, cancellation, copyright",
+    "filterAria": "Filter policies",
+    "filterNoResults": "No policy matches your search. Try another term, or write to us directly.",
+    "filterCount": "{n, plural, =1 {1 document} other {{n} documents}}"
+  },
+  "aboutPage": {
+    "eyebrow": "About us",
+    "title": "An archive that documents wild legends",
+    "lede": "FaunaTV is a bilingual digital archive documenting the lives of the wild's best-known animals by name, date and source — not general summaries of a species, but the stories of particular individuals who lived and left a recorded trace.",
+    "sections": [
+      {
+        "title": "What we make",
+        "body": "Every legend in the archive gets a full page: a story written chapter by chapter, a timeline of events with their dates, a concise fact card, and whatever documentary film relates to it. The aim is that you leave the page knowing the whole story, not its opening."
+      },
+      {
+        "title": "How the content is made",
+        "body": "We work from published documentation, field reporting and documentary film, then write it in both Arabic and English. Where AI assists with translation or editing we say so plainly in our AI policy, and the final editorial decision stays human."
+      },
+      {
+        "title": "Entirely free",
+        "body": "The whole archive is free and funded by advertising alone. Every legend — its complete chapters, timeline and films — along with the encyclopedia, comparisons, events and articles, is available to every visitor with no subscription, no account and no payment. We sell no subscriptions and no content, and we ask for no card details."
+      },
+      {
+        "title": "Where we operate",
+        "body": "We work from Alexandria, in the Arab Republic of Egypt. The site is published in Arabic and English, and we are reachable by email alone."
+      }
+    ],
+    "editorialTitle": "Who edits this archive?",
+    "editorialBody": "Articles and species files are researched and edited by the FaunaTV editorial team in Alexandria, Egypt. We work from published documentation, field reporting and documentary film, list each article's sources at its end, and separate documented measurement from estimate. Where AI assists with translation or editing we disclose it in our AI policy, and the final editorial decision stays human. Corrections are welcome through the contact page and are recorded when made.",
+    "ctaTitle": "A question, or something to tell us?",
+    "ctaBody": "The contact page carries our address and the mailbox for each category of request — each with the response time we commit to.",
+    "ctaPrimary": "Contact us",
+    "ctaSecondary": "Explore the archive"
+  },
+  "contactPage": {
+    "eyebrow": "Contact us",
+    "title": "Reach us directly",
+    "subtitle": "Every kind of request has its own address and a published response time. If you are not sure where to write, use the general address and we will route it to the right team.",
+    "addressLabel": "Address",
+    "emailLabel": "Email",
+    "emailNote": "The general address, for anything that does not fall into a specific category.",
+    "mapLabel": "Place of business",
+    "responseTitle": "When we reply",
+    "responseBody": "We commit to a published response time for each kind of request; it is stated beside every address in the list below. Business days are the official working days of the Arab Republic of Egypt."
+  },
+  "consent": {
+    "bannerAria": "Cookie notice",
+    "bannerTitle": "Advertising and cookies",
+    "bannerBody": "Free content on FaunaTV is funded by advertising. We set no tracking cookie of our own, and advertising cookies are not set unless you accept.",
+    "acceptAll": "Accept",
+    "rejectAll": "No advertising cookies",
+    "managePreferences": "Detailed options",
+    "dialogTitle": "Cookie preferences",
+    "dialogIntro": "Choose what you allow. You can change your decision at any time from the footer of any page, and it takes effect immediately.",
+    "dialogClose": "Close",
+    "alwaysOn": "Always required",
+    "essentialTitle": "Essential",
+    "essentialBody": "Signing in, your language preference, and remembering this decision. The platform does not work without them and they cannot be switched off.",
+    "analyticsTitle": "Measurement",
+    "analyticsBody": "A session identifier erased when you close the tab, telling us which parts of the archive are actually read. No cookies and no tracking between visits.",
+    "advertisingTitle": "Advertising",
+    "advertisingBody": "Cookies from Google that allow more relevant advertising and measurement of its performance. Refusing blocks no content — ads remain, but non-personalised.",
+    "savePreferences": "Save preferences",
+    "readPolicy": "Read the Cookie Policy",
+    "footerButton": "Cookie preferences",
+    "statusGranted": "Personalised ads enabled",
+    "statusDenied": "Personalised ads off"
+  },
+  "heroStats": {
+    "legends": "legends",
+    "documentaries": "documentary films",
+    "worlds": "worlds"
+  },
+  "categoryPage": {
+    "eyebrow": "Section",
+    "premiumEyebrow": "Premium section",
+    "itemCount": "{n, plural, =1 {1 item} other {{count} items}}",
+    "emptyTitle": "Nothing in this section yet",
+    "emptyBody": "We're adding content. Check back soon.",
+    "backToHome": "Back to home",
+    "seeAll": "See all",
+    "lockedNote": "This section's content is available to Premium members."
+  },
+  "legalConsent": {
+    "registerLead": "By creating an account, I agree to the",
+    "docs": {
+      "terms": "Terms of Use",
+      "privacy": "Privacy Policy"
+    },
+    "separator": " and the ",
+    "suffix": ".",
+    "required": "You must accept the terms before continuing."
+  },
+  "auth": {
+    "login": {
+      "title": "Log In",
+      "subtitle": "Enter your personal archive and continue your journey among the legends.",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Log In",
+      "submitting": "Logging in...",
+      "successTitle": "Signed in successfully",
+      "successMessage": "Taking you to your profile...",
+      "goToProfile": "Go to my profile",
+      "forgotPassword": "Forgot your password?",
+      "noAccount": "Don't have an account?",
+      "registerLink": "Create a new account"
+    },
+    "register": {
+      "title": "Create an Account",
+      "subtitle": "Join the community of wild legends explorers.",
+      "fullNameLabel": "Full Name",
+      "dateOfBirthLabel": "Date of Birth",
+      "emailLabel": "Email",
+      "passwordLabel": "Password",
+      "submit": "Create Account",
+      "submitting": "Creating account...",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Log in",
+      "checkEmailTitle": "Check your email",
+      "checkEmailMessage": "We sent a confirmation link to your email to finish creating your account.",
+      "createdBanner": "Account created successfully — welcome!",
+      "createdConfirmBanner": "Account created — check your email to activate it."
+    },
+    "forgotPassword": {
+      "title": "Reset Password",
+      "subtitle": "Enter your email and we'll send you a link to reset your password.",
+      "emailLabel": "Email",
+      "submit": "Send Reset Link",
+      "submitting": "Sending...",
+      "sentTitle": "Sent",
+      "sentMessage": "Check your email for the reset link.",
+      "backToLogin": "Back to login"
+    },
+    "resetPassword": {
+      "title": "Set a New Password",
+      "subtitle": "Choose a new password for your account.",
+      "newPasswordLabel": "New Password",
+      "submit": "Update Password",
+      "submitting": "Updating...",
+      "successTitle": "Successfully updated",
+      "successMessage": "Your password has been updated — you can now log in.",
+      "goToLogin": "Go to login"
+    },
+    "errors": {
+      "generic": "An unexpected error occurred. Please try again.",
+      "invalidCredentials": "Incorrect email or password.",
+      "required": "This field is required.",
+      "invalidEmail": "Enter a valid email address.",
+      "passwordTooShort": "Your password must be at least 8 characters."
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "joinedOn": "Member since {date}",
+    "signInPrompt": "Log in to view your profile and stats.",
+    "signInCta": "Log In",
+    "logout": "Log Out",
+    "stats": {
+      "legendsViewed": "Legends Viewed",
+      "storiesRead": "Chapters Read",
+      "videosWatched": "Videos Watched"
+    },
+    "activity": {
+      "readingTitle": "Reading Activity",
+      "watchingTitle": "Watch Activity",
+      "empty": "No activity yet."
+    }
+  },
+  "knowledge": {
+    "animalsEyebrow": "Encyclopedia",
+    "animalsTitle": "Animal Guide",
+    "animalsLede": "Scientifically documented species profiles: taxonomy, habitat, behaviour and verified measurements — no fabricated numbers.",
+    "animalsEmpty": "No animal profiles published yet.",
+    "animalGroupAll": "All groups",
+    "scientificNameLabel": "Scientific name",
+    "taxonomyHeading": "Taxonomy",
+    "weightLabel": "Weight",
+    "lengthLabel": "Length",
+    "heightLabel": "Height",
+    "lifespanLabel": "Lifespan",
+    "speedLabel": "Max. documented speed",
+    "biteForceLabel": "Bite force",
+    "conservationStatusLabel": "Conservation status",
+    "habitatHeading": "Habitat & distribution",
+    "dietHeading": "Diet & hunting",
+    "threatsHeading": "Predators & threats",
+    "defensesHeading": "Defense mechanisms",
+    "sensesHeading": "Senses & abilities",
+    "reproductionHeading": "Reproduction & social behaviour",
+    "factsHeading": "Interesting facts",
+    "unknownValue": "Not documented",
+    "watchOnFaunaTv": "Watch on Fauna TV",
+    "compareEyebrow": "Comparisons",
+    "compareTitle": "Animal Comparisons",
+    "compareLede": "Factual comparisons between related species, built from documented measurements rather than fabricated winners.",
+    "compareEmpty": "No comparisons published yet.",
+    "compareVs": "vs",
+    "keyDifferencesHeading": "Key differences",
+    "similaritiesHeading": "Similarities",
+    "eventsEyebrow": "Events",
+    "eventsTitle": "Famous Wildlife Events",
+    "eventsLede": "Documented events that became part of wildlife's scientific and popular history.",
+    "eventsEmpty": "No events published yet.",
+    "eventLocationLabel": "Location",
+    "eventDateLabel": "Date",
+    "eventTimelineHeading": "Timeline",
+    "legendsEyebrow": "Legends",
+    "legendsTitle": "Wildlife Legends",
+    "legendsLede": "The stories Fauna TV tells, documented in full — fact separated clearly from legend.",
+    "legendsEmpty": "No legends published yet.",
+    "extinctEyebrow": "Extinct",
+    "extinctTitle": "Extinct Animals",
+    "extinctLede": "Species that have vanished from the Earth for good, with the documented story of their loss.",
+    "extinctEmpty": "No extinct species published yet.",
+    "extinctSpeciesLabel": "Extinct",
+    "endangeredEyebrow": "Endangered",
+    "endangeredTitle": "Endangered Animals",
+    "endangeredLede": "Species that survive today but whose future hangs in the balance as their numbers fall.",
+    "endangeredEmpty": "No endangered species published yet.",
+    "endangeredSpeciesLabel": "Threatened",
+    "relatedAnimalsHeading": "Related Animals",
+    "relatedArticlesHeading": "Related Articles",
+    "relatedEventsHeading": "Related Events",
+    "relatedLegendsHeading": "Related Legends",
+    "relatedComparisonsHeading": "Related Comparisons"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Articles & investigations",
+    "lede": "Long reads about wildlife, about the legends this archive documents, and about the world they lived in.",
+    "empty": "No articles published yet.",
+    "emptyTag": "No articles under this tag.",
+    "unavailable": "The blog could not be loaded right now. Please try again shortly.",
+    "previous": "Previous",
+    "next": "Next",
+    "pageStatus": "Page {page} of {total}",
+    "pageSuffix": "Page {page}",
+    "tagHeading": "Tag",
+    "backToBlog": "All articles",
+    "keyTakeawaysHeading": "Key takeaways",
+    "faqHeading": "Frequently asked questions",
+    "relatedHeading": "Related reading",
+    "sourcesHeading": "Sources",
+    "imageCreditPrefix": "Image:",
+    "tagsHeading": "Tags",
+    "bylinePrefix": "Researched and edited by",
+    "bylineName": "the FaunaTV editorial team",
+    "bylineNote": "Every article is built from the published sources listed at its end and passes an editorial review before publication. If you spot an error, write to us and we will correct it and record the correction.",
+    "editorialPolicyLink": "Our editorial and corrections policy"
+  },
+  "ocean": {
+    "eyebrow": "The Ocean World",
+    "title": "The Ocean",
+    "tagline": "Seventy percent of the planet. Less than a quarter of it mapped.",
+    "lede": "Everything FaunaTV has documented below the waterline, arranged the way it is actually seen: descending. From the light that reaches the first few metres to the permanent dark on the floor.",
+    "description": "The ocean section of FaunaTV: documented marine legends, species files, confrontations, events, extinct and endangered species, and long reads — as one descent from the surface to the floor.",
+    "scrollCue": "Descend",
+    "depthMeterAria": "Depth indicator",
+    "depthUnit": "m",
+    "surfaceDepth": "Surface",
+    "stats": {
+      "legends": "marine legends",
+      "species": "species files",
+      "records": "documented records",
+      "worlds": "marine worlds"
+    },
+    "zones": {
+      "surface": "Surface",
+      "sunlight": "Sunlight Zone",
+      "twilight": "Twilight Zone",
+      "midnight": "Midnight Zone",
+      "abyss": "The Abyss",
+      "ascent": "The Ascent"
+    },
+    "legends": {
+      "eyebrow": "Sunlight Zone · 0–200 m",
+      "title": "Where the light still reaches",
+      "lede": "The layer that carries most of the life anyone has seen. This is where the archive's ocean legends begin.",
+      "cta": "All ocean legends",
+      "empty": "No marine legends published yet."
+    },
+    "worlds": {
+      "eyebrow": "Currents",
+      "title": "Worlds under the water",
+      "lede": "Whole collections built around the sea — each one with its own way in.",
+      "countSuffix": "legends"
+    },
+    "species": {
+      "eyebrow": "Twilight Zone · 200–1,000 m",
+      "title": "Who lives in the water column",
+      "lede": "Species files built on documented measurements: taxonomy, habitat and behaviour, with no invented figures.",
+      "cta": "The full encyclopedia",
+      "empty": "No marine species files published yet.",
+      "clades": {
+        "cetaceans": "Whales & Dolphins",
+        "sharks": "Sharks & Rays",
+        "mammals": "Sea Mammals",
+        "invertebrates": "Invertebrates",
+        "seabirds": "Seabirds",
+        "reptiles": "Sea Reptiles",
+        "fish": "Fish"
+      },
+      "statusAria": "Conservation status"
+    },
+    "duels": {
+      "eyebrow": "Midnight Zone · 1,000–4,000 m",
+      "title": "Confrontations",
+      "lede": "Comparisons built on real measurements rather than invented win records — and the most interesting are the ones where the sea meets everything outside it.",
+      "cta": "All comparisons",
+      "versus": "vs"
+    },
+    "events": {
+      "eyebrow": "The Record",
+      "title": "What actually happened",
+      "lede": "Documented marine events — with their dates, their locations and their sources.",
+      "cta": "All events"
+    },
+    "abyss": {
+      "eyebrow": "The Abyss · 4,000 m and below",
+      "title": "What was lost, and what nearly is",
+      "lede": "The deepest point on the page carries its heaviest material: marine species that are gone for good, and others still here but barely.",
+      "extinctHeading": "Gone",
+      "extinctCta": "All extinct species",
+      "endangeredHeading": "Still here",
+      "endangeredCta": "All endangered species"
+    },
+    "dispatches": {
+      "eyebrow": "The Ascent",
+      "title": "Reading from the sea",
+      "lede": "Investigations and long reads to take with you on the way back up.",
+      "cta": "All articles"
+    },
+    "archive": {
+      "eyebrow": "The Ocean Archive",
+      "lede": "Everything marine in FaunaTV in one place — the legends, the species, the confrontations, the record and the reading.",
+      "open": "Open the file",
+      "openStage": "Watch the legend",
+      "featuredEyebrow": "The Front",
+      "railEyebrow": "Selected",
+      "featuredTitle": "The best of the deep",
+      "featuredLede": "The work the editors chose to open this section with — shown at full size rather than shrunk into a grid.",
+      "allEyebrow": "The Full Archive",
+      "allTitle": "Every ocean legend",
+      "allLede": "The rest of the marine record, newest first.",
+      "speciesEyebrow": "Species Register",
+      "speciesTitle": "Who lives in these waters",
+      "speciesLede": "Marine species files built on documented measurements — taxonomy, habitat and behaviour, with no invented figures.",
+      "duelsEyebrow": "Face to Face",
+      "duelsTitle": "Where the sea meets everything else",
+      "duelsLede": "Comparisons built on real measurements rather than invented win records.",
+      "eventsEyebrow": "The Record",
+      "eventsTitle": "What actually happened at sea",
+      "eventsLede": "Documented marine events, with their dates, their locations and their sources.",
+      "abyssEyebrow": "The Abyss",
+      "abyssTitle": "What was lost, and what nearly is",
+      "abyssLede": "Marine species gone for good, and others still here but barely.",
+      "readingEyebrow": "Reading",
+      "readingTitle": "Investigations from the sea",
+      "readingLede": "Long reads about the ocean and what lives in it.",
+      "worldsEyebrow": "Worlds",
+      "worldsTitle": "Entire marine collections",
+      "gone": "Extinct",
+      "read": "Read",
+      "riskLabel": "Risk level",
+      "iucn": {
+        "LC": "Least Concern",
+        "NT": "Near Threatened",
+        "VU": "Vulnerable",
+        "EN": "Endangered",
+        "CR": "Critically Endangered",
+        "EW": "Extinct in the Wild",
+        "EX": "Extinct",
+        "DD": "Data Deficient",
+        "NE": "Not Evaluated"
+      }
+    },
+    "sectionUnavailable": "This section could not be loaded right now.",
+    "readingMinutes": "{n} min read"
+  }
+}

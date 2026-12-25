@@ -1,0 +1,47 @@
+{
+  "slug": "coyote-vs-gray-wolf",
+  "animalASlug": "coyote",
+  "animalBSlug": "gray-wolf",
+  "imageQueries": [
+    "coyote and gray wolf comparison",
+    "Canis latrans Canis lupus",
+    "canid size comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Canis latrans and Canis lupus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Coyote vs Gray Wolf",
+    "slug": "coyote-vs-gray-wolf",
+    "summary": "The two most familiar large canids of North America — one a smaller, adaptable opportunist that thrives alongside humans, the other a much larger pack hunter with a complex social structure.",
+    "keyDifferences": "The gray wolf is considerably larger, with a weight range of about 23–60 kg and a body length up to 1.6 metres, while the coyote reaches only about 7–21 kg and 1 metre. The wolf has a broad head, thick neck and legs built for long-distance pursuit and taking down large prey such as elk and moose, while the coyote is sleeker and lighter, adapted for hunting small mammals and scavenging. Wolves hunt cooperatively in tight family packs, while coyotes are flexible, often living alone, in pairs or in small loose groups, and are famous for expanding their range into cities and suburbs.",
+    "similarities": "Both belong to the genus Canis, both are highly intelligent with keen senses of smell and hearing, and both communicate using howls, barks and body language to keep families and packs in contact.",
+    "body": "The coyote and gray wolf are close relatives that share much of their North American range, but they are very different animals. The gray wolf is a formidable pack hunter that was once widespread across the Northern Hemisphere, and its recovery and recolonisation of parts of its former range has been a major conservation story. The coyote is a smaller, more flexible survivor, one of the few large carnivores to have actually expanded its range as human settlement grew, now thriving in grasslands, forests, mountains and many cities. Historically wolves suppressed coyotes in many areas, but as wolf numbers have fluctuated, coyotes have filled the gaps. Both are classified as Least Concern, though wolves remain under pressure in some regions, and the two species can even hybridise where their ranges meet.",
+    "seoTitle": "Coyote vs Gray Wolf: Pack Hunter vs Urban Survivor",
+    "seoDescription": "A factual coyote vs gray wolf comparison: giant pack hunter versus smaller adaptable generalist — no fabricated winner.",
+    "keywords": [
+      "coyote vs gray wolf",
+      "canid comparison",
+      "wolf coyote difference"
+    ],
+    "imageAlt": "A coyote and a gray wolf shown side by side"
+  },
+  "ar": {
+    "title": "القيوط مقابل الذئب الرمادي",
+    "slug": "coyote-vs-gray-wolf",
+    "summary": "أشهر كلبيين كبيرين في أمريكا الشمالية — أحدهما انتهازي أصغر قابل للتكيف يزدهر بجانب البشر، والآخر صياد قطيع أكبر بكثير ببنية اجتماعية معقدة.",
+    "keyDifferences": "الذئب الرمادي أكبر كثيرًا، بنطاق وزن يبلغ نحو 23–60 كجم وطول جسم يصل إلى 1.6 متر، بينما يصل القيوط إلى نحو 7–21 كجم ومتر واحد. للذئب رأس عريض ورقبة سميكة وأرجل بنيت للمطاردة الطويلة وإسقاط الفرائس الكبيرة كالأيائل والموظ، بينما القيوط أنحف وأخف، متكيّف لصيد الثدييات الصغيرة والقصد. تصطاد الذئاب تعاونيًا في قطعان عائلية متماسكة، بينما القيوط مرن، يعيش غالبًا منفردًا أو أزواجًا أو في مجموعات صغيرة فضفاضة، ومشهور بتوسيع مداه إلى المدن والضواحي.",
+    "similarities": "كلاهما عضو في جنس الكلبيات، وكلاهما ذكي بشدة بحاستي شم وسمع حادتين، وكلاهما يتواصل بالعواء والنباح ولغة الجسد لإبقاء العائلات والقطعان على اتصال.",
+    "body": "القيوط والذئب الرمادي قريبان يشتركان في معظم مداهما في أمريكا الشمالية، لكنهما حيوانان مختلفان جدًا. الذئب الرمادي صياد قطيع هائل كان واسع الانتشار عبر نصف الكرة الشمالي، وكان تعافيه وإعادة استيطانه أجزاء من مداه السابق قصة حفظ كبرى. القيوط ناجٍ أصغر وأكثر مرونة، أحد اللواحم الكبيرة القليلة التي وسّعت مداها فعليًا كلما نما الاستيطان البشري، ويزدهر الآن في الأراضي العشبية والغابات والجبال ومدن كثيرة. تاريخيًا كبحت الذئاب أعداد القيوط في مناطق كثيرة، لكن مع تذبذب أعداد الذئاب ملأ القيوط الفراغات. كلاهما مصنف «أقل خطورة»، رغم بقاء الذئاب تحت ضغط في بعض المناطق، ويمكن للنوعين أن يتهجنا حيث يلتقي مداهما.",
+    "seoTitle": "القيوط مقابل الذئب الرمادي: صياد القطيع مقابل الناجي الحضري",
+    "seoDescription": "مقارنة واقعية بين القيوط والذئب الرمادي: صياد القطيع العملاق مقابل العمومي الأصغر القابل للتكيف — دون فائز مختلق.",
+    "keywords": [
+      "القيوط مقابل الذئب الرمادي",
+      "مقارنة الكلبيات"
+    ],
+    "imageAlt": "قيوط وذئب رمادي معروضان جنبًا إلى جنب"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "key": "dolphin-sleep",
+  "category": "marine",
+  "tags": [
+    "animal-intelligence",
+    "communication",
+    "social-structure"
+  ],
+  "imageQueries": [
+    "bottlenose dolphin swimming",
+    "dolphin mother calf underwater",
+    "dolphins ocean surface"
+  ],
+  "sources": [
+    {
+      "title": "Unihemispheric slow-wave sleep in dolphins",
+      "publisher": "EEG research by Mukhametov, Lyamin and colleagues",
+      "note": "Electrical recordings showed one cerebral hemisphere in slow-wave sleep while the other remained in a waking pattern, alternating sides."
+    },
+    {
+      "title": "Dolphin continuous auditory vigilance during sleep",
+      "publisher": "Sleep research by Ridgway and colleagues",
+      "note": "Dolphins responded to sounds and performed a learned task over days while showing unihemispheric sleep patterns."
+    },
+    {
+      "title": "Mother and calf behaviour after birth in bottlenose dolphins",
+      "publisher": "Peer-reviewed cetacean behaviour literature (Lyamin and colleagues)",
+      "note": "Reports that mothers and newborn calves swim almost continuously in the first weeks, with little conventional rest."
+    }
+  ],
+  "en": {
+    "title": "How Dolphins Sleep: Half a Brain at a Time, One Eye Open",
+    "slug": "dolphin-sleep",
+    "imageAlt": "A bottlenose dolphin swimming slowly near the surface with one eye visible",
+    "excerpt": "A dolphin must surface to breathe, so it cannot simply switch off. Instead it sleeps with one half of its brain at a time — an arrangement that sounds impossible until you see the brain-wave recordings.",
+    "seoTitle": "How Dolphins Sleep: Half a Brain at a Time",
+    "seoDescription": "Dolphins sleep with one brain hemisphere at a time so they can keep swimming and breathing. How unihemispheric sleep works, and what remains unknown.",
+    "ogTitle": "How Dolphins Sleep With Half a Brain",
+    "ogDescription": "One hemisphere rests, the other keeps the dolphin swimming, breathing, and watching. The science of unihemispheric sleep, and its open questions.",
+    "keywords": [
+      "how dolphins sleep",
+      "unihemispheric sleep",
+      "dolphin sleep half brain",
+      "dolphin one eye open",
+      "cetacean sleep",
+      "dolphin mother calf sleep"
+    ],
+    "keyTakeaways": [
+      "Dolphins breathe voluntarily, so deep whole-brain sleep of the land-mammal kind would be dangerous at sea.",
+      "EEG recordings show one hemisphere in slow-wave sleep while the other shows a waking pattern, with the sides alternating.",
+      "The eye opposite the sleeping hemisphere is typically closed; the open eye watches the surroundings and companions.",
+      "Dolphins can remain responsive to sounds and even perform learned tasks while in this state.",
+      "Newborn calves and their mothers reportedly swim almost continuously for the first weeks, with little obvious rest.",
+      "Whether dolphins experience REM sleep and dreaming as land mammals do remains unresolved."
+    ],
+    "faq": [
+      {
+        "question": "Do dolphins really sleep with half their brain?",
+        "answer": "Yes, in a specific sense. Brain-wave recordings show slow-wave sleep in one cerebral hemisphere while the other remains in a waking pattern, and the two sides take turns. It is called unihemispheric slow-wave sleep, and it lets the dolphin keep swimming and surfacing to breathe."
+      },
+      {
+        "question": "Why can't dolphins sleep like humans?",
+        "answer": "Dolphins breathe voluntarily: each breath requires a conscious trip to the surface. Sleeping with the whole brain deeply offline, as land mammals do, would risk drowning. Half-brain sleep keeps enough control online for breathing, swimming, and watching for danger."
+      },
+      {
+        "question": "Do dolphins dream?",
+        "answer": "Nobody knows. REM sleep, the stage most associated with vivid dreaming in land mammals, has not been clearly and consistently demonstrated in dolphins, and researchers disagree about whether a brief or modified form exists. Any claim about dolphin dreams goes beyond the evidence."
+      },
+      {
+        "question": "How do baby dolphins sleep?",
+        "answer": "Observations suggest newborn calves and their mothers swim almost continuously during the first weeks of life, with little of the still, floating rest seen in adults. Calves may rest in brief bouts while swimming alongside their mothers, but the details are still being worked out."
+      }
+    ],
+    "markdown": "Every breath a dolphin takes is a decision. Unlike you, it does not breathe automatically in its sleep; it must rise to the surface, open its blowhole, exhale, inhale, and dive again, thousands of times a day. Which raises an obvious problem: how does an animal that must consciously breathe ever sleep at all?\n\nThe answer, confirmed by electrodes recording the electrical activity of the dolphin brain, is one of the strangest arrangements in mammal biology. A dolphin sleeps with one half of its brain at a time.\n\n## The breathing problem {#breathing}\n\nLand mammals returned to the sea more than fifty million years ago in the dolphin's lineage, and they took a mammalian brain with them — one built for sleep that takes the whole brain offline in cycles. But the sea imposes a condition the land does not: the air is up there, and reaching it is work.\n\nA dolphin that fell into deep, whole-brain sleep and stopped surfacing would drown. Natural selection had to solve sleep and breathing together, and the solution it found was to divide the job between the two cerebral hemispheres.\n\nIt is worth pausing on how complete the voluntary control is. A dolphin's blowhole is closed by default and opened by muscular effort. Breathing is not a background process that sleep can simply borrow; it is a behaviour, and some part of the animal must remain on duty to perform it.\n\n## One hemisphere asleep, one awake {#unihemispheric}\n\nResearchers including Lev Mukhametov and Oleg Lyamin recorded EEGs from dolphins and found a pattern with no real equivalent in land mammals. For periods at a time, one hemisphere showed the large, slow waves characteristic of deep slow-wave sleep, while the other hemisphere showed the faster, desynchronised pattern of wakefulness. Then, after a while, the sides swapped.\n\nThis is unihemispheric slow-wave sleep, and dolphins are its best-known practitioners. Seals can do something similar, and some birds sleep this way too, particularly when migrating or watching for predators. But in dolphins it appears to be the normal, default way of sleeping, not an emergency measure.\n\nThe behaviour matches the brain waves. A sleeping dolphin often swims slowly, sometimes in a group, sometimes floating near the surface. One eye is typically closed — the eye connected mainly to the sleeping hemisphere — while the other remains open, watching companions and the surroundings. A dolphin resting beside a partner may keep the open eye turned toward that partner, a detail that has charmed researchers and should still be reported as observation rather than proof of affection.\n\n## Awake enough to answer {#vigilance}\n\nHow asleep is a half-asleep dolphin? Experiments associated with Sam Ridgway and colleagues tested dolphins trained to respond to sounds. The animals could maintain responsiveness over long periods — in one much-cited line of work, for days — while their brain recordings showed the alternating hemispheric pattern.\n\nIn other words, the waking hemisphere is not merely keeping the body afloat. It can process sound, recognise a signal that matters, and produce a learned response, while the other half of the brain is in slow-wave sleep. The dolphin is, functionally, both resting and on watch.\n\nThat division also serves predator avoidance. A group of dolphins resting with half their brains alert, eyes open on alternating sides, is a hard group to surprise. In the open ocean, where sharks are a genuine risk and there is nowhere to hide, sleeping lightly and in company is not paranoia; it is arithmetic.\n\nThere are limits, of course. Dolphins deprived of rest show the costs of sleep loss like other mammals, and they do take more total rest in safe conditions, including logging at the surface — floating motionless like a log, though still surfacing to breathe. The half-brain system is flexible, not a licence to never rest.\n\n## Mothers and calves who barely stop {#calves}\n\nThe most startling chapter concerns newborns. Observations reported by Lyamin and colleagues found that bottlenose dolphin mothers and their calves swim almost continuously during the first weeks after birth, with little or none of the still, floating rest adults take. The calf surfaces frequently, stays close, and keeps moving; the mother does the same.\n\nWhy would that be? A newborn calf is vulnerable, buoyant in ways it has not learned to manage, and needs to surface often. Continuous swimming may help with temperature, with staying beside the mother, and with avoiding predators. It may also be that calves obtain sleep in brief bouts while swimming, in a form observers cannot easily see.\n\nThe honest summary is that the behaviour is documented better than its explanation. Something in the first weeks of a dolphin's life apparently makes conventional rest rare, for mother and calf alike, and both seem to tolerate it in a way that would break a human parent. Whether the calf's brain is sleeping in slices during that swimming is a question researchers are still working on.\n\n## Do dolphins dream? {#rem}\n\nIn land mammals, sleep cycles between slow-wave sleep and REM sleep, the stage of rapid eye movements, muscle paralysis, and most vivid dreaming. Muscle paralysis in the open sea would be a serious liability for an animal that must swim and breathe, and researchers have accordingly struggled to find clear, consistent REM sleep in dolphins.\n\nSome studies report brief episodes that might be REM-like; others find none. The fairest statement is that classic REM sleep has not been convincingly demonstrated in dolphins, and whether they dream — in any sense we would recognise — is unknown. It is tempting to imagine a dolphin dreaming with half a brain. Temptation is not evidence.\n\nThat gap is scientifically interesting in itself. If a mammal can live, learn, and remember without obvious REM sleep, then whatever REM does for land mammals may be achievable another way, or may matter less universally than once assumed. Dolphins are, among other things, an experiment evolution ran on the necessity of dreaming.\n\n## A different way to be a mammal {#why}\n\nDolphin sleep is a reminder that the familiar mammalian pattern — whole brain off, body still, dreams in the dark — is one solution, not a law. Given a different problem, the same basic brain produced a rotating watch system: half resting, half swimming, one eye open, for a lifetime.\n\nThere is something quietly moving in that arrangement, and also something instructive. We tend to picture sleep as surrender. The dolphin treats it as a shift change. Somewhere in the ocean tonight, dolphins are moving slowly through dark water, half awake and half asleep, surfacing to breathe under stars half of them are watching.\n\nThat is not a lesser kind of sleep. It is sleep redesigned by the sea, and it has worked for tens of millions of years.\n"
+  },
+  "ar": {
+    "title": "كيف تنام الدلافين: نصف دماغ في كل مرة وعين مفتوحة",
+    "slug": "dolphin-sleep",
+    "imageAlt": "دلفين قاروري الأنف يسبح ببطء قرب السطح وعينه ظاهرة",
+    "excerpt": "يجب أن يصعد الدلفين إلى السطح ليتنفس، فلا يستطيع ببساطة أن ينطفئ. بدلًا من ذلك ينام بنصف دماغه في كل مرة — ترتيب يبدو مستحيلًا حتى ترى تسجيلات موجات الدماغ.",
+    "seoTitle": "كيف تنام الدلافين: نصف دماغ في كل مرة",
+    "seoDescription": "تنام الدلافين بنصف دماغ واحد في كل مرة لتواصل السباحة والتنفس. كيف يعمل النوم أحادي نصف الكرة، وما الذي ما زال مجهولًا؟",
+    "ogTitle": "كيف تنام الدلافين بنصف دماغ",
+    "ogDescription": "نصف يستريح والآخر يُبقي الدلفين سابحًا متنفسًا مراقبًا. علم النوم أحادي نصف الكرة وأسئلته المفتوحة.",
+    "keywords": [
+      "كيف تنام الدلافين",
+      "النوم أحادي نصف الكرة",
+      "نوم الدلفين بنصف دماغ",
+      "دلفين بعين مفتوحة",
+      "نوم الحيتانيات",
+      "نوم صغير الدلفين"
+    ],
+    "keyTakeaways": [
+      "تتنفس الدلافين إراديًا، فالنوم العميق بالدماغ كله على طريقة ثدييات اليابسة سيكون خطرًا في البحر.",
+      "تظهر تسجيلات تخطيط الدماغ نصف كرة في نوم الموجات البطيئة بينما يظهر الآخر نمط يقظة، ويتبادل الجانبان الأدوار.",
+      "تكون العين المقابلة لنصف الكرة النائم مغلقة عادة، وتراقب العين المفتوحة المحيط والرفاق.",
+      "تستطيع الدلافين البقاء مستجيبة للأصوات بل أداء مهام متعلمة وهي في هذه الحالة.",
+      "يُقال إن الصغار حديثي الولادة وأمهاتهم يسبحون باستمرار تقريبًا في الأسابيع الأولى، براحة ظاهرة قليلة.",
+      "ما إذا كانت الدلافين تمر بنوم حركة العين السريعة وتحلم كما تفعل ثدييات اليابسة ما زال غير محسوم."
+    ],
+    "faq": [
+      {
+        "question": "هل تنام الدلافين حقًا بنصف دماغها؟",
+        "answer": "نعم، بمعنى محدد. تظهر تسجيلات موجات الدماغ نوم موجات بطيئة في نصف كرة مخية واحد بينما يبقى الآخر في نمط يقظة، ويتناوب الجانبان. يُسمّى ذلك النوم أحادي نصف الكرة ذا الموجات البطيئة، ويتيح للدلفين مواصلة السباحة والصعود للتنفس."
+      },
+      {
+        "question": "لماذا لا تستطيع الدلافين النوم كالبشر؟",
+        "answer": "تتنفس الدلافين إراديًا: فكل نَفَس يتطلب رحلة واعية إلى السطح. والنوم بالدماغ كله منطفئًا بعمق، كما تفعل ثدييات اليابسة، سيعرّضها لخطر الغرق. ويُبقي النوم بنصف دماغ سيطرة كافية للتنفس والسباحة ومراقبة الخطر."
+      },
+      {
+        "question": "هل تحلم الدلافين؟",
+        "answer": "لا أحد يعلم. فنوم حركة العين السريعة، المرحلة الأكثر ارتباطًا بالأحلام الحية لدى ثدييات اليابسة، لم يُثبت بوضوح واتساق لدى الدلافين، ويختلف الباحثون حول وجود صورة قصيرة أو معدّلة منه. وأي ادعاء عن أحلام الدلافين يتجاوز الأدلة."
+      },
+      {
+        "question": "كيف ينام صغار الدلافين؟",
+        "answer": "توحي الملاحظات بأن الصغار حديثي الولادة وأمهاتهم يسبحون باستمرار تقريبًا خلال الأسابيع الأولى من الحياة، بقليل من الراحة الساكنة العائمة التي يأخذها البالغون أو بلا شيء منها. وقد يستريح الصغار في نوبات قصيرة وهم يسبحون إلى جانب أمهاتهم، لكن التفاصيل ما زالت قيد الدراسة."
+      }
+    ],
+    "markdown": "كل نَفَس يأخذه الدلفين قرار. فعلى خلافك، لا يتنفس تلقائيًا في نومه؛ بل يجب أن يصعد إلى السطح، ويفتح فتحة نفثه، ويزفر، ويستنشق، ويغوص مجددًا، آلاف المرات في اليوم. وهذا يطرح مشكلة واضحة: كيف ينام أصلًا حيوان يجب أن يتنفس بوعي؟\n\nالجواب، الذي أكدته أقطاب تسجّل النشاط الكهربائي لدماغ الدلفين، من أغرب الترتيبات في بيولوجيا الثدييات. فالدلفين ينام بنصف دماغه في كل مرة.\n\n## مشكلة التنفس {#breathing}\n\nعادت ثدييات اليابسة إلى البحر قبل أكثر من خمسين مليون سنة في سلالة الدلفين، وأخذت معها دماغ ثديي — دماغًا مبنيًا لنوم يُطفئ الدماغ كله في دورات. لكن البحر يفرض شرطًا لا تفرضه اليابسة: الهواء في الأعلى، وبلوغه عمل.\n\nفالدلفين الذي يسقط في نوم عميق بالدماغ كله ويتوقف عن الصعود سيغرق. وكان على الانتقاء الطبيعي أن يحل النوم والتنفس معًا، والحل الذي وجده هو تقسيم المهمة بين نصفي الكرة المخية.\n\nوجدير التوقف عند مدى اكتمال السيطرة الإرادية. ففتحة نفث الدلفين مغلقة افتراضيًا وتُفتح بجهد عضلي. والتنفس ليس عملية خلفية يستطيع النوم استعارتها ببساطة؛ إنه سلوك، ويجب أن يبقى جزء من الحيوان في الخدمة لأدائه.\n\n## نصف نائم ونصف مستيقظ {#unihemispheric}\n\nسجّل باحثون منهم ليف مخاميتوف وأوليغ ليامين تخطيطات دماغ للدلافين فوجدوا نمطًا لا مكافئ حقيقي له لدى ثدييات اليابسة. فلفترات، أظهر نصف كرة الموجات الكبيرة البطيئة المميزة لنوم الموجات البطيئة العميق، بينما أظهر النصف الآخر نمط اليقظة الأسرع غير المتزامن. ثم، بعد مدة، تبادل الجانبان الأدوار.\n\nهذا هو النوم أحادي نصف الكرة ذو الموجات البطيئة، والدلافين أشهر ممارسيه. وتستطيع الفقمات فعل شيء مشابه، وبعض الطيور تنام هكذا أيضًا، خاصة عند الهجرة أو مراقبة المفترسات. لكنه لدى الدلافين يبدو طريقة النوم الطبيعية الافتراضية، لا إجراء طارئًا.\n\nويطابق السلوك موجات الدماغ. فالدلفين النائم يسبح ببطء غالبًا، أحيانًا في جماعة وأحيانًا عائمًا قرب السطح. وتكون عين واحدة مغلقة عادة — العين المتصلة أساسًا بنصف الكرة النائم — بينما تبقى الأخرى مفتوحة تراقب الرفاق والمحيط. وقد يُبقي دلفين يستريح إلى جانب شريك عينه المفتوحة موجهة نحو ذلك الشريك، وهي تفصيلة سحرت الباحثين وينبغي أن تُروى ملاحظة لا برهان مودة.\n\n## مستيقظ بما يكفي للإجابة {#vigilance}\n\nما مدى نوم دلفين نصف نائم؟ اختبرت تجارب مرتبطة بسام ريدجواي وزملائه دلافين دُرّبت على الاستجابة للأصوات. استطاعت الحيوانات الحفاظ على الاستجابة فترات طويلة — في خط عمل كثير الاستشهاد، لأيام — بينما أظهرت تسجيلات أدمغتها نمط التناوب بين نصفي الكرة.\n\nوبعبارة أخرى، نصف الكرة المستيقظ لا يُبقي الجسم عائمًا فقط. فهو يستطيع معالجة الصوت وتمييز إشارة مهمة وإنتاج استجابة متعلمة، بينما النصف الآخر من الدماغ في نوم موجات بطيئة. فالدلفين، وظيفيًا، مستريح وفي الحراسة معًا.\n\nويخدم هذا التقسيم تجنّب المفترسات أيضًا. فجماعة دلافين تستريح بأنصاف أدمغة يقظة وعيون مفتوحة على جوانب متناوبة جماعة يصعب مباغتتها. وفي المحيط المفتوح، حيث أسماك القرش خطر حقيقي ولا مكان للاختباء، النوم الخفيف وفي صحبة ليس ارتيابًا؛ إنه حساب.\n\nوهناك حدود طبعًا. فالدلافين المحرومة من الراحة تظهر كلف فقدان النوم كغيرها من الثدييات، وتأخذ راحة إجمالية أكثر في ظروف آمنة، منها الطفو ساكنة عند السطح كجذع شجرة، مع الصعود للتنفس رغم ذلك. ونظام نصف الدماغ مرن، لا ترخيص بعدم الراحة أبدًا.\n\n## أمهات وصغار لا يتوقفون تقريبًا {#calves}\n\nأكثر الفصول إدهاشًا يخص حديثي الولادة. فقد وجدت ملاحظات أبلغ عنها ليامين وزملاؤه أن أمهات الدلافين قارورية الأنف وصغارها يسبحون باستمرار تقريبًا خلال الأسابيع الأولى بعد الولادة، بقليل من الراحة الساكنة العائمة التي يأخذها البالغون أو بلا شيء منها. يصعد الصغير كثيرًا ويبقى قريبًا ويواصل الحركة، وتفعل الأم الشيء نفسه.\n\nلماذا؟ الصغير حديث الولادة معرّض للخطر، وطفوه على نحو لم يتعلم تدبره بعد، ويحتاج إلى الصعود كثيرًا. وقد تساعد السباحة المستمرة في الحرارة وفي البقاء إلى جانب الأم وفي تجنّب المفترسات. وقد يكون أيضًا أن الصغار يحصلون على النوم في نوبات قصيرة وهم يسبحون، بصورة لا يستطيع المراقبون رؤيتها بسهولة.\n\nوالخلاصة الأمينة أن السلوك موثّق أفضل من تفسيره. فشيء ما في الأسابيع الأولى من حياة الدلفين يجعل الراحة التقليدية نادرة على ما يبدو، للأم والصغير معًا، ويبدو أن كليهما يتحمل ذلك بطريقة تحطّم والدًا بشريًا. وما إذا كان دماغ الصغير ينام في شرائح أثناء تلك السباحة سؤال ما زال الباحثون يعملون عليه.\n\n## هل تحلم الدلافين؟ {#rem}\n\nلدى ثدييات اليابسة يدور النوم بين نوم الموجات البطيئة ونوم حركة العين السريعة، مرحلة حركات العين السريعة وشلل العضلات وأكثر الأحلام حيوية. وسيكون شلل العضلات في البحر المفتوح عبئًا خطيرًا على حيوان يجب أن يسبح ويتنفس، ولذلك كافح الباحثون للعثور على نوم حركة عين سريعة واضح ومتسق لدى الدلافين.\n\nتبلغ بعض الدراسات عن نوبات قصيرة قد تكون شبيهة بنوم حركة العين السريعة، ولا تجد أخرى شيئًا. والقول الأعدل إن نوم حركة العين السريعة الكلاسيكي لم يُثبت بإقناع لدى الدلافين، وما إذا كانت تحلم — بأي معنى نتعرّف عليه — مجهول. ومن المغري تخيّل دلفين يحلم بنصف دماغ، لكن الإغراء ليس دليلًا.\n\nوتلك الفجوة مثيرة علميًا بحد ذاتها. فإذا استطاع ثديي أن يعيش ويتعلّم ويتذكر دون نوم حركة عين سريعة ظاهر، فقد يكون ما يفعله ذلك النوم لثدييات اليابسة قابلًا للتحقيق بطريقة أخرى، أو أقل أهمية عالمية مما كان يُفترض. والدلافين، في جملة أمور، تجربة أجراها التطور على ضرورة الحلم.\n\n## طريقة مختلفة لأن تكون ثدييًا {#why}\n\nنوم الدلافين تذكير بأن نمط الثدييات المألوف — دماغ كله منطفئ وجسم ساكن وأحلام في الظلام — حل واحد لا قانون. فأمام مشكلة مختلفة، أنتج الدماغ الأساسي نفسه نظام حراسة متناوبًا: نصف يستريح ونصف يسبح وعين مفتوحة، مدى الحياة.\n\nثمة شيء مؤثر بهدوء في ذلك الترتيب، وشيء تعليمي أيضًا. فنحن نميل إلى تصوّر النوم استسلامًا. أما الدلفين فيعامله تبديل مناوبة. وفي مكان ما في المحيط الليلة تتحرك دلافين ببطء عبر ماء مظلم، نصف مستيقظة ونصف نائمة، تصعد لتتنفس تحت نجوم يراقبها نصفها.\n\nليس ذلك نوعًا أدنى من النوم. إنه نوم أعاد البحر تصميمه، وقد نجح لعشرات ملايين السنين.\n"
+  }
+}

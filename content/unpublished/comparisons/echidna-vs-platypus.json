@@ -1,0 +1,47 @@
+{
+  "slug": "echidna-vs-platypus",
+  "animalASlug": "echidna",
+  "animalBSlug": "platypus",
+  "imageQueries": [
+    "echidna and platypus comparison",
+    "Tachyglossus aculeatus Ornithorhynchus anatinus",
+    "monotreme comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Tachyglossus aculeatus and Ornithorhynchus anatinus",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Echidna vs Platypus",
+    "slug": "echidna-vs-platypus",
+    "summary": "The world's only two monotremes — egg-laying mammals that are among the earliest branches of the mammal family tree, one a spiny digging ant-eater of the land, the other a duck-billed swimmer of rivers and creeks.",
+    "keyDifferences": "The short-beaked echidna is a terrestrial, spiny animal covered in long, sturdy spines over a coat of fur, reaching about 2–7 kg and 53 cm, while the platypus is a semi-aquatic animal with a duck-like bill, a beaver-like tail and webbed feet, reaching about 0.7–2.4 kg and 60 cm. The echidna feeds on ants and termites, catching them with its long, sticky tongue and digging with its strong claws, while the platypus hunts aquatic insects, worms and small crustaceans underwater, locating prey with electroreceptors in its bill. The male platypus has a venomous spur on its hind leg, while the echidna has purely defensive spines.",
+    "similarities": "Both are monotremes — mammals that lay eggs instead of giving birth to live young — and both are found only in Australia and New Guinea, and both have a powerful electrosense used to detect prey, a remarkable ability shared by few other mammals.",
+    "body": "The echidna and platypus are the only living monotremes, a group that split from the rest of the mammal tree very early, retaining the primitive trait of laying eggs. The platypus, with its duck-like bill, rubbery skin and webbed feet, is a specialist of eastern Australian rivers and creeks, using electroreceptors in its bill to find prey in murky water and, unusually among mammals, producing venom from a spur on the male's hind leg. The echidna is a tough, spiny terrestrial specialist that rolls into a ball when threatened, digs for ants and termites with powerful claws, and carries its single egg in a pouch. Both species are classified as Least Concern but face pressures from habitat change, and the platypus especially from water pollution and drought in much of its range.",
+    "seoTitle": "Echidna vs Platypus: The World's Only Egg-Laying Mammals",
+    "seoDescription": "A factual echidna vs platypus comparison: spiny terrestrial anteater versus duck-billed river swimmer — no fabricated winner.",
+    "keywords": [
+      "echidna vs platypus",
+      "monotreme comparison",
+      "egg-laying mammal comparison"
+    ],
+    "imageAlt": "An echidna and a platypus shown side by side"
+  },
+  "ar": {
+    "title": "إيكيدنا مقابل خلد الماء",
+    "slug": "echidna-vs-platypus",
+    "summary": "الثدييات الأحادية الوحيدة في العالم — ثدييات تضع البيض من أقدم فروع شجرة الثدييات، أحدهما آكل نمل شوكي يحفر في اليابسة، والآخر سبّاح بمنقار البطة في الأنهار والجداول.",
+    "keyDifferences": "إيكيدنا قصير المنقار حيوان أرضي شوكي مغطى بأشواك طويلة صلبة فوق طبقة فراء، يصل إلى نحو 2–7 كجم و53 سم، بينما خلد الماء حيوان شبه مائي بمنقار شبيه بمنقار البطة وذيل شبيه بذيل القندس وأقدام مكففة، يصل إلى نحو 0.7–2.4 كجم و60 سم. تتغذى الإيكيدنا على النمل والنمل الأبيض، تلتقطها بلسانها الطويل اللزج وتحفر بمخالبها القوية، بينما يصطاد خلد الماء الحشرات المائية والديدان والقشريات الصغيرة تحت الماء، محددًا موقع الفريسة بمستقبلات كهربائية في منقاره. لخلد الماء الذكر مهماز سام على رجله الخلفية، بينما للإيكيدنا أشواك دفاعية بحتة.",
+    "similarities": "كلاهما ثديي أحادي — ثديي يضع البيض بدلًا من ولادة صغار أحياء — وكلاهما يوجد فقط في أستراليا وغينيا الجديدة، وكلاهما يملك حاسة كهربائية قوية تستخدم لكشف الفريسة، قدرة لافتة لا يشاركهما فيها إلا قلة من الثدييات.",
+    "body": "الإيكيدنا وخلد الماء الثدييان الأحاديان الوحيدان الحيان، مجموعة انفصلت عن بقية شجرة الثدييات مبكرًا جدًا محتفظة بالسمة البدائية لطرح البيض. خلد الماء، بمنقاره الشبيه بمنقار البطة وجلده المطاطي وأقدامه المكففة، متخصص في أنهار وجداول شرق أستراليا، يستخدم مستقبلات كهربائية في منقاره للعثور على الفريسة في الماء العكر، وينتج سمًا من مهماز في رجل الذكر الخلفية بشكل غير معتاد بين الثدييات. الإيكيدنا متخصص أرضي شوكي صلب يتدحرج ككرة عند التهديد، ويحفر بحثًا عن النمل والنمل الأبيض بمخالب قوية، ويحمل بيضته الوحيدة في جراب. كلا النوعين مصنف «أقل خطورة» لكنهما يواجهان ضغوطًا من تغير الموئل، وخلد الماء خاصةً من تلوث المياه والجفاف في معظم مداه.",
+    "seoTitle": "إيكيدنا مقابل خلد الماء: الثدييات الوحيدة التي تضع البيض في العالم",
+    "seoDescription": "مقارنة واقعية بين إيكيدنا وخلد الماء: آكل النمل الشوكي الأرضي مقابل سبّاح الأنهار ذي منقار البطة — دون فائز مختلق.",
+    "keywords": [
+      "إيكيدنا مقابل خلد الماء",
+      "مقارنة الثدييات البياضة"
+    ],
+    "imageAlt": "إيكيدنا وخلد ماء معروضان جنبًا إلى جنب"
+  }
+}

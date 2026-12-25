@@ -1,0 +1,47 @@
+{
+  "slug": "great-white-shark-vs-tiger-shark",
+  "animalASlug": "great-white-shark",
+  "animalBSlug": "tiger-shark",
+  "imageQueries": [
+    "great white shark and tiger shark comparison",
+    "Carcharodon carcharias Galeocerdo cuvier",
+    "shark species comparison"
+  ],
+  "sources": [
+    {
+      "title": "IUCN Red List assessments, Carcharodon carcharias and Galeocerdo cuvier",
+      "publisher": "IUCN"
+    }
+  ],
+  "en": {
+    "title": "Great White Shark vs Tiger Shark",
+    "slug": "great-white-shark-vs-tiger-shark",
+    "summary": "Two of the ocean's most formidable predatory sharks — one a specialised hunter of marine mammals, the other an indiscriminate generalist that eats almost anything it encounters.",
+    "keyDifferences": "The great white is generally the larger of the two by documented weight range, built for powerful bursts of speed to ambush seals and sea lions, with a conical snout and large, serrated triangular teeth. The tiger shark has distinctive dark stripes on juveniles that fade with age, a blunter snout and uniquely serrated, cockscomb-shaped teeth adapted for cutting through turtle shells and other hard material. The tiger shark is more of an indiscriminate feeder, known to eat fish, sea turtles, birds, marine mammals and even rubbish, while the great white targets marine mammals more selectively.",
+    "similarities": "Both are large apex predatory sharks found in warm and temperate coastal waters worldwide, both are classified as threatened by the IUCN primarily due to overfishing and bycatch, and both are responsible for a disproportionate share of reported shark-human encounters relative to their population sizes.",
+    "body": "Great white sharks and tiger sharks are the two shark species most frequently involved in encounters with humans, but their ecological roles are quite different. The great white is a specialist predator of marine mammals, using powerful bursts of speed to ambush seals and sea lions from below — its reputation as a man-eater is disproportionate to actual risk, with fatal attacks remaining rare worldwide each year. The tiger shark is the ocean's most indiscriminate large predator, eating virtually anything from sea turtles and birds to rubbish and even smaller sharks, and it plays a critical role as an ocean cleaner. Both species face serious conservation pressure from commercial fishing and bycatch, and both have seen significant population declines in historically fished areas.",
+    "seoTitle": "Great White Shark vs Tiger Shark: Diet & Behaviour Facts",
+    "seoDescription": "A factual great white shark vs tiger shark comparison: mammal specialist versus indiscriminate generalist — no fabricated winner.",
+    "keywords": [
+      "great white shark vs tiger shark",
+      "shark comparison",
+      "carcharodon galeocerdo"
+    ],
+    "imageAlt": "A great white shark and a tiger shark shown side by side"
+  },
+  "ar": {
+    "title": "القرش الأبيض الكبير مقابل قرش النمر",
+    "slug": "great-white-shark-vs-tiger-shark",
+    "summary": "أكثر قرشين مفترسين فتكًا في المحيط — أحدهما صياد متخصص للثدييات البحرية، والآخر عامة لا يكاد يميز ما يأكله.",
+    "keyDifferences": "القرش الأبيض الكبير أكبر عمومًا وفق نطاقات الوزن الموثق، مبني لاندفاعات سرعة قوية لكمين الفقمات وأسود البحر، بخطم مخروطي وأسنان مثلثة كبيرة مسنّنة. قرش النمر عليه خطوط داكنة مميزة تختفي مع العمر، بخطم أكثر تسطحًا وأسنان مسنّنة بشكل فريد على شكل مشط الديك متكيفة لقطع أصداف السلاحف والمواد الصلبة الأخرى. قرش النمر أكثر انتهازية في أكله، معروف بأكله الأسماك والسلاحف والطيور والثدييات البحرية وحتى النفايات، بينما القرش الأبيض يستهدف الثدييات البحرية بشكل أكثر انتقائية.",
+    "similarities": "كلاهما مفترس قمّي كبير يوجد في مياه ساحلية دافئة ومعتدلة حول العالم، وكلاهما مصنف مهددًا من الاتحاد الدولي لصون الطبيعة أساسًا بسبب الصيد الجائر والصيد العرضي، وكلاهما مسؤول عن حصة غير متناسبة من مواجهات القرش-الإنسان المُبلَّغ عنها نسبةً لأحجام مجتمعاته.",
+    "body": "تُشترك القرش الأبيض الكبير وقرش النمر في كونهما النوعين الأكثر تورطًا في مواجهات مع البشر، لكن أدوارهما البيئية مختلفة إلى حد كبير. القرش الأبيض مفترس متخصص للثدييات البحرية، يستخدم اندفاعات سرعة قوية لكمين الفقمات وأسود البحر من الأسفل — وسمته كآكل للبشر غير متناسبة مع الخطر الفعلي، مع بقائه نادرًا كل عام حول العالم. قرش النمر أكبر مفترس انتهازي في المحيط، يأكل حرفياً أي شيء من السلاحف والنفايات وحتى القروش الأصغر، ويلعب دورًا حاسمًا كمحقق للمحيط. كلا النوعين يواجه ضغطًا حفظيًا خطيرًا من الصيد التجاري والصيد العرضي، وشهد انخفاضات كبيرة في أعدادهما في مناطق الصيد التاريخية.",
+    "seoTitle": "القرش الأبيض الكبير مقابل قرش النمر: الغذاء والسلوك",
+    "seoDescription": "مقارنة واقعية بين القرش الأبيض الكبير وقرش النمر: متخصص الثدييات مقابل عامة لا يميز — دون فائز مختلق.",
+    "keywords": [
+      "القرش الأبيض مقابل قرش النمر",
+      "مقارنة القروش"
+    ],
+    "imageAlt": "قرش أبيض كبير وقرش نمر معروضان جنبًا إلى جنب"
+  }
+}
