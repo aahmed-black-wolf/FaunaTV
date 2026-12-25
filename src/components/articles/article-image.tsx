@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { useQuery } from "@tanstack/react-query";
 import { useTranslations } from "next-intl";
 import { useAuth } from "@/hooks/auth/use-auth";
@@ -46,12 +46,13 @@ export function ArticleImage({
     <figure className="mt-10">
       <div className="group relative">
         {url ? (
-          <Image
+          <SkeletonImage
             src={url}
             alt={alt}
             width={width ?? 1200}
             height={height ?? 675}
             priority
+            placeholderClassName="rounded-2xl"
             className="w-full rounded-2xl border border-edge-hairline object-cover"
           />
         ) : (

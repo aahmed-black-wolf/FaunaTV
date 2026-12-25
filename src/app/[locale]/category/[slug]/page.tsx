@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { CategoryScreen } from "@/components/categories/category-screen";
+import { CollectionScreen } from "@/components/collections/collection-screen";
 import { getChromeNav } from "@/lib/layout/get-chrome-nav";
 import { PageShell } from "@/components/layout/page-shell";
 import { OceanArchiveScreen } from "@/components/ocean/ocean-archive-screen";
 import { JsonLd } from "@/components/seo/json-ld";
 import {
-  getCategories,
   getCategoryStrict,
   getHomeFeed,
   getLegendsInCategory,
@@ -20,7 +19,7 @@ import { categoryName, categoryDescription } from "@/lib/catalog/categories";
 import { safe } from "@/lib/cache/safe";
 import { ContentUnavailable } from "@/components/layout/content-unavailable";
 import { unavailableMetadata } from "@/lib/seo/unavailable-metadata";
-import { toCard } from "@/lib/catalog/card-projection";
+import { getCategoryPage } from "@/lib/collections/category-page";
 import { resolveLocale } from "@/i18n/resolve-locale";
 import {
   SITE_NAME,
@@ -103,10 +102,7 @@ export default async function CategoryPage({
   const { locale: localeParam, slug } = await params;
   const locale = resolveLocale(localeParam);
 
-  const [categoryResult, categories] = await Promise.all([
-    safe(`category ${slug}`, () => getCategoryStrict(slug)),
-    getCategories(),
-  ]);
+  const categoryResult = await safe(`category ${slug}`, () => getCategoryStrict(slug));
   if (categoryResult.error) return <ContentUnavailable locale={locale} />;
   const category = categoryResult.data;
 
@@ -171,33 +167,29 @@ export default async function CategoryPage({
     );
   }
 
-  const rowsResult = await safe(`category legends ${category.slug}`, () =>
-    getLegendsInCategory(category.slug)
+  const pageResult = await safe(`category page ${category.slug}`, () =>
+    getCategoryPage(locale, category)
   );
-  if (rowsResult.error) return <ContentUnavailable locale={locale} />;
-  const items = rowsResult.data.map((row) => toCard(row, locale, categories));
+  if (pageResult.error) return <ContentUnavailable locale={locale} />;
+  const page = pageResult.data;
 
   const jsonLd = collectionPageGraph({
     locale,
     path: `/category/${category.slug}`,
     name,
-    description: describe(locale, categoryDescription(category, locale) ?? name),
+    description: describe(locale, page.description ?? name),
     trail: [{ name }],
-    items: items.map((item) => ({
-      name: item.title,
-      path: localizedPath(item.href, locale),
-      image: item.image,
+    items: page.stories.map((story) => ({
+      name: story.title,
+      path: localizedPath(story.href, locale),
+      image: story.image,
     })),
   });
 
   return (
-    <PageShell chrome={chrome}>
+    <>
       <JsonLd data={jsonLd} />
-      <CategoryScreen
-        name={name}
-        description={categoryDescription(category, locale)}
-        items={items}
-      />
-    </PageShell>
+      <CollectionScreen kind="category" collection={page} chrome={chrome} locale={locale} />
+    </>
   );
 }

@@ -4,7 +4,6 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/components/ui/link";
 import { NotFoundScene } from "./not-found-scene";
 import { Logo } from "@/components/brand/logo";
-import { LuxeTitle } from "@/components/common/luxe-title";
 import { ArrowIcon } from "@/components/ui/icon";
 import { Wordmark } from "@/components/brand/wordmark";
 
@@ -23,7 +22,7 @@ export function NotFoundView() {
     <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 py-20 text-center">
       <Link href="/" aria-label={t("header.homeAria")} className="group mb-10 flex items-center gap-3">
         <Logo size={40} />
-        <Wordmark label={t("brand")} className="text-lg" />
+        <Wordmark label={t("brand")} slogan={t("slogan")} className="text-lg" />
       </Link>
 
       <NotFoundScene />
@@ -35,7 +34,7 @@ export function NotFoundView() {
           <span aria-hidden="true" className="h-1 w-1 rotate-45 bg-accent-gold" />
         </span>
         <h1 className="animate-fade-up mt-4 font-heading text-3xl font-black md:text-4xl [animation-delay:800ms]">
-          <LuxeTitle title={t("notFound.title")} />
+          {t("notFound.title")}
         </h1>
         <p className="animate-fade-up mx-auto mt-4 max-w-md text-body leading-body text-neutral-300/80 [animation-delay:900ms]">
           {t("notFound.body")}

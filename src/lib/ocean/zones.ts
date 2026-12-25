@@ -33,7 +33,7 @@ export function formatDepth(
   depth: number | null,
   numberLocale: string
 ): string {
-  if (depth === null) return "";
-  if (depth === 0) return t("ocean.surfaceDepth");
+  // The surface is named by its label, and the way back up has no depth of its own.
+  if (!depth) return "";
   return `${depth.toLocaleString(numberLocale)} ${t("ocean.depthUnit")}`;
 }

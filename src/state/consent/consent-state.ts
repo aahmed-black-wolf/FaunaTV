@@ -2,6 +2,7 @@ import { create } from "zustand";
 import {
   applyConsent,
   clearConsent,
+  isNoticeDue,
   readConsent,
   writeConsent,
   type ConsentDecision,
@@ -12,6 +13,7 @@ type ConsentStore = {
   consent: ConsentRecord | null;
   /** False on the server and until the stored decision is read, so no banner flashes. */
   ready: boolean;
+  noticeDue: boolean;
   preferencesOpen: boolean;
   hydrate: () => void;
   decide: (advertising: ConsentDecision) => void;
@@ -23,14 +25,15 @@ type ConsentStore = {
 export const useConsent = create<ConsentStore>((set) => ({
   consent: null,
   ready: false,
+  noticeDue: false,
   preferencesOpen: false,
   hydrate: () => {
     const consent = readConsent();
     if (consent) applyConsent(consent.advertising);
-    set({ consent, ready: true });
+    set({ consent, ready: true, noticeDue: isNoticeDue() });
   },
   decide: (advertising) => {
-    set({ consent: writeConsent(advertising), ready: true, preferencesOpen: false });
+    set({ consent: writeConsent(advertising), ready: true, noticeDue: false, preferencesOpen: false });
     applyConsent(advertising);
   },
   reset: () => {

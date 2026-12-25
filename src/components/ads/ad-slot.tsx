@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { ADSENSE_CLIENT } from "@/lib/constants";
 import { adsAllowedOnPath } from "@/lib/seo/content-quality";
 
 declare global {
@@ -9,8 +10,6 @@ declare global {
     adsbygoogle?: unknown[];
   }
 }
-
-const ADSENSE_CLIENT = "ca-pub-7122533733437182";
 
 export const AD_SLOTS = {
   inContent: process.env.NEXT_PUBLIC_ADSENSE_SLOT_IN_CONTENT ?? "",
@@ -43,7 +42,7 @@ export function AdSlot({
   return (
     <aside
       aria-label="advertisement"
-      className={`my-10 flex min-h-[280px] w-full items-center justify-center overflow-hidden md:my-14 ${className}`}
+      className={`my-10 flex min-h-[280px] w-full items-center justify-center overflow-hidden has-[ins[data-ad-status=unfilled]]:hidden md:my-14 ${className}`}
     >
       <ins
         className="adsbygoogle"

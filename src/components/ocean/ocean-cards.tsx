@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { Link } from "@/components/ui/link";
 import { ArrowIcon } from "@/components/ui/icon";
 import { needsUnoptimized } from "@/lib/images/image-source";
@@ -46,7 +46,7 @@ export function LegendTile({ item }: { item: ShelfCardData }) {
     >
       <div className="relative aspect-[2/3] overflow-hidden rounded-[19px]">
         {item.image ? (
-          <Image
+          <SkeletonImage
             src={item.image}
             unoptimized={needsUnoptimized(item.image)}
             alt={item.title}
@@ -97,7 +97,7 @@ export function WorldDoorway({ world }: { world: OceanWorldDoorway }) {
     >
       <div className="relative aspect-[16/10] overflow-hidden rounded-[21px] sm:aspect-[16/9]">
         {world.cover ? (
-          <Image
+          <SkeletonImage
             src={world.cover}
             unoptimized={needsUnoptimized(world.cover)}
             alt=""
@@ -143,7 +143,7 @@ export function SpeciesCard({ species, locale }: { species: OceanSpecies; locale
         className="relative block aspect-[4/3] overflow-hidden rounded-t-[17px] outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--ocean-glow)/0.75)] focus-visible:ring-inset"
       >
         {species.image ? (
-          <Image
+          <SkeletonImage
             src={species.image}
             unoptimized={needsUnoptimized(species.image)}
             alt={species.imageAlt ?? species.name}
@@ -206,7 +206,7 @@ export function DuelCard({ duel, locale }: { duel: OceanDuel; locale: Locale }) 
           {[duel.left, duel.right].map((side, index) => (
             <span key={index} className="relative block overflow-hidden">
               {side?.image ? (
-                <Image
+                <SkeletonImage
                   src={side.image}
                   unoptimized={needsUnoptimized(side.image)}
                   alt=""
@@ -281,7 +281,7 @@ export function DispatchCard({
         className="relative block aspect-[16/9] overflow-hidden rounded-t-[17px] outline-none focus-visible:ring-2 focus-visible:ring-[rgb(var(--ocean-glow)/0.75)] focus-visible:ring-inset"
       >
         {image ? (
-          <Image
+          <SkeletonImage
             src={image}
             unoptimized={needsUnoptimized(image)}
             alt={post.featured_image_alt ?? post.title}

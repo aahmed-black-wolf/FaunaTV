@@ -1,3 +1,4 @@
+import { ScrollRail } from "@/components/common/scroll-rail";
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
 import { PageShell } from "@/components/layout/page-shell";
@@ -155,13 +156,13 @@ export default async function OceanPage({
             cta={<OceanLink href="/category/ocean" label={o("legends.cta")} locale={locale} />}
             deferPaint={false}
           >
-            <ul className="ocean-rail -mx-[var(--page-gutter)] flex gap-4 overflow-x-auto px-[var(--page-gutter)] pb-4 md:-mx-[var(--page-gutter-lg)] md:gap-5 md:px-[var(--page-gutter-lg)]">
+            <ScrollRail as="ul" className="gap-4 md:gap-5">
               {world.legends.map((legend) => (
                 <li key={legend.id} className="flex">
                   <LegendTile item={legend} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
 
             {world.doorways.length > 0 && (
               <div className="mt-16">

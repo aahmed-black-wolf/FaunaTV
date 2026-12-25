@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { getChromeNav } from "@/lib/layout/get-chrome-nav";
 import { PageShell } from "@/components/layout/page-shell";
 import { JsonLd } from "@/components/seo/json-ld";
@@ -252,14 +252,17 @@ export default async function AnimalProfilePage({ params }: { params: Promise<Pa
 
           {animal.media?.public_url && (
             <figure className="mt-8">
-              <Image
-                src={animal.media.public_url}
-                alt={animal.image_alt ?? ""}
-                width={animal.media.width ?? 1200}
-                height={animal.media.height ?? 800}
-                priority
-                className="w-full rounded-2xl border border-edge-hairline object-cover"
-              />
+              <div className="relative">
+                <SkeletonImage
+                  src={animal.media.public_url}
+                  alt={animal.image_alt ?? ""}
+                  width={animal.media.width ?? 1200}
+                  height={animal.media.height ?? 800}
+                  priority
+                  placeholderClassName="rounded-2xl"
+                  className="w-full rounded-2xl border border-edge-hairline object-cover"
+                />
+              </div>
               {animal.media.attribution && (
                 <figcaption className="mt-3 text-micro leading-relaxed text-neutral-500">
                   {animal.media.source_page ? (

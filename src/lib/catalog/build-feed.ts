@@ -1,8 +1,9 @@
 import type { Translator } from "@/i18n/types";
 import type { LegendCategory, LegendWorldLink, VideoType, WorldRow } from "@/types/database";
 import { videoThumbnail } from "./video-source";
-import { hashSalt, seededPick, shuffleTail } from "@/lib/randomize";
+import { hashSalt, shuffleTail } from "@/lib/randomize";
 import { toCard, legendHref, type ShelfCardData, type LegendCardRow } from "./card-projection";
+import { pickHeroLegends, type HeroLegend } from "./hero-legends";
 import type { Locale } from "@/i18n/routing";
 import { categoryLabel, videoTypeLabel } from "@/i18n/taxonomy";
 import type { Category } from "@/lib/catalog/categories";
@@ -51,18 +52,6 @@ export type CategoryBanner = {
   image: string;
   href: string;
 };
-
-export type DocumentaryFeature = {
-  id: string;
-  title: string;
-  legendName: string;
-  legendHref: string;
-  image: string;
-  badge: string;
-  synopsis: string;
-};
-
-const RECENTLY_ADDED_LIMIT = 16;
 
 const GROUP_ORDER = [
   "قصص النجاة",
@@ -148,12 +137,11 @@ export type WorldGroup = {
 };
 
 export type HomeFeed = {
+  heroLegends: HeroLegend[];
   legendaryIcons: ShelfCardData[];
-  featuredDocumentary: DocumentaryFeature | null;
   mixedDiscover: ShelfCardData[];
   categoryBanners: CategoryBanner[];
   worldGroups: WorldGroup[];
-  recentlyAdded: ShelfCardData[];
   documentaryShelf: ShelfCardData[];
   categorySections: CategorySection[];
 };
@@ -262,38 +250,9 @@ export function buildFeed(
     ...explicitCategoryBanners,
   ];
 
-  const recentlyAdded = [...legends]
-    .sort((a, b) => b.created_at.localeCompare(a.created_at))
-    .slice(0, RECENTLY_ADDED_LIMIT)
-    .map((row) => toCard(row, locale));
-
   const documentedVideos = videos.filter((video) => video.legends);
-  const featuredCandidates = documentedVideos.filter((video) => video.legends!.is_featured);
-  const featuredVideo =
-    seededPick(featuredCandidates, seed, hashSalt("featured-documentary")) ??
-    [...documentedVideos].sort((a, b) => b.created_at.localeCompare(a.created_at))[0] ??
-    null;
-
-  const featuredDocumentary: DocumentaryFeature | null = featuredVideo
-    ? {
-        id: featuredVideo.id,
-        title: pickText(locale, featuredVideo.title, featuredVideo.title_en),
-        legendName: pickText(locale, featuredVideo.legends!.name, featuredVideo.legends!.name_en),
-        legendHref: legendHref({
-          category: featuredVideo.legends!.category,
-          slug: featuredVideo.legends!.slug,
-        }),
-        image: videoPoster(featuredVideo, locale),
-        badge: videoTypeLabel(locale, featuredVideo.video_type),
-        synopsis:
-          pickNullableText(locale, featuredVideo.legends!.quote, featuredVideo.legends!.quote_en) ||
-          pickNullableText(locale, featuredVideo.legends!.desc_text, featuredVideo.legends!.desc_text_en) ||
-          "",
-      }
-    : null;
-
   const documentaryShelf: ShelfCardData[] = shuffleTail(
-    documentedVideos.filter((video) => video.id !== featuredVideo?.id),
+    documentedVideos,
     (video) => video.legends!.is_featured,
     seed,
     hashSalt("documentary-shelf")
@@ -330,13 +289,18 @@ export function buildFeed(
     }))
     .filter((section) => section.items.length > 0);
 
+  const heroLegends = pickHeroLegends(
+    ordinary,
+    new Set(videos.flatMap((video) => video.legend_id ?? [])),
+    locale
+  );
+
   return {
+    heroLegends,
     legendaryIcons,
-    featuredDocumentary,
     mixedDiscover,
     categoryBanners,
     worldGroups,
-    recentlyAdded,
     documentaryShelf,
     categorySections,
   };
@@ -344,11 +308,11 @@ export function buildFeed(
 
 export function getSiteSections(feed: HomeFeed, t: Translator): { id: string; title: string }[] {
   const items: { id: string; title: string }[] = [];
-  if (feed.legendaryIcons.length > 0) items.push({ id: "legends", title: t("nav.legends") });
-  if (feed.mixedDiscover.length > 0) items.push({ id: "discover", title: t("nav.discover") });
-  if (feed.categoryBanners.length > 0) items.push({ id: "worlds", title: t("nav.worlds") });
   if (feed.documentaryShelf.length > 0) items.push({ id: "documentaries", title: t("nav.documentaries") });
   items.push({ id: "knowledge", title: t("nav.knowledge") });
+  if (feed.legendaryIcons.length > 0) items.push({ id: "legends", title: t("nav.legends") });
+  if (feed.categoryBanners.length > 0) items.push({ id: "worlds", title: t("nav.worlds") });
+  if (feed.mixedDiscover.length > 0) items.push({ id: "discover", title: t("nav.discover") });
   return items;
 }
 

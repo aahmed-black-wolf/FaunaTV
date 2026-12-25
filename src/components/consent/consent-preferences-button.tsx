@@ -15,7 +15,7 @@ export function ConsentPreferencesButton() {
     <button
       type="button"
       onClick={consent.openPreferences}
-      className="group inline-flex items-center gap-2 rounded-md text-sm text-neutral-400 transition-colors duration-300 hover:text-accent-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/60"
+      className="inline-flex min-h-10 items-center gap-2 rounded-md text-caption text-neutral-400 transition-colors duration-200 hover:text-white md:min-h-8 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/60"
     >
       {t("consent.footerButton")}
       <span

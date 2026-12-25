@@ -5,8 +5,10 @@ import { PageTransition } from "@/components/layout/page-transition";
 import { NextIntlClientProvider } from "next-intl";
 import { clientMessages } from "@/i18n/client-messages";
 import { getMessages } from "next-intl/server";
+import { InlineScript } from "@/components/layout/inline-script";
 import { LocalePreferenceRedirect } from "@/components/layout/locale-preference-redirect";
 import { SiteJsonLd } from "@/components/seo/site-json-ld";
+import { AdsenseLoader } from "@/components/ads/adsense-loader";
 import { ErrorTracker } from "@/components/analytics/error-tracker";
 import { ConsentBanner } from "@/components/consent/consent-banner";
 import { QueryProvider } from "@/components/providers/query-provider";
@@ -36,7 +38,6 @@ const SUPABASE_ORIGIN: string | null = (() => {
   }
 })();
 
-const ADSENSE_CLIENT = "ca-pub-7122533733437182";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -116,27 +117,15 @@ export default async function LocaleLayout({
 
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" crossOrigin="anonymous" />
         {/* Consent must default to "denied" before any Google tag runs, so this stays first and inline. */}
-        <script
-          id="consent-mode-default-and-adsense"
-          dangerouslySetInnerHTML={{
-            __html: [
-              `if(!/bot|google|crawl|spider|slurp|lighthouse|headless|mediapartners/i.test(navigator.userAgent))document.documentElement.classList.add('motion-ok');`,
-              `window.dataLayer=window.dataLayer||[];`,
-              `function gtag(){dataLayer.push(arguments);}`,
-              `window.gtag=gtag;`,
-              `gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});`,
-              `(function(){function load(){`,
-              `var r=document.querySelector('meta[name="robots"]');`,
-              `if(r&&/noindex/i.test(r.content))return;`,
-              `if(/^[/](en[/])?(premium|login|register|profile|forgot-password|reset-password)([/]|$)/.test(location.pathname))return;`,
-              `if(/^[/](en[/])?(legend|ocean|world|category|animals|compare)[/]./.test(location.pathname))return;`,
-              `var s=document.createElement('script');`,
-              `s.async=true;s.crossOrigin='anonymous';`,
-              `s.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}';`,
-              `document.head.appendChild(s);}`,
-              `if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',load);else load();})();`,
-            ].join(""),
-          }}
+        <InlineScript
+          id="consent-mode-default"
+          html={[
+            `if(!/bot|google|crawl|spider|slurp|lighthouse|headless|mediapartners/i.test(navigator.userAgent))document.documentElement.classList.add('motion-ok');`,
+            `window.dataLayer=window.dataLayer||[];`,
+            `function gtag(){dataLayer.push(arguments);}`,
+            `window.gtag=gtag;`,
+            `gtag('consent','default',{'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied','wait_for_update':500});`,
+          ].join("")}
         />
       </head>
       <body className="relative min-h-full flex flex-col font-sans">
@@ -156,6 +145,7 @@ export default async function LocaleLayout({
         <SiteBackground />
         <SiteJsonLd locale={locale} />
         <ErrorTracker />
+        <AdsenseLoader />
         <QueryProvider>
           <NextIntlClientProvider messages={clientMessages(await getMessages({ locale }))}>
             <LocalePreferenceRedirect locale={locale} />

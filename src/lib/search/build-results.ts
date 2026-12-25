@@ -53,29 +53,14 @@ function legendSearchFields(
 }
 
 function videoPool(feed: HomeFeed): SearchResult[] {
-  const featured = feed.featuredDocumentary;
-  return [
-    ...(featured
-      ? [
-          {
-            type: "video" as const,
-            id: featured.id,
-            title: featured.title,
-            subtitle: featured.legendName,
-            image: featured.image,
-            href: featured.legendHref,
-          },
-        ]
-      : []),
-    ...feed.documentaryShelf.map((video) => ({
-      type: "video" as const,
-      id: video.id,
-      title: video.title,
-      subtitle: video.subtitle,
-      image: video.image,
-      href: video.href,
-    })),
-  ];
+  return feed.documentaryShelf.map((video) => ({
+    type: "video" as const,
+    id: video.id,
+    title: video.title,
+    subtitle: video.subtitle,
+    image: video.image,
+    href: video.href,
+  }));
 }
 
 function legendResult(legend: LegendCardRow): SearchResult {

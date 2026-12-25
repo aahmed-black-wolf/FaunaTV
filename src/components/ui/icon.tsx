@@ -19,6 +19,14 @@ export function PlayIcon({ className = "h-4 w-4" }: IconProps) {
   );
 }
 
+export function PauseIcon({ className = "h-4 w-4" }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" />
+    </svg>
+  );
+}
+
 export function ChevronIcon({
   direction,
   className = "h-5 w-5",
@@ -107,42 +115,6 @@ export function CompassIcon({ className = "h-4 w-4" }: IconProps) {
   );
 }
 
-export function InstagramIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" />
-    </svg>
-  );
-}
-
-export function YoutubeIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
-      <path d="M10.5 9.3v5.4l4.7-2.7-4.7-2.7Z" fill="currentColor" stroke="none" />
-    </svg>
-  );
-}
-
-export function FacebookIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <circle cx="12" cy="12" r="9" />
-      <path d="M14 8.5h-1.5A1.5 1.5 0 0 0 11 10v2M9.5 12H14M12.5 12v7.5" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function XIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <path d="M5 5l14 14M19 5 5 19" strokeLinecap="round" />
-    </svg>
-  );
-}
-
 export function ClockIcon({ className = "h-4 w-4" }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
@@ -219,51 +191,6 @@ export function ZapIcon({ className = "h-4 w-4" }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
       <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" />
-    </svg>
-  );
-}
-
-export function BookIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <path d="M12 6.6C10.4 5.2 8.4 4.5 5.5 4.5H4v13h1.5c2.9 0 4.9.7 6.5 2.1 1.6-1.4 3.6-2.1 6.5-2.1H20v-13h-1.5c-2.9 0-4.9.7-6.5 2.1Z" strokeLinejoin="round" />
-      <path d="M12 6.6v14" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function ScaleIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <path d="M3 6h18" strokeLinecap="round" />
-      <path d="M12 6v15" strokeLinecap="round" />
-      <path d="M12 21h6.5" strokeLinecap="round" />
-      <path d="M4 6v3" strokeLinecap="round" />
-      <path d="M20 6v3" strokeLinecap="round" />
-      <path d="M1.8 9a2.2 2.2 0 0 0 4.4 0" strokeLinecap="round" />
-      <path d="M17.8 9a2.2 2.2 0 0 0 4.4 0" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function CalendarIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <rect x="3.5" y="5" width="17" height="15" rx="2.5" />
-      <path d="M3.5 9.5h17" strokeLinecap="round" />
-      <path d="M8 3v4M16 3v4" strokeLinecap="round" />
-    </svg>
-  );
-}
-
-export function WaveIcon({ className = "h-4 w-4" }: IconProps) {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={STROKE} className={className} aria-hidden="true">
-      <path
-        d="M2.5 7.5c2-1.8 3.7-1.8 5.6 0s3.7 1.8 5.6 0 3.7-1.8 5.6 0M2.5 12.6c2-1.8 3.7-1.8 5.6 0s3.7 1.8 5.6 0 3.7-1.8 5.6 0M2.5 17.7c2-1.8 3.7-1.8 5.6 0s3.7 1.8 5.6 0 3.7-1.8 5.6 0"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
     </svg>
   );
 }

@@ -2,7 +2,6 @@ import { useTranslations } from "next-intl";
 import Image from "next/image";
 import { Link } from "@/components/ui/link";
 import { Eyebrow } from "@/components/common/eyebrow";
-import { LuxeTitle } from "@/components/common/luxe-title";
 import { ChevronIcon } from "@/components/ui/icon";
 import { needsUnoptimized } from "@/lib/images/image-source";
 import type { Locale } from "@/i18n/routing";
@@ -72,7 +71,7 @@ export function OceanHero({
         <Eyebrow label={o("eyebrow")} size="lg" className="mb-5" />
 
         <h1 className="font-heading text-[clamp(3rem,1.4rem+7vw,7.5rem)] leading-[0.98] font-black tracking-[-0.025em]">
-          <LuxeTitle title={o("title")} />
+          {o("title")}
         </h1>
 
         <p className="mt-5 max-w-2xl font-heading text-[clamp(1.05rem,0.95rem+0.7vw,1.6rem)] leading-snug font-bold text-[rgb(var(--ocean-glow))]">

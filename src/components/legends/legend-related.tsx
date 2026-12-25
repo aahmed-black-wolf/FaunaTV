@@ -7,26 +7,16 @@ import { SectionHeading } from "@/components/common/section-heading";
 import type { ShelfCardData } from "@/lib/catalog/card-projection";
 
 export function LegendRelated({ items }: { items: ShelfCardData[] }) {
-  const t = useTranslations();
+  const t = useTranslations("legendPage.related");
   if (items.length === 0) return null;
 
   return (
-    <section className="relative py-16 md:py-24">
-      <div className="wide-container">
-        <header className="mb-10 flex items-end justify-between gap-6 md:mb-14">
-          <SectionHeading
-            className="min-w-0"
-            eyebrow={t("legendPage.related.eyebrow")}
-            title={t("legendPage.related.title")}
-            subtitle={t("legendPage.related.subtitle")}
-          />
-          <span className="hidden shrink-0 pb-1 text-xs font-medium text-neutral-500 sm:inline">
-            {items.length} {t("common.legendCountSuffix")}
-          </span>
-        </header>
-        <ShelfRow gapClassName="gap-6 md:gap-7">
+    <section className="border-t border-white/10 py-12 md:py-16">
+      <div className="page-container">
+        <SectionHeading title={t("title")} subtitle={t("subtitle")} className="mb-5 md:mb-6" />
+        <ShelfRow>
           {items.map((item) => (
-            <PosterCard key={item.id} item={item} variant="icon" />
+            <PosterCard key={item.id} item={item} variant="medium" />
           ))}
         </ShelfRow>
       </div>

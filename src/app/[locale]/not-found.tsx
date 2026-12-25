@@ -1,13 +1,9 @@
-import { translatorFor } from "@/i18n/translator";
-import type { Metadata } from "next";
 import { NotFoundView } from "@/components/layout/not-found-view";
-import { SITE_NAME } from "@/lib/seo/site";
 
-export const metadata: Metadata = {
-  title: { absolute: `${translatorFor("ar")("notFound.title")} | ${SITE_NAME.ar}` },
-  robots: { index: false, follow: true },
-};
-
+/**
+ * No metadata here: this file gets no params, and asking next-intl for the locale would read the
+ * request headers, which breaks the statically cached pages. Each page names its own missing item.
+ */
 export default function NotFound() {
   return <NotFoundView />;
 }

@@ -2,7 +2,7 @@
 
 import { useLocale, useTranslations } from "next-intl";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { needsUnoptimized } from "@/lib/images/image-source";
 import { Link } from "@/components/ui/link";
 import { ArrowIcon } from "@/components/ui/icon";
@@ -120,8 +120,6 @@ export function SearchOverlay({ onClose }: { onClose: () => void }) {
         if (event.target === event.currentTarget) onClose();
       }}
     >
-      <div aria-hidden="true" className="luxe-grid pointer-events-none fixed inset-0 -z-10 opacity-60" />
-
       <div className="search-panel w-full max-w-3xl">
         <div className="mb-7 flex items-center justify-between gap-4">
           <div className="flex items-center gap-3">
@@ -174,7 +172,7 @@ export function SearchOverlay({ onClose }: { onClose: () => void }) {
             <span className="me-1 text-micro font-bold tracking-[0.18em] text-neutral-500">
               {t("search.popular")}
             </span>
-            {(t.raw("hero.marquee") as string[]).slice(0, 6).map((term, i) => (
+            {(t.raw("search.popularTerms") as string[]).map((term, i) => (
               <button
                 key={term}
                 type="button"
@@ -227,7 +225,7 @@ export function SearchOverlay({ onClose }: { onClose: () => void }) {
                           className="search-row animate-suggestion-in group flex items-center gap-4 rounded-2xl border border-white/[0.06] bg-white/[0.02] p-2.5 pe-4"
                         >
                           <span className={`relative shrink-0 overflow-hidden shadow-[0_10px_24px_-12px_rgba(0,0,0,0.9)] ${THUMB[item.type]}`}>
-                            <Image
+                            <SkeletonImage
                               src={item.image}
                               unoptimized={needsUnoptimized(item.image)}
                               alt=""

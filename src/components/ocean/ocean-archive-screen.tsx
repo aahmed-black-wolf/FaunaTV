@@ -1,3 +1,4 @@
+import { ScrollRail } from "@/components/common/scroll-rail";
 import { useTranslations } from "next-intl";
 import { ArchiveBand } from "./ocean-chrome";
 import type { CSSProperties } from "react";
@@ -16,7 +17,6 @@ import {
 } from "./archive-cards";
 import { Link } from "@/components/ui/link";
 import { Eyebrow } from "@/components/common/eyebrow";
-import { LuxeTitle } from "@/components/common/luxe-title";
 import type { Locale } from "@/i18n/routing";
 import { statusForAccount, type OceanWorld } from "@/lib/ocean/content";
 
@@ -61,7 +61,7 @@ export function OceanArchiveScreen({
         <header className="max-w-3xl">
           <Eyebrow label={a("eyebrow")} size="lg" />
           <h1 className="mt-5 font-heading text-[clamp(2.2rem,1.5rem+2.8vw,3.6rem)] leading-[1.1] font-black tracking-[-0.02em]">
-            <LuxeTitle title={name} />
+            {name}
           </h1>
           <p className="mt-4 text-lede leading-body text-neutral-300/75">
             {description ?? a("lede")}
@@ -84,8 +84,8 @@ export function OceanArchiveScreen({
             />
           </div>
 
-          <div className="oc-rail-mask">
-            <ul className="oc-rail flex gap-5 overflow-x-auto px-[var(--page-gutter)] pb-8 md:gap-6 md:px-[var(--page-gutter-lg)]">
+          <div className="page-container">
+            <ScrollRail as="ul" className="gap-5 md:gap-6">
               {featured.map((item, index) => (
                 <li
                   key={item.id}
@@ -95,7 +95,7 @@ export function OceanArchiveScreen({
                   <Plate item={item} index={index} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
           </div>
         </ArchiveBand>
       )}
@@ -138,8 +138,8 @@ export function OceanArchiveScreen({
             />
           </div>
 
-          <div className="oc-rail-mask">
-            <ul className="oc-rail flex gap-6 overflow-x-auto px-[var(--page-gutter)] pt-2 pb-8 md:gap-8 md:px-[var(--page-gutter-lg)]">
+          <div className="page-container">
+            <ScrollRail as="ul" className="gap-6 md:gap-8">
               {world.species.map((species, index) => (
                 <li
                   key={species.id}
@@ -149,7 +149,7 @@ export function OceanArchiveScreen({
                   <Specimen species={species} locale={locale} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
           </div>
         </ArchiveBand>
       )}
@@ -167,8 +167,8 @@ export function OceanArchiveScreen({
             />
           </div>
 
-          <div className="oc-rail-mask">
-            <ul className="oc-rail flex gap-5 overflow-x-auto px-[var(--page-gutter)] pb-8 md:gap-6 md:px-[var(--page-gutter-lg)]">
+          <div className="page-container">
+            <ScrollRail as="ul" className="gap-5 md:gap-6">
               {world.duels.map((duel, index) => (
                 <li
                   key={duel.id}
@@ -178,7 +178,7 @@ export function OceanArchiveScreen({
                   <Duel duel={duel} locale={locale} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
           </div>
         </ArchiveBand>
       )}
@@ -196,8 +196,8 @@ export function OceanArchiveScreen({
             />
           </div>
 
-          <div className="oc-rail-mask">
-            <ul className="oc-rail flex gap-5 overflow-x-auto px-[var(--page-gutter)] pb-8 md:gap-6 md:px-[var(--page-gutter-lg)]">
+          <div className="page-container">
+            <ScrollRail as="ul" className="gap-5 md:gap-6">
               {world.events.map((post, index) => (
                 <li
                   key={post.id}
@@ -207,7 +207,7 @@ export function OceanArchiveScreen({
                   <EventCard post={post} locale={locale} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
           </div>
         </ArchiveBand>
       )}
@@ -310,8 +310,8 @@ export function OceanArchiveScreen({
             />
           </div>
 
-          <div className="oc-rail-mask">
-            <ul className="oc-rail flex gap-5 overflow-x-auto px-[var(--page-gutter)] pb-8 md:gap-6 md:px-[var(--page-gutter-lg)]">
+          <div className="page-container">
+            <ScrollRail as="ul" className="gap-5 md:gap-6">
               {world.articles.map((post, index) => (
                 <li
                   key={post.id}
@@ -321,7 +321,7 @@ export function OceanArchiveScreen({
                   <StoryCard post={post} locale={locale} />
                 </li>
               ))}
-            </ul>
+            </ScrollRail>
           </div>
         </ArchiveBand>
       )}

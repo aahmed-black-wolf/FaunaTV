@@ -23,11 +23,6 @@ export function useFeedView(raw: RawFeed) {
     return {
       feed,
       legends: raw.legends.map((row) => toLocalizedCard(row, locale)),
-      stats: {
-        legendsCount: raw.legends.length,
-        documentariesCount: raw.videos.filter((video) => video.legends).length,
-        worldsCount: feed.categoryBanners.length + (feed.legendaryIcons.length > 0 ? 1 : 0),
-      },
     };
   }, [raw, locale, seed]);
 }

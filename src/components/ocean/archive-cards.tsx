@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import type { CSSProperties } from "react";
 import Image from "next/image";
+import { SkeletonImage } from "@/components/common/skeleton-image";
 import { Link } from "@/components/ui/link";
 import { Eyebrow } from "@/components/common/eyebrow";
 import { ArrowIcon } from "@/components/ui/icon";
@@ -171,7 +172,7 @@ function ShowcasePanel({
 
       <span className="relative block h-full w-full overflow-hidden rounded-[19px] bg-white/[0.02]">
         {image ? (
-          <Image
+          <SkeletonImage
             src={image}
             unoptimized={needsUnoptimized(image)}
             alt={item.title}
@@ -249,7 +250,7 @@ export function Plate({
 
       <span className="relative block aspect-[2/3] overflow-hidden rounded-[21px] bg-white/[0.02]">
         {item.image ? (
-          <Image
+          <SkeletonImage
             src={item.image}
             unoptimized={needsUnoptimized(item.image)}
             alt={item.title}
@@ -315,7 +316,7 @@ export function Tile({
 
       <span className="relative block min-w-0 flex-1 overflow-hidden rounded-[17px] bg-white/[0.02]">
         {item.image ? (
-          <Image
+          <SkeletonImage
             src={item.image}
             unoptimized={needsUnoptimized(item.image)}
             alt={item.title}
@@ -355,7 +356,8 @@ export function Specimen({ species, locale }: { species: OceanSpecies; locale: L
     >
       <span className="oc-aperture relative block aspect-square w-full overflow-hidden">
         {species.image ? (
-          <Image
+          <SkeletonImage
+            placeholderClassName="rounded-full"
             src={species.image}
             unoptimized={needsUnoptimized(species.image)}
             alt=""
@@ -420,7 +422,7 @@ export function EventCard({ post, locale }: { post: PostSummary; locale: Locale 
         className="relative block aspect-[16/9] overflow-hidden rounded-[17px] bg-white/[0.02] outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/70 focus-visible:ring-inset"
       >
         {image ? (
-          <Image
+          <SkeletonImage
             src={image}
             unoptimized={needsUnoptimized(image)}
             alt={post.featured_image_alt ?? post.title}
@@ -491,7 +493,7 @@ export function StoryCard({ post, locale }: { post: PostSummary; locale: Locale 
         className="relative block aspect-square w-[96px] shrink-0 overflow-hidden rounded-[14px] bg-white/[0.02] outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/70 focus-visible:ring-inset sm:w-[112px]"
       >
         {image ? (
-          <Image
+          <SkeletonImage
             src={image}
             unoptimized={needsUnoptimized(image)}
             alt={post.featured_image_alt ?? post.title}
@@ -630,7 +632,7 @@ export function StatusCard({
         className="relative block aspect-[16/10] overflow-hidden rounded-[15px] bg-white/[0.02] outline-none focus-visible:ring-2 focus-visible:ring-accent-gold/70 focus-visible:ring-inset"
       >
         {image ? (
-          <Image
+          <SkeletonImage
             src={image}
             unoptimized={needsUnoptimized(image)}
             alt={post.featured_image_alt ?? post.title}
@@ -705,7 +707,7 @@ export function Duel({ duel, locale }: { duel: OceanDuel; locale: Locale }) {
           {[duel.left, duel.right].map((side, i) => (
             <span key={i} className="relative block overflow-hidden">
               {side?.image ? (
-                <Image
+                <SkeletonImage
                   src={side.image}
                   unoptimized={needsUnoptimized(side.image)}
                   alt=""

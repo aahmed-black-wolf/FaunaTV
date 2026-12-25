@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
-import { Home } from "@/components/home/home-screen";
+import { HomeScreen } from "@/components/home/home-screen";
 import { EditorialIntro } from "@/components/home/editorial-intro";
-import { HomeArticles } from "@/components/home/home-articles";
 import { JsonLd } from "@/components/seo/json-ld";
 import { ContentUnavailable } from "@/components/layout/content-unavailable";
 import { unavailableMetadata } from "@/lib/seo/unavailable-metadata";
 import { getHomeFeed } from "@/lib/catalog/catalog-queries";
+import { getHomePage } from "@/lib/home/home-feed";
+import { getLibraryRows } from "@/lib/home/library";
+import { getChromeNav } from "@/lib/layout/get-chrome-nav";
 import { safe } from "@/lib/cache/safe";
 import { KNOWLEDGE_SECTIONS, ORGANIZATION_ID, contentRights, websiteId } from "@/lib/seo/entity";
 import { resolveLocale } from "@/i18n/resolve-locale";
@@ -53,8 +55,12 @@ export const revalidate = 300;
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const locale = resolveLocale((await params).locale);
 
-  const feed = await safe("home feed", getHomeFeed);
-  if (feed.error)
+  const [page, library, chrome] = await Promise.all([
+    safe("home feed", () => getHomePage(locale)),
+    getLibraryRows(locale),
+    getChromeNav(locale),
+  ]);
+  if (page.error)
     return (
       <>
         <ContentUnavailable locale={locale} />
@@ -99,7 +105,7 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   return (
     <>
       <JsonLd data={homeGraph} />
-      <Home feed={feed.data} locale={locale} articles={<HomeArticles locale={locale} />} />
+      <HomeScreen page={page.data} library={library} chrome={chrome} locale={locale} />
     </>
   );
 }
